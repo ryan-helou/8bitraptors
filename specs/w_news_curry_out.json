@@ -1,0 +1,195 @@
+{
+ "team": "warriors",
+ "name": "news_curry_out",
+ "template": "fmt_news_drop.html",
+ "pace": "wolves",
+ "record": "10-9",
+ "caption": "THE DROP: Steph is still out \ud83c\udfc0\n\n\ud83d\udcf0 We ruled him out for the next 3 games with the torn oblique: Portland, the Clippers Sunday and the Jazz Tuesday\n\ud83e\ude79 He tore it in the 1st quarter at Houston on Nov 11\n\ud83d\udd25 Before that: 27.8 PPG, 45.7% from three, 75 of 76 at the line\n\ud83d\udcc9 We were 8-3 going into Houston. 2-6 since (0-5 road trip, 2 home wins, then 116-94 at Portland)\n\u2705 The good news: he's back to individual court work and gets re-evaluated Wednesday\n\nCan we hold on until he's back? \ud83d\udc47",
+ "beats": [
+  {
+   "kind": "nd_title",
+   "pal": {
+    "accent": "#ffc72c",
+    "sky": "#0f2a5e",
+    "panel": "#1d428a"
+   },
+   "slots": [
+    {
+     "txt": "8-3",
+     "lab": "BEFORE"
+    },
+    {
+     "txt": "2-6",
+     "lab": "SINCE"
+    },
+    {
+     "txt": "10-9",
+     "lab": "NOW"
+    }
+   ],
+   "sel": {
+    "slots": [
+     99,
+     99,
+     99
+    ],
+    "cps": 55
+   },
+   "vo": "Our Steph is still out, and we're 2 and 6 since he went down. So how much longer?",
+   "dlg": "STEPH IS STILL OUT. WE'RE 2-6|SINCE HE WENT DOWN. HOW LONG?",
+   "top": "STEPH: STILL OUT",
+   "sub": "HOW MUCH LONGER?"
+  },
+  {
+   "kind": "nd_title",
+   "slots": [
+    {
+     "txt": "8-3",
+     "lab": "BEFORE"
+    },
+    {
+     "txt": "2-6",
+     "lab": "SINCE"
+    },
+    {
+     "txt": "10-9",
+     "lab": "NOW"
+    }
+   ],
+   "sel": {
+    "slots": [
+     0.2,
+     1.0,
+     1.8
+    ],
+    "cps": 55
+   },
+   "wipeOut": true,
+   "vo": "8 and 3 before. 2 and 6 since. 10 and 9 now.",
+   "dlg": "8-3 BEFORE. 2-6 SINCE.|10-9 NOW.",
+   "top": "STEPH: STILL OUT",
+   "sub": "HOW MUCH LONGER?"
+  },
+  {
+   "kind": "nd_date",
+   "wipeIn": true,
+   "month": "NOV 2026",
+   "day": "11",
+   "dow": "WED",
+   "chip": "THE INJURY",
+   "label": "AT HOUSTON",
+   "sel": {
+    "label": 1.2,
+    "cps": 55
+   },
+   "vo": "November 11 in Houston. A torn oblique, in the first quarter.",
+   "dlg": "NOV 11 AT HOUSTON: A TORN|OBLIQUE IN THE 1ST QUARTER."
+  },
+  {
+   "kind": "nd_item",
+   "tag": "BEFORE IT",
+   "key": "p:3975",
+   "bg": "#1d428a",
+   "calls": [
+    {
+     "txt": "27.8 PPG",
+     "pt": "chest"
+    },
+    {
+     "txt": "45.7% 3PT",
+     "pt": "word"
+    },
+    {
+     "txt": "75 OF 76 FT",
+     "pt": "side"
+    }
+   ],
+   "sel": {
+    "calls": [
+     0.6,
+     2.2,
+     3.8
+    ],
+    "cps": 55
+   },
+   "fadeOut": true,
+   "vo": "Before it, he was putting up 27.8 a night, 45.7 percent from three, and 75 of 76 at the line.",
+   "dlg": "27.8 A NIGHT. 45.7% FROM 3.|75 OF 76 AT THE LINE."
+  },
+  {
+   "kind": "nd_catch",
+   "fadeIn": true,
+   "sign": "SINCE NOV 11",
+   "chipL": "0-5",
+   "chipR": "ROAD TRIP",
+   "sel": {
+    "chipL": 0.4,
+    "chipR": 1.0,
+    "cps": 55
+   },
+   "vo": "From that night, we went 0 and 5 on the road trip.",
+   "dlg": "FROM THAT NIGHT: 0-5 ON|THE ROAD TRIP."
+  },
+  {
+   "kind": "nd_catch",
+   "sign": "SINCE NOV 11",
+   "chipL": "2-0 HOME",
+   "chipR": "116-94 AT POR",
+   "sel": {
+    "chipL": 0.3,
+    "chipR": 1.6,
+    "cps": 55
+   },
+   "wipeOut": true,
+   "vo": "Then two home wins, and last night, a 116 to 94 loss in Portland.",
+   "dlg": "2 HOME WINS. THEN LAST NIGHT:|116-94 AT PORTLAND."
+  },
+  {
+   "kind": "nd_date",
+   "wipeIn": true,
+   "month": "DEC 2026",
+   "day": "2",
+   "dow": "WED",
+   "chip": "THE GOOD NEWS",
+   "label": "RE-EVALUATED",
+   "sel": {
+    "label": 2.0,
+    "cps": 55
+   },
+   "vo": "The good news: he's back to individual court work, and gets re-evaluated Wednesday.",
+   "dlg": "GOOD NEWS: COURT WORK. HE'S|RE-EVALUATED WEDNESDAY."
+  },
+  {
+   "kind": "nd_catch",
+   "sign": "NO STEPH YET",
+   "chipL": "LAC + UTAH",
+   "chipR": "CAN WE HOLD ON?",
+   "sel": {
+    "chipL": 0.4,
+    "chipR": 2.6,
+    "cps": 55
+   },
+   "fadeOut": true,
+   "vo": "So no Steph for the Clippers Sunday or the Jazz Tuesday. Can we hold on until he's back?",
+   "dlg": "NO STEPH VS CLIPPERS OR JAZZ.|CAN WE HOLD ON? COMMENT!"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "ESPN (Nov 27-28, 2026): Warriors ruled Steph Curry out for the next 3 (three) games with a torn oblique; he is advancing to individual court work and will be re-evaluated Wednesday (Dec 2, 2026, a Wednesday) after the Tuesday game vs the Utah Jazz; he also misses Sunday's home game vs the LA Clippers (LAC) and Friday's game at Portland. Team expected him to miss around a month.",
+   "source": "https://www.espn.com/nba/story/_/id/50616740/golden-state-warriors-rule-steph-curry-next-3-games"
+  },
+  {
+   "claim": "ESPN: Curry tore the oblique in the first (1st) quarter of the Nov. 11 (Nov 11, 2026, a Wednesday) road loss at Houston; Warriors were 8-3 entering that night, then went 0-5 on the road trip, then 2 (two) home wins over Boston and Sacramento.",
+   "source": "https://www.espn.com/nba/story/_/id/50616740/golden-state-warriors-rule-steph-curry-next-3-games"
+  },
+  {
+   "claim": "ESPN: Curry averaging 27.8 points in 10 games, 45.7% from 3 (three), missed only one of 76 free throws = 75 of 76.",
+   "source": "https://www.espn.com/nba/story/_/id/50616740/golden-state-warriors-rule-steph-curry-next-3-games"
+  },
+  {
+   "claim": "ESPN schedule: Warriors lost at Portland 116-94 on Nov 27, 2026; 8-3 before the Nov 11 Houston game, 2-6 since (0-5 road trip incl. Houston, 2-0 at home, 0-1 at POR); record now 10-9.",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/gs/schedule"
+  }
+ ]
+}
