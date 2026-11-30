@@ -1,0 +1,159 @@
+{
+ "team": "raptors",
+ "name": "big3",
+ "pace": "wolves",
+ "record": "7-11",
+ "caption": "2 GAMES TOGETHER 🎮🏀 Kawhi, Scottie and RJ have played 2 games together this season. We won both.\n\n• Opening night: Chicago 135-92. Kawhi 23, Scottie 23, RJ 20\n• Game 2: at Washington 112-102. Scottie 28, RJ 23, Kawhi 16\n• Every other game: 5-11\n• Kawhi has played 2 of our 18. Scottie 13. RJ 14\n\nHow good are we with all 3? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "2-0",
+   "key": "l:TOR",
+   "name": "US",
+   "badge": "OUR BIG 3",
+   "lines": [
+    [
+     "2-0",
+     "ALL 3 PLAY"
+    ],
+    [
+     "5-11",
+     "EVERY OTHER GAME"
+    ]
+   ],
+   "vo": "Kawhi, Scottie and RJ have played two games together this season. We won both. Every other game? Five and eleven.",
+   "dlg": "ALL 3 TOGETHER: 2-0.|EVERY OTHER GAME: 5-11."
+  },
+  {
+   "kind": "fire",
+   "head": "NIGHT 1",
+   "key": "p:6450@TOR",
+   "name": "KAWHI",
+   "badge": "VS CHICAGO",
+   "lines": [
+    [
+     "135-92",
+     "WIN"
+    ]
+   ],
+   "vo": "Opening night against Chicago: Kawhi twenty-three, Scottie twenty-three, RJ twenty. We won by forty-three.",
+   "dlg": "OPENING NIGHT: 135-92.|23, 23 AND 20."
+  },
+  {
+   "kind": "fire",
+   "head": "NIGHT 2",
+   "key": "p:4395625@TOR",
+   "name": "RJ",
+   "badge": "AT WASHINGTON",
+   "lines": [
+    [
+     "112-102",
+     "WIN"
+    ]
+   ],
+   "vo": "Two nights later in Washington: Scottie twenty-eight, RJ twenty-three, Kawhi sixteen. Another win.",
+   "dlg": "AT WASHINGTON: 112-102.|28, 23 AND 16."
+  },
+  {
+   "kind": "fire",
+   "head": "SINCE THEN",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "18 GAMES",
+   "lines": [
+    [
+     "2",
+     "KAWHI GAMES"
+    ],
+    [
+     "13",
+     "SCOTTIE GAMES"
+    ]
+   ],
+   "vo": "Since then, Kawhi hasn't played. Scottie has missed five games, RJ four. The three of them haven't shared the floor since October twenty-third.",
+   "dlg": "KAWHI: 2 OF 18. SCOTTIE: 13.|RJ: 14. NOT TOGETHER SINCE OCT 23."
+  },
+  {
+   "kind": "next",
+   "head": "ALL 3?",
+   "logo": "l:TOR",
+   "rec": "2-0",
+   "ntxt": "WITH",
+   "nday": "ALL 3",
+   "vo": "Two and oh with all three. So how good are we with all three healthy? Comment below.",
+   "dlg": "2-0 WITH ALL 3.|HOW GOOD ARE WE HEALTHY?"
+  }
+ ],
+ "facts": [
+  {
+   "game": "401909837",
+   "score": "135-92"
+  },
+  {
+   "game": "401909846",
+   "score": "112-102"
+  },
+  {
+   "game": "401909837",
+   "player": "6450",
+   "stat": "PTS",
+   "value": 23
+  },
+  {
+   "game": "401909837",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 23
+  },
+  {
+   "game": "401909837",
+   "player": "4395625",
+   "stat": "PTS",
+   "value": 20
+  },
+  {
+   "game": "401909846",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 28
+  },
+  {
+   "game": "401909846",
+   "player": "4395625",
+   "stat": "PTS",
+   "value": 23
+  },
+  {
+   "game": "401909846",
+   "player": "6450",
+   "stat": "PTS",
+   "value": 16
+  },
+  {
+   "player": "6450",
+   "season": "2026-27",
+   "stat": "GP",
+   "value": 2
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "GP",
+   "value": 13
+  },
+  {
+   "player": "4395625",
+   "season": "2026-27",
+   "stat": "GP",
+   "value": 14
+  },
+  {
+   "claim": "From ESPN box scores of all 18 Raptors games: Kawhi Leonard, Scottie Barnes and RJ Barrett all played only on Oct 21 (vs CHI, 135-92, won by 43) and Oct 23 (at WSH, 112-102), 2-0; every other game 5-11 (overall 7-11); Scottie missed 5 games, RJ 4 (missed 4 of 18); Kawhi 2 of 18",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/tor/schedule"
+  },
+  {
+   "claim": "all 3 (three) of them; Scottie, RJ and Kawhi each played (1) in both games",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/tor/schedule"
+  }
+ ]
+}

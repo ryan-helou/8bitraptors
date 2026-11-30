@@ -26,6 +26,13 @@ for acc, need in (("raptors", 3), ("warriors", 2)):
     days = len({j["due_et"][:10] for j in q if j["account"] == acc and j["state"] == "queued" and dt.datetime.fromisoformat(j["due_et"]) > now})
     (bad if days < need else ok).append(f"{acc}: {days} days queued")
 
+# 3b. every day at its target (5 Raptors, 3 Warriors)
+for acc, tgt in (("raptors", 5), ("warriors", 3)):
+    for off in (0, 1):
+        d = str((now + dt.timedelta(days=off)).date())
+        n = len([j for j in q if j["account"] == acc and j["state"] in ("queued", "bs_scheduled", "posted", "running") and j["due_et"][:10] == d])
+        (bad if n < tgt else ok).append(f"{acc} {d}: {n} of {tgt} posts")
+
 # 4. the moving parts ran recently
 for name, p, hours in (("learn (daily)", ROOT / "data/learn/latest.md", 30),
                        ("news check", ROOT / "data/logs/news.launchd.log", 30), ("weekly refill", ROOT / "data/learn/decisions.md", 24 * 8)):

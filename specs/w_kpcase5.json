@@ -1,0 +1,118 @@
+{
+ "team": "warriors",
+ "name": "kpcase5",
+ "pace": "wolves",
+ "record": "10-9",
+ "caption": "TRADE COURT, CASE #5: KUMINGA FOR KP 🎮🏀 We traded Jonathan Kuminga for Kristaps Porzingis. He's played 15 games for us.\n\n• Feb 5, 2026: Kuminga and Buddy Hield to Atlanta, Porzingis to us\n• KP with us: 15 games, 16.1 PPG. Then we lost in the play-in\n• June 2026: we re-sign him, 2 years, $40M\n• Nov 2026: he steps away to focus on his health. We're with you, KP\n• Kuminga now: Minnesota, 13.3 PPG\n\nYour verdict: comment W or L 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "CASE #5",
+   "key": "p:3102531@GSW",
+   "name": "KP",
+   "badge": "TRADE COURT",
+   "lines": [
+    [
+     "15",
+     "GAMES FOR US"
+    ]
+   ],
+   "vo": "Trade Court, case five. We traded Jonathan Kuminga for Kristaps Porzingis. He's played fifteen games for us.",
+   "dlg": "CASE #5: KUMINGA FOR KP.|15 GAMES FOR US."
+  },
+  {
+   "kind": "fire",
+   "head": "THE TRADE",
+   "key": "p:4433247@GSW",
+   "name": "KUMINGA",
+   "badge": "FEB 2026",
+   "lines": [
+    [
+     "2",
+     "FOR 1"
+    ]
+   ],
+   "vo": "February twenty twenty-six: Kuminga and Buddy Hield to Atlanta. Porzingis to us.",
+   "dlg": "FEB 2026: KUMINGA + HIELD|TO ATLANTA. KP TO US."
+  },
+  {
+   "kind": "fire",
+   "head": "KP FOR US",
+   "key": "p:3102531@GSW",
+   "name": "KP",
+   "badge": "2025-26",
+   "lines": [
+    [
+     "16.1",
+     "PPG"
+    ],
+    [
+     "15",
+     "GAMES"
+    ]
+   ],
+   "vo": "He gave us sixteen point one a night in fifteen games. Then we lost in the play-in.",
+   "dlg": "15 GAMES, 16.1 PPG.|THEN A PLAY-IN LOSS."
+  },
+  {
+   "kind": "fire",
+   "head": "THEN",
+   "key": "p:3102531@GSW",
+   "name": "KP",
+   "badge": "2026",
+   "lines": [
+    [
+     "$40M",
+     "2 YEARS"
+    ]
+   ],
+   "vo": "In June we re-signed him: two years, forty million. In November, he stepped away to focus on his health. We're with you, KP.",
+   "dlg": "JUNE: 2 YEARS, $40M.|NOV: AWAY FOR HIS HEALTH."
+  },
+  {
+   "kind": "fire",
+   "head": "KUMINGA NOW",
+   "key": "p:4433247@GSW",
+   "name": "KUMINGA",
+   "badge": "MINNESOTA",
+   "lines": [
+    [
+     "13.3",
+     "PPG"
+    ]
+   ],
+   "vo": "And Kuminga? He's in Minnesota now, scoring thirteen point three a night.",
+   "dlg": "KUMINGA NOW: MINNESOTA,|13.3 PPG."
+  },
+  {
+   "kind": "next",
+   "head": "THE VERDICT",
+   "logo": "l:GSW",
+   "rec": "CASE 5",
+   "ntxt": "W",
+   "nday": "OR L?",
+   "vo": "Kuminga for Porzingis. Did we win this trade? W or L. Comment below.",
+   "dlg": "DID WE WIN THIS TRADE?|W OR L? COMMENT BELOW."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Feb 5, 2026 (5): Golden State acquired Kristaps Porzingis from Atlanta for Jonathan Kuminga and Buddy Hield (2 players for 1); 2025-26 with Golden State: 15 games, 16.1 PPG; Warriors lost the play-in to Phoenix; re-signed June 2026, 2 years, $40 million; Nov 6, 2026 stepped away from basketball to prioritise his health; case #5 of our Trade Court series",
+   "source": "https://en.wikipedia.org/wiki/Kristaps_Porzi%C5%86%C4%A3is"
+  },
+  {
+   "claim": "Warriors 2025-26: did not qualify for the playoffs, lost the play-in to Phoenix",
+   "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Golden_State_Warriors_season"
+  },
+  {
+   "claim": "Porzingis 2025-26 with golden-state-warriors: 15 games, 16.1 PPG",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/3102531/stats"
+  },
+  {
+   "player": "4433247",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 13.3
+  }
+ ]
+}

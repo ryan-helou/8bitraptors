@@ -1,0 +1,167 @@
+{
+ "team": "raptors",
+ "name": "scottieheat",
+ "pace": "wolves",
+ "record": "7-11",
+ "caption": "29. 31. 34. 🎮🏀 Scottie Barnes's last 3 games. His best season before this was 19.9 a night. This year: 25.5.\n\n• Last 3: 29 at Detroit, 31 vs Milwaukee, 34 vs Brooklyn\n• 2026-27, 13 games: 25.5 PPG, 6.5 RPG, 5.0 APG\n• His best before this: 19.9 PPG in 2023-24\n• RJ and Kawhi are both out\n\nIs Scottie an All-Star this year? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "29. 31. 34.",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "LAST 3 GAMES",
+   "lines": [
+    [
+     "34",
+     "LAST GAME"
+    ]
+   ],
+   "vo": "Twenty-nine. Thirty-one. Thirty-four. That's Scottie's last three games. And he's doing it without RJ and Kawhi.",
+   "dlg": "29. 31. 34.|SCOTTIE'S LAST 3 GAMES."
+  },
+  {
+   "kind": "hot",
+   "head": "THE LAST 3",
+   "rows": [
+    {
+     "logo": "l:DET",
+     "name": "AT DETROIT",
+     "sub": "W 105-102",
+     "val": "29",
+     "w": 1
+    },
+    {
+     "logo": "l:MIL",
+     "name": "VS MILWAUKEE",
+     "sub": "L 111-116",
+     "val": "31",
+     "w": 0
+    },
+    {
+     "logo": "l:BKN",
+     "name": "VS BROOKLYN",
+     "sub": "W 124-100",
+     "val": "34",
+     "w": 1
+    }
+   ],
+   "vo": "Twenty-nine in a win at Detroit. Thirty-one against Milwaukee. Thirty-four as we beat Brooklyn by twenty-four.",
+   "dlg": "29 AT DETROIT. 31 VS MILWAUKEE.|34 VS BROOKLYN."
+  },
+  {
+   "kind": "fire",
+   "head": "HIS BEST BEFORE",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "2023-24",
+   "lines": [
+    [
+     "19.9",
+     "PPG"
+    ]
+   ],
+   "vo": "Before this season, his best scoring year was nineteen point nine a night.",
+   "dlg": "HIS BEST SEASON BEFORE:|19.9 PPG IN 2023-24."
+  },
+  {
+   "kind": "fire",
+   "head": "THIS YEAR",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "13 GAMES",
+   "lines": [
+    [
+     "25.5",
+     "PPG"
+    ],
+    [
+     "5.0",
+     "APG"
+    ]
+   ],
+   "vo": "This year: twenty-five point five points, six point five rebounds and five assists a night. Almost six points better than his best ever.",
+   "dlg": "THIS YEAR: 25.5 PPG,|6.5 RPG, 5.0 APG."
+  },
+  {
+   "kind": "next",
+   "head": "ALL-STAR?",
+   "logo": "l:TOR",
+   "rec": "25.5",
+   "ntxt": "ALL-STAR",
+   "nday": "SCOTTIE?",
+   "vo": "Is Scottie an All-Star this year? Comment below.",
+   "dlg": "IS SCOTTIE AN ALL-STAR|THIS YEAR? COMMENT BELOW."
+  }
+ ],
+ "facts": [
+  {
+   "game": "401909308",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 29
+  },
+  {
+   "game": "401910039",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 31
+  },
+  {
+   "game": "401909329",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 34
+  },
+  {
+   "game": "401909308",
+   "score": "105-102"
+  },
+  {
+   "game": "401910039",
+   "score": "116-111"
+  },
+  {
+   "game": "401909329",
+   "score": "124-100"
+  },
+  {
+   "player": "4433134",
+   "season": "2023-24",
+   "stat": "PTS",
+   "value": 19.9
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 25.5
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "REB",
+   "value": 6.5
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "AST",
+   "value": 5.0
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "GP",
+   "value": 13
+  },
+  {
+   "claim": "Scottie Barnes career PPG by season: 15.3, 15.3, 19.9 (2023-24, best), 19.3, 18.1, 25.5 in 2026-27 (5.6 better); his last 3 games 29, 31, 34; RJ Barrett and Kawhi Leonard listed Out; BKN win by 24",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433134/stats"
+  },
+  {
+   "claim": "row flags: 1 = win, 0 = loss",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433134/stats"
+  }
+ ]
+}

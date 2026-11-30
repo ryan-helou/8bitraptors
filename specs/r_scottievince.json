@@ -2,7 +2,7 @@
  "team": "raptors",
  "name": "scottievince",
  "record": "5-4",
- "caption": "YEAR 6 🎮🏀 Vince Carter was the face of our franchise. In year six, Scottie Barnes is outscoring him.\n\n• Vince, year 6 (2003-04): 22.5 PPG, 4.8 RPG, 4.8 APG, 38.3% from three\n• Scottie, year 6, first 8 games: 23.5 PPG, 7.6 RPG, 5.1 APG\n• Scottie from three so far: 15.4%\n• Vince was traded to New Jersey in December 2004, his seventh season\n\nYear-six Vince or year-six Scottie? 👇",
+ "caption": "YEAR 6 🎮🏀 Vince Carter was the face of our franchise. In year six, Scottie Barnes is outscoring him.\n\n• Vince, year 6 (2003-04): 22.5 PPG, 4.8 RPG, 4.8 APG, 38.3% from three\n• Scottie, year 6, first 13 games: 25.5 PPG, 6.5 RPG, 5.0 APG\n• Scottie from three so far: 29.5%\n• Vince was traded to New Jersey in December 2004, his seventh season\n\nYear-six Vince or year-six Scottie? 👇",
  "beats": [
   {
    "kind": "fire",
@@ -24,7 +24,7 @@
    "head": "VINCE, YEAR 6",
    "key": "p:136@TOR",
    "name": "VINCE",
-   "badge": "2003-04",
+   "badge": "LAST FULL YEAR",
    "lines": [
     [
      "22.5",
@@ -35,7 +35,7 @@
      "FROM DEEP"
     ]
    ],
-   "vo": "Vince in his sixth season: twenty-two point five points a night, shooting thirty-eight percent from three.",
+   "vo": "Vince in his sixth season, his last full year with us: twenty-two point five points a night, shooting thirty-eight percent from three.",
    "dlg": "VINCE, YEAR 6: 22.5 PPG,|38.3% FROM THREE."
   },
   {
@@ -46,16 +46,16 @@
    "badge": "OUR GUY",
    "lines": [
     [
-     "23.5",
+     "25.5",
      "PPG"
     ],
     [
-     "7.6",
+     "6.5",
      "RPG"
     ]
    ],
-   "vo": "Scottie in his sixth, through eight games: twenty-three point five points, seven point six rebounds, five assists.",
-   "dlg": "SCOTTIE, YEAR 6: 23.5 PPG,|7.6 RPG, 5.1 APG."
+   "vo": "Scottie in his sixth, through thirteen games: twenty-five point five points, six point five rebounds, five assists.",
+   "dlg": "SCOTTIE, YEAR 6: 25.5 PPG,|6.5 RPG, 5.0 APG."
   },
   {
    "kind": "fire",
@@ -65,22 +65,22 @@
    "badge": "FROM THREE",
    "lines": [
     [
-     "15.4",
+     "29.5",
      "FROM DEEP"
     ]
    ],
-   "vo": "The catch? Scottie is hitting fifteen percent from three. Vince could fly and shoot.",
-   "dlg": "THE CATCH: SCOTTIE IS AT|15.4% FROM THREE."
+   "vo": "The catch? Scottie is hitting twenty-nine point five percent from three. Vince could fly and shoot.",
+   "dlg": "THE CATCH: SCOTTIE IS AT|29.5% FROM THREE."
   },
   {
    "kind": "next",
    "head": "WHO'S BETTER?",
    "logo": "l:TOR",
    "rec": "YR 6",
-   "ntxt": "VINCE OR",
-   "nday": "SCOTTIE?",
-   "vo": "Year-six Vince, or year-six Scottie? Comment below.",
-   "dlg": "YEAR-6 VINCE OR SCOTTIE?|COMMENT BELOW!"
+   "ntxt": "25.5 VS",
+   "nday": "22.5",
+   "vo": "Vince got traded in year seven. Scottie's year six is just getting started. Year-six Vince, or year-six Scottie? Comment below.",
+   "dlg": "VINCE: TRADED IN YEAR 7.|SCOTTIE: JUST GETTING STARTED."
   }
  ],
  "facts": [
@@ -112,31 +112,31 @@
    "player": "4433134",
    "season": "2026-27",
    "stat": "PTS",
-   "value": 23.5
+   "value": 25.5
   },
   {
    "player": "4433134",
    "season": "2026-27",
    "stat": "REB",
-   "value": 7.6
+   "value": 6.5
   },
   {
    "player": "4433134",
    "season": "2026-27",
    "stat": "AST",
-   "value": 5.1
+   "value": 5.0
   },
   {
    "player": "4433134",
    "season": "2026-27",
    "stat": "3P%",
-   "value": 15.4
+   "value": 29.5
   },
   {
    "player": "4433134",
    "season": "2026-27",
    "stat": "GP",
-   "value": 8
+   "value": 13
   },
   {
    "claim": "Carter, drafted in 1998, played for Toronto 1998-2004: 2003-04 was his 6th season with Toronto; on December 17, 2004 (his 7th season) he was traded to the New Jersey Nets",
@@ -145,6 +145,10 @@
   {
    "claim": "Barnes drafted 2021 by Toronto; 2026-27 is his 6th NBA season, all with Toronto",
    "source": "https://en.wikipedia.org/wiki/Scottie_Barnes"
+  },
+  {
+   "claim": "Vince Carter traded to New Jersey in December 2004, in his 7th (seventh) season, so 2003-04 (year 6) was his last full year with Toronto",
+   "source": "https://en.wikipedia.org/wiki/Vince_Carter"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "team": "raptors",
  "name": "poeltlback",
  "record": "5-4",
- "caption": "BOOMERANG 🎮🏀 We drafted Jakob Poeltl. Traded him for Kawhi. Then traded to get him back.\n\n• 2016 draft: we take him #9, the first Austrian ever drafted\n• July 2018: he goes to San Antonio with DeMar DeRozan, Kawhi comes to us\n• Feb 2023: we send a first-round pick to bring him back\n• 2025: 4-year, $104M extension\n• First 10 games this season: 8.3 PPG, 6.6 RPG, 19 and 11 at Milwaukee\n\nWorth a first to bring him back? 👇",
+ "caption": "BOOMERANG 🎮🏀 We drafted Jakob Poeltl. Traded him for Kawhi. Then traded to get him back.\n\n• 2016 draft: we take him #9, the first Austrian ever drafted\n• July 2018: he goes to San Antonio with DeMar DeRozan, Kawhi comes to us\n• Feb 2023: we send a first-round pick to bring him back\n• 2025: 4-year, $104M extension\n• First 16 games this season: 9.2 PPG, 7.1 RPG, 19 and 11 at Milwaukee\n\nWorth a first to bring him back? 👇",
  "beats": [
   {
    "kind": "fire",
@@ -46,8 +46,8 @@
      "ROUND PICK"
     ]
    ],
-   "vo": "Five years later, we sent a first-round pick to San Antonio to bring him back.",
-   "dlg": "FEB 2023: WE SEND A 1ST...|TO BRING HIM BACK."
+   "vo": "Five years later, we brought him back. The price: Khem Birch, a first-round pick and two seconds.",
+   "dlg": "FEB 2023: HE COMES BACK.|COST: BIRCH, A 1ST, TWO 2NDS."
   },
   {
    "kind": "fire",
@@ -57,16 +57,16 @@
    "badge": "OUR BIG",
    "lines": [
     [
-     "6.6",
+     "7.1",
      "RPG"
     ],
     [
-     "61.7",
+     "58.9",
      "FG%"
     ]
    ],
-   "vo": "Through ten games this season: six point six rebounds on sixty-two percent shooting. And nineteen and eleven in our win at Milwaukee.",
-   "dlg": "FIRST 10 GAMES: 6.6 RPG.|19 AND 11 AT MILWAUKEE."
+   "vo": "Through sixteen games this season: seven point one rebounds on fifty-nine percent shooting. And nineteen and eleven in our win at Milwaukee.",
+   "dlg": "FIRST 16 GAMES: 7.1 RPG.|19 AND 11 AT MILWAUKEE."
   },
   {
    "kind": "next",
@@ -75,8 +75,8 @@
    "rec": "#9",
    "ntxt": "POELTL",
    "nday": "2016 PICK",
-   "vo": "Was he worth a first-round pick to bring back? Comment below.",
-   "dlg": "WORTH A FIRST TO|BRING HIM BACK?"
+   "vo": "Birch, a first and two seconds for our starting center. Worth it? Comment below.",
+   "dlg": "A 1ST AND TWO 2NDS.|WORTH IT? COMMENT BELOW."
   }
  ],
  "facts": [
@@ -84,25 +84,25 @@
    "player": "3134908",
    "season": "2026-27",
    "stat": "GP",
-   "value": 10
+   "value": 16
   },
   {
    "player": "3134908",
    "season": "2026-27",
    "stat": "PTS",
-   "value": 8.3
+   "value": 9.2
   },
   {
    "player": "3134908",
    "season": "2026-27",
    "stat": "REB",
-   "value": 6.6
+   "value": 7.1
   },
   {
    "player": "3134908",
    "season": "2026-27",
    "stat": "FG%",
-   "value": 61.7
+   "value": 58.9
   },
   {
    "game": "401909292",
@@ -119,6 +119,10 @@
   {
    "claim": "June 23, 2016: Poeltl selected #9 (ninth overall) by Toronto, first Austrian drafted; July 18, 2018: traded with DeMar DeRozan to the San Antonio Spurs for Kawhi Leonard and Danny Green; after 5 seasons, February 9, 2023: traded back to Toronto for Khem Birch, a 2024 first-round (1st) pick and two second-round picks; July 2025: 4-year, $104 million extension",
    "source": "https://en.wikipedia.org/wiki/Jakob_Pöltl"
+  },
+  {
+   "claim": "February 9, 2023: Poeltl traded back to Toronto for Khem Birch, a 2024 first-round (1st) pick, a 2023 second-round pick and a 2025 second-round pick (two 2nds)",
+   "source": "https://en.wikipedia.org/wiki/Jakob_P%C3%B6ltl"
   }
  ]
 }

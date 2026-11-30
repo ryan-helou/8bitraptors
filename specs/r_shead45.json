@@ -3,11 +3,11 @@
  "name": "shead45",
  "pace": "wolves",
  "record": "5-5",
- "caption": "TRADED ON DRAFT NIGHT 🎮🏀 Sacramento drafted him. Traded him to us the same night.\n\n• 2024 draft: #45 to Sacramento, traded to us that night\n• College: first player ever named Big 12 Player and Defensive Player of the Year in the same season\n• Rookie year: 307 assists, #2 among rookies in our history\n• 2025-26: all 82 games. Oct 2026: 3-year extension\n• First 12 games this season: 6.8 APG, mostly off the bench, 16 assists at Milwaukee\n\nShould he start? 👇",
+ "caption": "PICK 45. 82 OF 82 🎮🏀 Pick 45 played every game for us last season. This year: 6.3 assists in 2 starts.\n\n• 2024 draft: #45 to Sacramento, traded to us that night\n• College: first player ever named Big 12 Player and Defensive Player of the Year in the same season\n• Rookie year: 307 assists, #2 among rookies in our history\n• 2025-26: all 82 games. Oct 2026: 3-year extension\n• First 18 games this season: 6.3 APG, 2 starts, 16 assists at Milwaukee\n\nShould he start? 👇",
  "beats": [
   {
    "kind": "fire",
-   "head": "TRADED ON DRAFT NIGHT",
+   "head": "PICK 45",
    "key": "p:4432241@TOR",
    "name": "SHEAD",
    "badge": "2024 DRAFT",
@@ -17,8 +17,8 @@
      "2024 DRAFT"
     ]
    ],
-   "vo": "Sacramento drafted Jamal Shead forty-fifth. That same night, he was traded to us.",
-   "dlg": "PICK 45 BY SACRAMENTO...|TRADED TO US THAT NIGHT."
+   "vo": "Pick forty-five. Last season he played all eighty-two games. So why is he still coming off the bench?",
+   "dlg": "PICK 45.|82 OF 82 GAMES LAST SEASON."
   },
   {
    "kind": "fire",
@@ -32,7 +32,7 @@
      "ASSISTS"
     ]
    ],
-   "vo": "As a rookie: three hundred seven assists. Second most by a rookie in our history.",
+   "vo": "Sacramento drafted him, then traded him to us that same night. As a rookie: three hundred seven assists, second most by a rookie in our history.",
    "dlg": "ROOKIE: 307 ASSISTS.|#2 ROOKIE IN OUR HISTORY."
   },
   {
@@ -47,7 +47,7 @@
      "GAMES"
     ]
    ],
-   "vo": "Last season he played all eighty-two games. This fall, we gave him a three-year extension.",
+   "vo": "Last season, every game. This fall, we gave him a three-year extension.",
    "dlg": "2025-26: ALL 82 GAMES.|2026: 3-YEAR EXTENSION."
   },
   {
@@ -58,7 +58,7 @@
    "badge": "OUR GUY",
    "lines": [
     [
-     "6.8",
+     "6.3",
      "APG"
     ],
     [
@@ -66,8 +66,8 @@
      "AST AT MIL"
     ]
    ],
-   "vo": "Through twelve games this season: six point eight assists a night, mostly off the bench, and sixteen in our win at Milwaukee.",
-   "dlg": "FIRST 12 GAMES: 6.8 APG.|16 ASSISTS AT MILWAUKEE."
+   "vo": "This season he's started just two of our eighteen games. Still: six point three assists a night, and sixteen in our win at Milwaukee.",
+   "dlg": "2 STARTS IN 18 GAMES.|STILL 6.3 APG. 16 AT MILWAUKEE."
   },
   {
    "kind": "next",
@@ -76,7 +76,7 @@
    "rec": "#45",
    "ntxt": "SHEAD",
    "nday": "2024 PICK",
-   "vo": "Pick forty-five. Should he be our starter? Comment below.",
+   "vo": "Six point three assists in two starts. Should he be our starting point guard? Comment below.",
    "dlg": "SHOULD HE START?|COMMENT BELOW!"
   }
  ],
@@ -91,13 +91,13 @@
    "player": "4432241",
    "season": "2026-27",
    "stat": "GP",
-   "value": 12
+   "value": 18
   },
   {
    "player": "4432241",
    "season": "2026-27",
    "stat": "AST",
-   "value": 6.8
+   "value": 6.3
   },
   {
    "game": "401909292",
@@ -108,6 +108,10 @@
   {
    "claim": "2024 NBA draft: Shead selected #45 (45th overall) by Sacramento and traded on draft night to Toronto; 2023-24: Big 12 Player of the Year and Defensive Player of the Year, the first player to win both in the same season; rookie year 307 assists, #2 (second) among rookies in franchise history; played all 82 games in 2025-26 (started 12); October 1, 2026: 3-year contract extension",
    "source": "https://en.wikipedia.org/wiki/Jamal_Shead"
+  },
+  {
+   "claim": "Jamal Shead 2026-27: 18 games, 2 starts; 2025-26 82 games",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4432241/stats"
   }
  ]
 }

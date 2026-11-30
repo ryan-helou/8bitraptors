@@ -1,0 +1,119 @@
+{
+ "team": "warriors",
+ "name": "draymond37",
+ "pace": "wolves",
+ "record": "10-9",
+ "caption": "3.7 A NIGHT 🎮🏀 Draymond Green is scoring 3.7 points a game. His lowest since his rookie year.\n\n• 2026-27, 16 games: 3.7 PPG on 38.3% shooting, 3.8 shots a game\n• Rookie year (2012-13): 2.9 PPG\n• But 6.3 assists, his most since 2022-23\n• Age 36, 15th season, every one with us\n\nDoes Draymond still belong in our starting five? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "3.7 A NIGHT",
+   "key": "p:6589@GSW",
+   "name": "DRAYMOND",
+   "badge": "16 GAMES",
+   "lines": [
+    [
+     "3.7",
+     "PPG"
+    ]
+   ],
+   "vo": "Three point seven points a night. That's Draymond's lowest since his rookie year.",
+   "dlg": "DRAYMOND: 3.7 PPG.|LOWEST SINCE HIS ROOKIE YEAR."
+  },
+  {
+   "kind": "fire",
+   "head": "THE SHOTS",
+   "key": "p:6589@GSW",
+   "name": "DRAYMOND",
+   "badge": "2026-27",
+   "lines": [
+    [
+     "38.3",
+     "FG%"
+    ],
+    [
+     "3.8",
+     "SHOTS A GAME"
+    ]
+   ],
+   "vo": "He's taking under four shots a game, and making thirty-eight percent of them.",
+   "dlg": "3.8 SHOTS A GAME.|38.3% FROM THE FIELD."
+  },
+  {
+   "kind": "fire",
+   "head": "BUT",
+   "key": "p:6589@GSW",
+   "name": "DRAYMOND",
+   "badge": "PLAYMAKER",
+   "lines": [
+    [
+     "6.3",
+     "APG"
+    ]
+   ],
+   "vo": "But he's dishing six point three assists a night. His most since twenty twenty-two twenty-three.",
+   "dlg": "BUT: 6.3 ASSISTS,|MOST SINCE 2022-23."
+  },
+  {
+   "kind": "fire",
+   "head": "AGE 36",
+   "key": "p:6589@GSW",
+   "name": "DRAYMOND",
+   "badge": "15TH SEASON",
+   "lines": [
+    [
+     "36",
+     "YEARS OLD"
+    ]
+   ],
+   "vo": "He's thirty-six, in his fifteenth season, every one of them with us. And he's started all sixteen games he's played.",
+   "dlg": "AGE 36. SEASON 15.|ALL 16 GAMES AS A STARTER."
+  },
+  {
+   "kind": "next",
+   "head": "STILL START?",
+   "logo": "l:GSW",
+   "rec": "3.7",
+   "ntxt": "STILL A",
+   "nday": "STARTER?",
+   "vo": "Does Draymond still belong in our starting five? Comment below.",
+   "dlg": "DOES DRAYMOND STILL START?|COMMENT BELOW."
+  }
+ ],
+ "facts": [
+  {
+   "player": "6589",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 3.7
+  },
+  {
+   "player": "6589",
+   "season": "2026-27",
+   "stat": "GP",
+   "value": 16
+  },
+  {
+   "player": "6589",
+   "season": "2026-27",
+   "stat": "FG%",
+   "value": 38.3
+  },
+  {
+   "player": "6589",
+   "season": "2026-27",
+   "stat": "AST",
+   "value": 6.3
+  },
+  {
+   "player": "6589",
+   "season": "2012-13",
+   "stat": "PTS",
+   "value": 2.9
+  },
+  {
+   "claim": "Draymond Green per ESPN career stats: 2012-13 rookie 2.9 PPG, 2013-14 6.2, every later season higher than 3.7 until 2026-27 (3.7 PPG, 16 games, 16 starts, 1.4-3.8 FGA, 38.3%); assists 6.8 in 2022-23, 6.0, 5.6, 5.5, then 6.3 in 2026-27; every season with Golden State; drafted 2012 (Rd 2, Pk 35) by GS, age 36, 15th season",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/6589/stats"
+  }
+ ]
+}

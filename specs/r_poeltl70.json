@@ -3,7 +3,7 @@
  "name": "poeltl70",
  "pace": "wolves",
  "record": "5-5",
- "caption": "WHY FEWER MINUTES? 🎮🏀 Jakob Poeltl shot 70.0% last season. Now he's playing his fewest minutes in years.\n\n• 2024-25: career highs, 14.5 PPG and 9.6 RPG\n• 2025-26: 70.0% from the field, his career best\n• His 8 games this season: 22.8 minutes, 8.5 PPG, 64.6% shooting\n• Collin Murray-Boyles, 21, first 9 games: 22.1 minutes, 10.7 PPG\n\nShould Poeltl still be our starting center? 👇",
+ "caption": "WHY FEWER MINUTES? 🎮🏀 Jakob Poeltl shot 70.0% last season. Now he's playing his fewest minutes in years.\n\n• 2024-25: career highs, 14.5 PPG and 9.6 RPG\n• 2025-26: 70.0% from the field, his career best\n• His 16 games this season: 24.9 minutes, 9.2 PPG, 58.9% shooting\n• Collin Murray-Boyles, 21, first 16 games: 23.6 minutes, 9.7 PPG\n\nShould Poeltl still be our starting center? 👇",
  "beats": [
   {
    "kind": "fire",
@@ -41,22 +41,22 @@
   },
   {
    "kind": "fire",
-   "head": "HIS 8 GAMES",
+   "head": "HIS 16 GAMES",
    "key": "p:3134908@TOR",
    "name": "POELTL",
    "badge": "AGE 31",
    "lines": [
     [
-     "22.8",
+     "24.9",
      "MIN"
     ],
     [
-     "8.5",
+     "9.2",
      "PPG"
     ]
    ],
-   "vo": "Now he's thirty-one. In his eight games: about twenty-three minutes and eight and a half points a night, his fewest minutes since twenty nineteen.",
-   "dlg": "HIS 8 GAMES: 22.8 MIN,|8.5 PPG, 64.6% FG."
+   "vo": "Now he's thirty-one. In his sixteen games: about twenty-five minutes and nine points a night, his fewest minutes since twenty nineteen.",
+   "dlg": "HIS 16 GAMES: 24.9 MIN,|9.2 PPG, 58.9% FG."
   },
   {
    "kind": "fire",
@@ -66,16 +66,16 @@
    "badge": "AGE 21",
    "lines": [
     [
-     "22.1",
+     "23.6",
      "MIN"
     ],
     [
-     "10.7",
+     "9.7",
      "PPG"
     ]
    ],
-   "vo": "Meanwhile, twenty-one-year-old Collin Murray-Boyles is scoring ten point seven in about the same minutes.",
-   "dlg": "CMB, AGE 21: 22.1 MIN,|10.7 PPG."
+   "vo": "Meanwhile, twenty-one-year-old Collin Murray-Boyles is scoring nine point seven in fewer minutes.",
+   "dlg": "CMB, AGE 21: 23.6 MIN,|9.7 PPG."
   },
   {
    "kind": "next",
@@ -111,47 +111,51 @@
    "player": "3134908",
    "season": "2026-27",
    "stat": "GP",
-   "value": 8
+   "value": 16
   },
   {
    "player": "3134908",
    "season": "2026-27",
    "stat": "MIN",
-   "value": 22.8
+   "value": 24.9
   },
   {
    "player": "3134908",
    "season": "2026-27",
    "stat": "PTS",
-   "value": 8.5
+   "value": 9.2
   },
   {
    "player": "3134908",
    "season": "2026-27",
    "stat": "FG%",
-   "value": 64.6
+   "value": 58.9
   },
   {
    "player": "5093267",
    "season": "2026-27",
    "stat": "GP",
-   "value": 9
+   "value": 16
   },
   {
    "player": "5093267",
    "season": "2026-27",
    "stat": "MIN",
-   "value": 22.1
+   "value": 23.6
   },
   {
    "player": "5093267",
    "season": "2026-27",
    "stat": "PTS",
-   "value": 10.7
+   "value": 9.7
   },
   {
    "claim": "Raptors roster ages: Jakob Poeltl 31, Collin Murray-Boyles 21",
    "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/28/roster"
+  },
+  {
+   "claim": "Poeltl 24.9 MPG in 2026-27 is his lowest since 2019-20 (17.7); 2025-26 was 25.0",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/3134908/stats"
   }
  ]
 }

@@ -13,7 +13,7 @@ import json, sys, pathlib, re, subprocess, statistics as stx, datetime as dt
 from zoneinfo import ZoneInfo
 ROOT = pathlib.Path(__file__).resolve().parent.parent; TOR = ZoneInfo("America/Toronto")
 DRY = "--dry" in sys.argv; now = dt.datetime.now(TOR); OUT = ROOT / "data/learn"; OUT.mkdir(parents=True, exist_ok=True)
-MIN_DAYS = {"raptors": 5, "warriors": 3}; K = 5
+MIN_DAYS = {"raptors": 6, "warriors": 6}; K = 5
 med = lambda xs: stx.median(xs) if xs else 0
 
 
@@ -113,7 +113,7 @@ moves, depth = [], {}
 for acc in ("raptors", "warriors"):
     lo, hi = now + dt.timedelta(hours=2), now + dt.timedelta(days=7)
     allq = [j for j in q if j["account"] == acc and j["state"] == "queued" and dt.datetime.fromisoformat(j["due_et"]) > now]
-    depth[acc] = len({j["due_et"][:10] for j in allq if not j.get("trial")})
+    depth[acc] = round(len([j for j in allq if not j.get("trial")]) / {"raptors": 5, "warriors": 3}[acc], 1)   # full days of posts at the daily target
     js = [j for j in allq if lo <= dt.datetime.fromisoformat(j["due_et"]) <= hi and not j.get("trial")]
     if len(js) < 2: continue
     fixed = [dt.datetime.fromisoformat(j["due_et"]) for j in allq if j not in js]

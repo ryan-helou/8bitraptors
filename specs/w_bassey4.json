@@ -1,0 +1,148 @@
+{
+ "team": "warriors",
+ "name": "bassey4",
+ "pace": "wolves",
+ "record": "10-9",
+ "caption": "4 TEAMS IN 1 SEASON 🎮🏀 Charles Bassey played for 4 teams last year. Now he's shooting 67% for us.\n\n• 2025-26: Memphis (2 games), Philly (1), Boston (5), then us (5)\n• 2021 draft: pick 53, out of Western Kentucky\n• 2026-27, 17 games: 8.9 PPG, 6.1 RPG in 16.4 minutes\n• 67.0% from the field, best on our team\n\nShould he be playing more? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "4 TEAMS",
+   "key": "p:4397886@GSW",
+   "name": "BASSEY",
+   "badge": "2025-26",
+   "lines": [
+    [
+     "4",
+     "TEAMS"
+    ],
+    [
+     "67.0",
+     "FG% NOW"
+    ]
+   ],
+   "vo": "Last season, Charles Bassey played for four teams. Now he's shooting sixty-seven percent for us.",
+   "dlg": "4 TEAMS IN ONE SEASON.|NOW SHOOTING 67% FOR US."
+  },
+  {
+   "kind": "hot",
+   "head": "2025-26",
+   "rows": [
+    {
+     "logo": "l:MEM",
+     "name": "MEMPHIS",
+     "sub": "GAMES",
+     "val": "2",
+     "w": 1
+    },
+    {
+     "logo": "l:PHI",
+     "name": "PHILLY",
+     "sub": "GAMES",
+     "val": "1",
+     "w": 1
+    },
+    {
+     "logo": "l:BOS",
+     "name": "BOSTON",
+     "sub": "GAMES",
+     "val": "5",
+     "w": 1
+    },
+    {
+     "logo": "l:GSW",
+     "name": "US",
+     "sub": "GAMES",
+     "val": "5",
+     "w": 1
+    }
+   ],
+   "vo": "Memphis for two games. Philly for one. Boston for five. Then us. Thirteen games all season.",
+   "dlg": "MEMPHIS. PHILLY. BOSTON. US.|13 GAMES ALL SEASON."
+  },
+  {
+   "kind": "fire",
+   "head": "PICK 53",
+   "key": "p:4397886@GSW",
+   "name": "BASSEY",
+   "badge": "2021 DRAFT",
+   "lines": [
+    [
+     "53",
+     "PICK"
+    ]
+   ],
+   "vo": "Philly drafted him fifty-third in twenty twenty-one, out of Western Kentucky.",
+   "dlg": "2021: PICK 53 BY PHILLY.|OUT OF WESTERN KENTUCKY."
+  },
+  {
+   "kind": "fire",
+   "head": "THIS SEASON",
+   "key": "p:4397886@GSW",
+   "name": "BASSEY",
+   "badge": "17 GAMES",
+   "lines": [
+    [
+     "8.9",
+     "PPG"
+    ],
+    [
+     "6.1",
+     "RPG"
+    ]
+   ],
+   "vo": "This season, all seventeen games: eight point nine points and six point one rebounds in sixteen minutes a night. Sixty-seven percent shooting, best on our team.",
+   "dlg": "8.9 PTS, 6.1 REB IN 16 MIN.|67.0% FG, BEST ON OUR TEAM."
+  },
+  {
+   "kind": "next",
+   "head": "MORE MINUTES?",
+   "logo": "l:GSW",
+   "rec": "67%",
+   "ntxt": "MORE",
+   "nday": "MINUTES?",
+   "vo": "Four teams in one year. Now he's our most accurate shooter. Should he play more? Comment below.",
+   "dlg": "SHOULD BASSEY PLAY MORE?|COMMENT BELOW."
+  }
+ ],
+ "facts": [
+  {
+   "player": "4397886",
+   "season": "2026-27",
+   "stat": "GP",
+   "value": 17
+  },
+  {
+   "player": "4397886",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 8.9
+  },
+  {
+   "player": "4397886",
+   "season": "2026-27",
+   "stat": "REB",
+   "value": 6.1
+  },
+  {
+   "player": "4397886",
+   "season": "2026-27",
+   "stat": "FG%",
+   "value": 67.0
+  },
+  {
+   "player": "4397886",
+   "season": "2026-27",
+   "stat": "MIN",
+   "value": 16.4
+  },
+  {
+   "claim": "Charles Bassey 2025-26 per ESPN: Memphis 2 games, Philadelphia 1, Boston 5, Golden State 5, 13 total (4 teams); drafted 2021 Rd 2 Pk 53 by PHI out of Western Kentucky; 67.0 FG% is the highest on the 2026-27 Warriors roster (16 minutes)",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4397886/stats"
+  },
+  {
+   "claim": "67.0 FG% shown rounded as 67 percent",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4397886/stats"
+  }
+ ]
+}

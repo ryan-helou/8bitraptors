@@ -1,0 +1,112 @@
+{
+ "team": "raptors",
+ "name": "ingram7",
+ "pace": "wolves",
+ "record": "7-11",
+ "caption": "TRADE COURT, CASE #7: A FIRST FOR 0 GAMES? 🎮🏀 We gave up a first-round pick for Brandon Ingram. His first season with us, he never played.\n\n• Feb 2025: Bruce Brown, Kelly Olynyk, a 2026 first (via Indiana) and a 2031 second to New Orleans for Ingram\n• Then a 3-year, $120M extension\n• 2024-25: ankle injury, 0 games for us\n• 2025-26: 77 games, 21.5 PPG, an All-Star\n• Sept 2026: he goes to the Clippers in the trade that brings Kawhi back\n\nYour verdict: comment W or L 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "CASE #7",
+   "key": "p:3913176@TOR",
+   "name": "INGRAM",
+   "badge": "TRADE COURT",
+   "lines": [
+    [
+     "0",
+     "GAMES IN YEAR 1"
+    ]
+   ],
+   "vo": "Trade Court, case seven. We gave up a first-round pick for Brandon Ingram. His first season with us, he played zero games.",
+   "dlg": "CASE #7: A 1ST FOR INGRAM.|YEAR 1: 0 GAMES."
+  },
+  {
+   "kind": "fire",
+   "head": "THE TRADE",
+   "key": "p:3913176@TOR",
+   "name": "INGRAM",
+   "badge": "FEB 2025",
+   "lines": [
+    [
+     "1ST",
+     "+ A 2ND"
+    ]
+   ],
+   "vo": "February twenty twenty-five: Bruce Brown, Kelly Olynyk, a first and a second to New Orleans. Then we gave him three years and a hundred twenty million.",
+   "dlg": "BROWN, OLYNYK, A 1ST, A 2ND.|THEN 3 YEARS, $120M."
+  },
+  {
+   "kind": "fire",
+   "head": "YEAR 1",
+   "key": "p:3913176@TOR",
+   "name": "INGRAM",
+   "badge": "2024-25",
+   "lines": [
+    [
+     "0",
+     "GAMES"
+    ]
+   ],
+   "vo": "Year one? An ankle injury. He was shut down without playing a single game for us.",
+   "dlg": "2024-25: THE ANKLE.|0 GAMES FOR US."
+  },
+  {
+   "kind": "fire",
+   "head": "YEAR 2",
+   "key": "p:3913176@TOR",
+   "name": "INGRAM",
+   "badge": "ALL-STAR",
+   "lines": [
+    [
+     "21.5",
+     "PPG"
+    ],
+    [
+     "77",
+     "GAMES"
+    ]
+   ],
+   "vo": "Year two: seventy-seven games, twenty-one point five a night, and an All-Star spot.",
+   "dlg": "2025-26: 21.5 PPG,|77 GAMES, ALL-STAR."
+  },
+  {
+   "kind": "fire",
+   "head": "THEN",
+   "key": "p:6450@TOR",
+   "name": "KAWHI",
+   "badge": "SEPT 2026",
+   "lines": [
+    [
+     "KAWHI",
+     "IS BACK"
+    ]
+   ],
+   "vo": "Then this September, we sent him to the Clippers in the trade that brought Kawhi back.",
+   "dlg": "SEPT 2026: INGRAM TO LA.|KAWHI BACK TO US."
+  },
+  {
+   "kind": "next",
+   "head": "THE VERDICT",
+   "logo": "l:TOR",
+   "rec": "CASE 7",
+   "ntxt": "W",
+   "nday": "OR L?",
+   "vo": "A first for zero games, then an All-Star year, then Kawhi. Did we win this trade? W or L. Comment below.",
+   "dlg": "DID WE WIN THIS TRADE?|W OR L? COMMENT BELOW."
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Feb 6, 2025: Toronto acquired Brandon Ingram from New Orleans for Bruce Brown, Kelly Olynyk, a 2026 first-round (1st) pick via Indiana and a 2031 second-round (2nd) pick; Feb 12, 2025: 3-year, $120 million extension; 2024-25: 0 games for Toronto, shut down after a PRP injection in his ankle; 2025-26: 77 games, 21.5 PPG, named an All-Star (year 1, year 2)",
+   "source": "https://en.wikipedia.org/wiki/Brandon_Ingram"
+  },
+  {
+   "claim": "Trade agreed June 30, 2026 and finalized September 14, 2026 (Sept 2026): Ingram, Gradey Dick and picks to the LA Clippers for Kawhi Leonard; case #7 (7) of our Trade Court series",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Toronto_Raptors_season"
+  },
+  {
+   "claim": "Ingram 2025-26 with Toronto: 77 games, 21.5 PPG; Raptors record 7-11",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/3913176/stats"
+  }
+ ]
+}

@@ -155,7 +155,11 @@ def render(slug, kind, data, sp, total, vo=None):
     tl = OUT / f"{slug}_{kind}.timeline.json"; tl.write_text(json.dumps({"lines": [], "spans": sp, "total": total}))
     dj = OUT / f"{slug}_{kind}.data.json"; dj.write_text(json.dumps(data))
     wav = OUT / f"{slug}_{kind}.wav"
+    import shutil, atexit
+    free_gb = shutil.disk_usage(str(ROOT)).free / 1e9
+    if free_gb < 3: sys.exit(f"DISK LOW: only {free_gb:.1f} GB free, need 3 GB to render {slug}_{kind}. Free space first (old renders in out/ are safe to clear).")
     frames = ROOT / "cache" / f"frames_{slug}_{kind}"; subprocess.run(["rm", "-rf", str(frames)]); frames.mkdir(parents=True)
+    atexit.register(shutil.rmtree, str(frames), True)   # a crashed build never leaves its frames behind
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path=os.path.expanduser("~/Library/Caches/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-mac-arm64/chrome-headless-shell"))

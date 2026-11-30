@@ -42,7 +42,7 @@ import voicecheck
 _vp = voicecheck.check([("caption", voicecheck.caption_body(pathlib.Path(cap).read_text()))], account)
 if _vp: P("BLOCKED: caption not in fan voice:", _vp[0]); notify(f"{label} BLOCKED", f"@8bit{account} post {label} held: caption talks about the team in third person. {_vp[0][:120]}"); done(); sys.exit(0)
 for _try in range(3):                     # one retry if the upload dies on a network error
-    r = subprocess.run([sys.executable, "-I", str(ROOT / "bin/ig_publish.py"), video, pathlib.Path(cap).read_text(), "--publish", "--thumb-offset", thumb], cwd=str(ROOT), env={**os.environ, "IG_ACCOUNT": account}, capture_output=True, text=True)
+    r = subprocess.run([sys.executable, "-I", str(ROOT / "bin/ig_publish.py"), video, pathlib.Path(cap).read_text(), "--publish", "--thumb-offset", thumb] + (["--trial"] if "--trial" in sys.argv else []), cwd=str(ROOT), env={**os.environ, "IG_ACCOUNT": account}, capture_output=True, text=True)
     if r.returncode == 0 and '"permalink"' in r.stdout: break
     if 'PUBLISHED_ID' in r.stdout: break    # it went out; never retry after Instagram accepted it
     if not any(k in (r.stderr + r.stdout) for k in ('URLError', 'nodename', 'timed out', 'Connection', 'tunnel')): break

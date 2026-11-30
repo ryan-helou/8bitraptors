@@ -2,7 +2,7 @@
  "team": "raptors",
  "name": "scottie41",
  "record": "5-4",
- "caption": "41 AND 0 🎮🏀 Scottie Barnes scored 41 in one game this season. Five days earlier, he scored zero.\n\n• Vs Orlando: 41 points on 19-of-34 shooting, and we still lost\n• At Minnesota: 0 points, 0-for-12\n• At the Clippers: 22 points, 15 rebounds, 8 assists, a win\n• First 9 games: 24.2 PPG, 7.8 RPG, 5.0 APG, 2.1 SPG\n\nIs Scottie a top-15 player in the league? 👇",
+ "caption": "41 AND 0 🎮🏀 Scottie Barnes scored 41 in one game this season. Five days earlier, he scored zero.\n\n• Vs Orlando: 41 points on 19-of-34 shooting, and we still lost\n• At Minnesota: 0 points, 0-for-12\n• At the Clippers: 22 points, 15 rebounds, 8 assists, a win\n• First 13 games: 25.5 PPG, 6.5 RPG, 5.0 APG, 1.7 SPG\n\nIs Scottie a top-15 player in the league? 👇",
  "beats": [
   {
    "kind": "fire",
@@ -63,28 +63,28 @@
   },
   {
    "kind": "fire",
-   "head": "FIRST 9 GAMES",
+   "head": "FIRST 13 GAMES",
    "key": "p:4433134@TOR",
    "name": "SCOTTIE",
    "badge": "OUR GUY",
    "lines": [
     [
-     "24.2",
+     "25.5",
      "PPG"
     ],
     [
-     "2.1",
+     "1.7",
      "SPG"
     ]
    ],
-   "vo": "Through his first nine games: twenty-four point two points, seven point eight rebounds, five assists, and two point one steals a night.",
-   "dlg": "FIRST 9 GAMES: 24.2 PPG,|7.8 RPG, 2.1 STEALS."
+   "vo": "Through his first thirteen games: twenty-five point five points, six point five rebounds, five assists, and one point seven steals a night.",
+   "dlg": "FIRST 13 GAMES: 25.5 PPG,|6.5 RPG, 1.7 STEALS."
   },
   {
    "kind": "next",
    "head": "TOP 15?",
    "logo": "l:TOR",
-   "rec": "24.2",
+   "rec": "25.5",
    "ntxt": "SCOTTIE",
    "nday": "PPG",
    "vo": "Is Scottie Barnes a top-fifteen player in the league? Comment below.",
@@ -146,19 +146,19 @@
    "player": "4433134",
    "season": "2026-27",
    "stat": "GP",
-   "value": 9
+   "value": 13
   },
   {
    "player": "4433134",
    "season": "2026-27",
    "stat": "PTS",
-   "value": 24.2
+   "value": 25.5
   },
   {
    "player": "4433134",
    "season": "2026-27",
    "stat": "REB",
-   "value": 7.8
+   "value": 6.5
   },
   {
    "player": "4433134",
@@ -170,7 +170,7 @@
    "player": "4433134",
    "season": "2026-27",
    "stat": "STL",
-   "value": 2.1
+   "value": 1.7
   },
   {
    "claim": "Barnes: 0 points (0-12) at Minnesota on Oct 25, 2026 and 41 points vs Orlando on Oct 30, 2026: five days apart",

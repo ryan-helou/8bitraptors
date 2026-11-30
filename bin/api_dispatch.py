@@ -53,7 +53,7 @@ for it in q:
     stp = ROOT / "data" / f"stamp_{it['label']}.json"   # the lateness guard reads the stamp: give it the CURRENT due time (learn.py moves posts)
     if stp.exists(): _s = json.loads(stp.read_text()); _s["due_et"] = it["due_et"]; stp.write_text(json.dumps(_s, indent=1))
     it["state"] = "running"; it["started"] = now.isoformat(timespec="seconds"); qf.write_text(json.dumps(q, indent=1))
-    subprocess.run([sys.executable, "-I", str(ROOT / "bin/scheduled_post.py"), it["label"], it["account"], it["account"], it["video"], it["caption"], "1300"], cwd=str(ROOT))
+    subprocess.run([sys.executable, "-I", str(ROOT / "bin/scheduled_post.py"), it["label"], it["account"], it["account"], it["video"], it["caption"], "1300"] + (["--trial"] if it.get("trial") else []), cwd=str(ROOT))   # 2026-11-29: trials were posting as feed reels
     log = (ROOT / "data/logs" / f"{it['label']}.log").read_text() if (ROOT / "data/logs" / f"{it['label']}.log").exists() else ""
     tail = log[-1500:]
     it["state"] = "posted" if '"permalink"' in tail else ("skipped" if "SKIPPED" in tail or "BLOCKED" in tail else "failed")

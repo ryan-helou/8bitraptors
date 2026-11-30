@@ -2,7 +2,7 @@
  "team": "raptors",
  "name": "iqdeal",
  "record": "5-4",
- "caption": "WORTH IT? 🎮🏀 We gave Immanuel Quickley $175 million. Then he played 33 games.\n\n• July 2024: we re-sign him for 5 years, $175M\n• 2024-25: injuries and a minutes limit, only 33 games\n• Jan 2026: 40 points on 11-of-13 shooting against the Warriors\n• First 10 games this season: 17.6 PPG, 5.6 APG\n\nIs he worth $175M? 👇",
+ "caption": "WORTH IT? 🎮🏀 We gave Immanuel Quickley $175 million. Then he played 33 games.\n\n• July 2024: we re-sign him for 5 years, $175M\n• 2024-25: injuries and a minutes limit, only 33 games\n• Jan 2026: 40 points on 11-of-13 shooting against the Warriors\n• 2025-26: 70 games, all starts\n• First 16 games this season: 17.9 PPG, 6.5 APG\n\nIs he worth $175M? 👇",
  "beats": [
   {
    "kind": "fire",
@@ -39,7 +39,7 @@
    "head": "40 ON 11-OF-13",
    "key": "p:4395724@TOR",
    "name": "QUICKLEY",
-   "badge": "CAREER HIGH",
+   "badge": "11-OF-13",
    "lines": [
     [
      "40",
@@ -61,16 +61,16 @@
    "badge": "OUR GUY",
    "lines": [
     [
-     "17.6",
+     "17.9",
      "PPG"
     ],
     [
-     "5.6",
+     "6.5",
      "APG"
     ]
    ],
-   "vo": "And through ten games this season: seventeen point six points and five point six assists a night.",
-   "dlg": "FIRST 10 GAMES: 17.6 PPG,|5.6 APG."
+   "vo": "Last season he played seventy games. And through sixteen games this season: seventeen point nine points and six point five assists a night.",
+   "dlg": "2025-26: 70 GAMES.|NOW: 17.9 PPG, 6.5 APG."
   },
   {
    "kind": "next",
@@ -94,23 +94,27 @@
    "player": "4395724",
    "season": "2026-27",
    "stat": "GP",
-   "value": 10
+   "value": 16
   },
   {
    "player": "4395724",
    "season": "2026-27",
    "stat": "PTS",
-   "value": 17.6
+   "value": 17.9
   },
   {
    "player": "4395724",
    "season": "2026-27",
    "stat": "AST",
-   "value": 5.6
+   "value": 6.5
   },
   {
    "claim": "July 8, 2024: Quickley re-signed with the Raptors on a 5-year, $175 million contract; in 2024-25 he struggled with injuries, played only 33 games, often on a minutes restriction; January 20, 2026: 40 points (tying his career high) on 11-of-13 shooting in a 145-127 win over the Golden State Warriors, described as the most efficient 40-point game in league history",
    "source": "https://en.wikipedia.org/wiki/Immanuel_Quickley"
+  },
+  {
+   "claim": "Immanuel Quickley 2025-26: 70 games, 70 starts for Toronto",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4395724/stats"
   }
  ]
 }

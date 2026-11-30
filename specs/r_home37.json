@@ -1,0 +1,122 @@
+{
+ "team": "raptors",
+ "name": "home37",
+ "pace": "wolves",
+ "record": "7-11",
+ "caption": "3-7 AT HOME 🎮🏀 Our first 10 home games: 3 wins. On the road we're 4-4.\n\n• Home losses by 5 or less: Boston 98-93, Knicks 112-108, Washington 103-99, Milwaukee 116-111\n• That's 4 of our 7 home losses\n• Our 3 home wins: Chicago by 43, Orlando by 30, Brooklyn by 24\n\nWe're in these games. We're not closing them. What's the fix? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "3-7 AT HOME",
+   "key": "l:TOR",
+   "name": "US",
+   "badge": "10 HOME GAMES",
+   "lines": [
+    [
+     "3-7",
+     "AT HOME"
+    ],
+    [
+     "4-4",
+     "ON THE ROAD"
+    ]
+   ],
+   "vo": "Three and seven at home. Four and four on the road. Why can't we win in our own building?",
+   "dlg": "3-7 AT HOME. 4-4 ON THE ROAD.|WHY CAN'T WE WIN AT HOME?"
+  },
+  {
+   "kind": "hot",
+   "head": "SO CLOSE",
+   "rows": [
+    {
+     "logo": "l:BOS",
+     "name": "VS BOSTON",
+     "sub": "98-93",
+     "val": "-5",
+     "w": 0
+    },
+    {
+     "logo": "l:NYK",
+     "name": "VS NEW YORK",
+     "sub": "112-108",
+     "val": "-4",
+     "w": 0
+    },
+    {
+     "logo": "l:WSH",
+     "name": "VS WASHINGTON",
+     "sub": "103-99",
+     "val": "-4",
+     "w": 0
+    },
+    {
+     "logo": "l:MIL",
+     "name": "VS MILWAUKEE",
+     "sub": "116-111",
+     "val": "-5",
+     "w": 0
+    }
+   ],
+   "vo": "Boston by five. The Knicks by four. Washington by four. Milwaukee by five. All in Toronto.",
+   "dlg": "BOSTON. NEW YORK. WASHINGTON.|MILWAUKEE. ALL AT HOME."
+  },
+  {
+   "kind": "fire",
+   "head": "THE PATTERN",
+   "key": "l:TOR",
+   "name": "US",
+   "badge": "HOME LOSSES",
+   "lines": [
+    [
+     "4 OF 7",
+     "BY 5 OR LESS"
+    ]
+   ],
+   "vo": "That's four of our seven home losses by five points or less. We're in these games. We're just not closing them.",
+   "dlg": "4 OF 7 HOME LOSSES:|5 POINTS OR LESS."
+  },
+  {
+   "kind": "fire",
+   "head": "WHEN WE WIN",
+   "key": "l:TOR",
+   "name": "US",
+   "badge": "HOME WINS",
+   "lines": [
+    [
+     "43",
+     "VS CHICAGO"
+    ],
+    [
+     "24",
+     "VS BROOKLYN"
+    ]
+   ],
+   "vo": "And when we do win at home, it's a blowout. Chicago by forty-three. Orlando by thirty. Brooklyn by twenty-four.",
+   "dlg": "OUR 3 HOME WINS: BY 43,|BY 30 AND BY 24."
+  },
+  {
+   "kind": "next",
+   "head": "THE FIX?",
+   "logo": "l:TOR",
+   "rec": "3-7",
+   "ntxt": "AT",
+   "nday": "HOME",
+   "vo": "We win big or lose close. So what's the fix: Kawhi back healthy, or a real closer? Comment below.",
+   "dlg": "KAWHI BACK, OR A CLOSER?|WHAT'S THE FIX?"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Raptors 2026-27 first 10 home games: 3-7 (wins CHI 135-92 by 43, ORL 129-99 by 30, BKN 124-100 by 24; losses ORL 121-114, MEM 118-102, BOS 98-93 by 5, NYK 112-108 by 4, NYK 111-102, WSH 103-99 by 4, MIL 116-111 by 5). Road: 4-4. 4 of 7 home losses by 5 or less. Overall 7-11",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/tor/schedule"
+  },
+  {
+   "claim": "Kawhi Leonard listed Out on the Raptors roster",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/28/roster"
+  },
+  {
+   "claim": "layout flag values 0 (loss rows)",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/tor/schedule"
+  }
+ ]
+}
