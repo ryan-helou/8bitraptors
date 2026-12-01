@@ -1,0 +1,195 @@
+{
+ "team": "warriors",
+ "name": "news_curry_dec7",
+ "template": "fmt_news_drop.html",
+ "pace": "wolves",
+ "record": "11-9",
+ "caption": "THE DROP: Steph has a return date 🏀\n\n📰 He said Sunday he's targeting Dec 7 at New Orleans. If not, Dec 10 at home vs Denver\n🩹 Torn oblique, 1st quarter at Houston on Nov 11. Tuesday vs the Jazz is his 9th straight missed game\n🔥 Before it: 27.8 PPG, 45.7% from three, 76 of 77 at the line\n📉 8-3 when he went down. 11-9 now\n🚨 Last night Gui Santos beat the buzzer and we beat the Clippers 105-103\n\nCan we win one more without him? 👇",
+ "beats": [
+  {
+   "kind": "nd_title",
+   "pal": {
+    "accent": "#ffc72c",
+    "sky": "#0f2a5e",
+    "panel": "#1d428a"
+   },
+   "slots": [
+    {
+     "txt": "8-3",
+     "lab": "BEFORE"
+    },
+    {
+     "txt": "11-9",
+     "lab": "NOW"
+    },
+    {
+     "txt": "9",
+     "lab": "GAMES OUT"
+    }
+   ],
+   "sel": {
+    "slots": [
+     99,
+     99,
+     99
+    ],
+    "cps": 55
+   },
+   "vo": "Steph just gave us a return date. So when is he back?",
+   "dlg": "STEPH JUST GAVE US A|RETURN DATE. WHEN?",
+   "top": "STEPH HAS A DATE",
+   "sub": "WHEN IS HE BACK?"
+  },
+  {
+   "kind": "nd_title",
+   "slots": [
+    {
+     "txt": "8-3",
+     "lab": "BEFORE"
+    },
+    {
+     "txt": "11-9",
+     "lab": "NOW"
+    },
+    {
+     "txt": "9",
+     "lab": "GAMES OUT"
+    }
+   ],
+   "sel": {
+    "slots": [
+     0.2,
+     1.6,
+     3.0
+    ],
+    "cps": 55
+   },
+   "wipeOut": true,
+   "vo": "Remember, we were 8 and 3 when he went down. 11 and 9 now. And Tuesday makes 9 straight games without him.",
+   "dlg": "8-3 WHEN HE WENT DOWN. 11-9|NOW. TUESDAY: 9 GAMES OUT.",
+   "top": "STEPH HAS A DATE",
+   "sub": "WHEN IS HE BACK?"
+  },
+  {
+   "kind": "nd_date",
+   "wipeIn": true,
+   "month": "NOV 2026",
+   "day": "11",
+   "dow": "WED",
+   "chip": "THE INJURY",
+   "label": "AT HOUSTON",
+   "sel": {
+    "label": 1.2,
+    "cps": 55
+   },
+   "vo": "November 11 in Houston. A torn oblique, in the first quarter.",
+   "dlg": "NOV 11 AT HOUSTON: A TORN|OBLIQUE IN THE 1ST QUARTER."
+  },
+  {
+   "kind": "nd_item",
+   "tag": "BEFORE IT",
+   "key": "p:3975",
+   "bg": "#1d428a",
+   "calls": [
+    {
+     "txt": "27.8 PPG",
+     "pt": "chest"
+    },
+    {
+     "txt": "45.7% 3PT",
+     "pt": "word"
+    },
+    {
+     "txt": "76 OF 77 FT",
+     "pt": "side"
+    }
+   ],
+   "sel": {
+    "calls": [
+     0.6,
+     2.2,
+     3.8
+    ],
+    "cps": 55
+   },
+   "fadeOut": true,
+   "vo": "Before it, he was putting up 27.8 a night, 45.7 percent from three, and 76 of 77 at the line.",
+   "dlg": "27.8 A NIGHT. 45.7% FROM 3.|76 OF 77 AT THE LINE."
+  },
+  {
+   "kind": "nd_catch",
+   "fadeIn": true,
+   "sign": "LAST NIGHT",
+   "chipL": "105-103",
+   "chipR": "SANTOS AT THE BUZZER",
+   "sel": {
+    "chipL": 0.4,
+    "chipR": 1.4,
+    "cps": 55
+   },
+   "wipeOut": true,
+   "vo": "Last night we held on without him. Santos at the buzzer, 105 to 103 over the Clippers.",
+   "dlg": "LAST NIGHT: GUI SANTOS AT THE|BUZZER. 105-103 OVER LA."
+  },
+  {
+   "kind": "nd_date",
+   "wipeIn": true,
+   "month": "DEC 2026",
+   "day": "7",
+   "dow": "MON",
+   "chip": "THE TARGET",
+   "label": "AT NEW ORLEANS",
+   "sel": {
+    "label": 1.6,
+    "cps": 55
+   },
+   "vo": "Now the target: December 7, at New Orleans.",
+   "dlg": "THE TARGET: DEC 7|AT NEW ORLEANS."
+  },
+  {
+   "kind": "nd_catch",
+   "sign": "THE BACKUP",
+   "chipL": "DEC 10",
+   "chipR": "HOME VS DENVER",
+   "sel": {
+    "chipL": 0.3,
+    "chipR": 1.2,
+    "cps": 55
+   },
+   "vo": "If not that, December 10 at home against Denver.",
+   "dlg": "IF NOT THAT: DEC 10|AT HOME VS DENVER."
+  },
+  {
+   "kind": "nd_catch",
+   "sign": "ONE MORE FIRST",
+   "chipL": "JAZZ TUESDAY",
+   "chipR": "CAN WE WIN IT?",
+   "sel": {
+    "chipL": 0.4,
+    "chipR": 2.2,
+    "cps": 55
+   },
+   "fadeOut": true,
+   "vo": "First, one more game without him. The Jazz on Tuesday. Can we win it?",
+   "dlg": "FIRST: ONE MORE WITHOUT HIM.|JAZZ TUESDAY. CAN WE WIN IT?"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "ESPN (Anthony Slater, Nov 29, 2026, Sunday): Curry said he is targeting a Dec. 7 (December 7, 2026, a Monday) road game at the New Orleans Pelicans; if not, Denver at home on Dec. 10 (December 10, 2026). Quote: 'New Orleans is the next checkpoint... If not, Denver.'",
+   "source": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans"
+  },
+  {
+   "claim": "ESPN: Curry suffered a torn oblique in the first (1st) quarter of a Nov. 11 (Nov 11, 2026, a Wednesday) road loss to the Houston Rockets. The home Utah Jazz game Tuesday (Dec 1) will be his ninth (9th) consecutive missed game.",
+   "source": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans"
+  },
+  {
+   "claim": "ESPN: at the time of the injury Curry was averaging 27.8 points, shooting 45.7% from 3 (three) and hit 76 of his 77 free throw attempts.",
+   "source": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans"
+  },
+  {
+   "claim": "ESPN: Warriors were 8-3 entering the Nov 11 Houston game (on an eight-game winning streak); after beating the LA Clippers 105-103 Sunday night on a Gui Santos reverse layup at the buzzer they are 11-9.",
+   "source": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans"
+  }
+ ]
+}

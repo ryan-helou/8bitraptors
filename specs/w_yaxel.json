@@ -1,9 +1,29 @@
 {
  "team": "warriors",
  "name": "yaxel",
- "record": "7-3",
- "caption": "PICK 11 🎮🏀 Junior college. Then UAB. Then a title at Michigan. Now he's our starter.\n\n• 3 years at Arizona Western, a junior college: NJCAA all-time record 870 rebounds\n• 2026: national champion and Big Ten Player of the Year at Michigan\n• 2026 draft: we take him at #11\n• Rookie year so far: 21.2 PPG, 7.2 RPG, 40.4 3P%, 37 against the Clippers\n\nSteal of the draft? 👇",
+ "pace": "wolves",
+ "record": "11-9",
+ "caption": "26 AND 8. FROM A ROOKIE. 🎮🏀 Yaxel Lendeborg in our 105-103 win over the Clippers.\n\n• We drafted him 11th in June 2026, out of Michigan\n• All 20 games: 19.3 PPG, 7.4 RPG\n• With Steph out, nobody available scores more for us\n\nRookie of the Year? 👇",
  "beats": [
+  {
+   "kind": "fire",
+   "head": "26 AND 8",
+   "key": "p:5175737@GSW",
+   "name": "YAXEL",
+   "badge": "VS CLIPPERS",
+   "lines": [
+    [
+     "26",
+     "POINTS"
+    ],
+    [
+     "8",
+     "REBOUNDS"
+    ]
+   ],
+   "vo": "Twenty-six points and eight rebounds in our two-point win over the Clippers. From a rookie.",
+   "dlg": "26 AND 8 VS THE CLIPPERS.|FROM A ROOKIE."
+  },
   {
    "kind": "fire",
    "head": "PICK 11",
@@ -12,105 +32,110 @@
    "badge": "2026 DRAFT",
    "lines": [
     [
-     "#11",
-     "2026 DRAFT"
+     "11",
+     "PICK"
     ]
    ],
-   "vo": "Three years at a junior college. Now he's our starting forward.",
-   "dlg": "JUNIOR COLLEGE...|NOW OUR STARTER."
+   "vo": "We drafted Yaxel Lendeborg eleventh in June, out of Michigan.",
+   "dlg": "DRAFTED 11TH IN JUNE.|OUT OF MICHIGAN."
   },
   {
    "kind": "fire",
-   "head": "JUCO LEGEND",
+   "head": "EVERY GAME",
    "key": "p:5175737@GSW",
    "name": "YAXEL",
-   "badge": "ARIZONA WESTERN",
+   "badge": "20 GAMES",
    "lines": [
     [
-     "870",
-     "REBOUNDS"
-    ]
-   ],
-   "vo": "At Arizona Western, he grabs eight hundred seventy rebounds. The most in junior college history.",
-   "dlg": "870 REBOUNDS:|A JUCO RECORD!"
-  },
-  {
-   "kind": "fire",
-   "head": "CHAMPION",
-   "key": "p:5175737@GSW",
-   "name": "YAXEL",
-   "badge": "BIG TEN POY",
-   "lines": [
-    [
-     "2026",
-     "NCAA CHAMP"
-    ]
-   ],
-   "vo": "Then UAB. Then Michigan, where he wins a national title. We take him eleventh.",
-   "dlg": "2026: NATIONAL CHAMP.|WE TAKE HIM AT 11."
-  },
-  {
-   "kind": "fire",
-   "head": "ROOKIE YEAR",
-   "key": "p:5175737@GSW",
-   "name": "YAXEL",
-   "badge": "OUR GUY",
-   "lines": [
-    [
-     "21.2",
+     "19.3",
      "PPG"
     ],
     [
-     "40.4",
-     "3P%"
+     "7.4",
+     "RPG"
     ]
    ],
-   "vo": "Ten games in: twenty-one point two points a night, forty percent from three, and thirty-seven against the Clippers.",
-   "dlg": "ROOKIE: 21.2 PPG, 40.4 3P%.|37 VS THE CLIPPERS!"
+   "vo": "He's played all twenty games: nineteen point three points and seven point four rebounds a night.",
+   "dlg": "ALL 20 GAMES:|19.3 PPG, 7.4 RPG."
+  },
+  {
+   "kind": "fire",
+   "head": "WITH STEPH OUT",
+   "key": "p:5175737@GSW",
+   "name": "YAXEL",
+   "badge": "OUR TOP SCORER",
+   "lines": [
+    [
+     "19.3",
+     "YAXEL"
+    ],
+    [
+     "16.2",
+     "NEXT BEST"
+    ]
+   ],
+   "vo": "With Steph out, nobody we have available scores more. Next best is Podziemski at sixteen point two.",
+   "dlg": "WITH STEPH OUT, HE'S OUR TOP SCORER.|NEXT: PODZIEMSKI, 16.2."
   },
   {
    "kind": "next",
-   "head": "OUR ROOKIE",
+   "head": "ROY?",
    "logo": "l:GSW",
-   "rec": "#11",
-   "ntxt": "YAXEL",
-   "nday": "2026 PICK",
-   "vo": "Steal of the draft? Comment below.",
-   "dlg": "STEAL OF THE DRAFT?|COMMENT BELOW!"
+   "rec": "19.3",
+   "ntxt": "ROOKIE OF",
+   "nday": "THE YEAR?",
+   "vo": "Nineteen point three as a rookie. Rookie of the Year? Comment below.",
+   "dlg": "19.3 AS A ROOKIE.|ROOKIE OF THE YEAR? COMMENT BELOW."
   }
  ],
  "facts": [
   {
+   "game": "401910059",
+   "player": "5175737",
+   "stat": "PTS",
+   "value": 26
+  },
+  {
+   "game": "401910059",
+   "player": "5175737",
+   "stat": "REB",
+   "value": 8
+  },
+  {
+   "game": "401910059",
+   "score": "105-103"
+  },
+  {
    "player": "5175737",
    "season": "2026-27",
    "stat": "PTS",
-   "value": 21.2
+   "value": 19.3
   },
   {
    "player": "5175737",
    "season": "2026-27",
    "stat": "REB",
-   "value": 7.2
+   "value": 7.4
   },
   {
    "player": "5175737",
    "season": "2026-27",
-   "stat": "3P%",
-   "value": 40.4
+   "stat": "GP",
+   "value": 20
   },
   {
-   "game": "401909905",
-   "player": "5175737",
+   "player": "4709138",
+   "season": "2026-27",
    "stat": "PTS",
-   "value": 37
+   "value": 16.2
   },
   {
-   "claim": "Lendeborg played 3 seasons at Arizona Western (junior college) with an NJCAA all-time record 870 rebounds; then UAB and Michigan; 2026 NCAA champion and Big Ten Player of the Year; drafted 11th overall in 2026 by Golden State",
+   "claim": "Yaxel Lendeborg: drafted 11th overall (pick 11) by the Golden State Warriors in the 2026 NBA draft (June 2026) out of Michigan; rookie",
    "source": "https://en.wikipedia.org/wiki/Yaxel_Lendeborg"
   },
   {
-   "claim": "Ten games played this season",
-   "source": "https://www.espn.com/nba/player/gamelog/_/id/5175737"
+   "claim": "Warriors roster 2026-27: Stephen Curry (27.8 PPG) listed out; among available players Lendeborg leads at 19.3, next Brandin Podziemski 16.2; 105-103 win over the Clippers by 2 (two-point)",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/gs/roster"
   }
  ]
 }

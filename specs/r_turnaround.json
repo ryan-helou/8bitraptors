@@ -1,0 +1,166 @@
+{
+ "team": "raptors",
+ "name": "turnaround",
+ "pace": "wolves",
+ "record": "8-11",
+ "caption": "1ST AND 3RD IN THE WEST. BACK TO BACK. 🎮🏀 Tonight at Houston (15-5). Tomorrow at San Antonio (17-4). We've won 3 of our last 4.\n\n• Before that: 6 straight losses (Memphis, Boston, Philly, Knicks twice, Washington)\n• Since: W at Detroit 105-102, L vs Milwaukee, W vs Brooklyn 124-100, W vs Denver 118-105\n• We're 8-11, 9th in the East, 1 game behind Orlando for 7th\n\nAre we back? These two nights tell us. 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "1ST + 3RD IN THE WEST",
+   "key": "l:TOR",
+   "name": "US",
+   "badge": "BACK TO BACK",
+   "lines": [
+    [
+     "15-5",
+     "AT HOUSTON"
+    ],
+    [
+     "17-4",
+     "AT SAN ANTONIO"
+    ]
+   ],
+   "vo": "Tonight Houston. Tomorrow San Antonio. Third and first in the West, back to back. And we've won three of our last four.",
+   "dlg": "TONIGHT: AT HOUSTON (15-5).|TOMORROW: AT SAN ANTONIO (17-4)."
+  },
+  {
+   "kind": "hot",
+   "head": "SINCE THE SKID",
+   "rows": [
+    {
+     "logo": "l:DET",
+     "name": "AT DETROIT",
+     "sub": "105-102",
+     "val": "W",
+     "w": 1
+    },
+    {
+     "logo": "l:MIL",
+     "name": "VS MILWAUKEE",
+     "sub": "111-116",
+     "val": "L",
+     "w": 0
+    },
+    {
+     "logo": "l:BKN",
+     "name": "VS BROOKLYN",
+     "sub": "124-100",
+     "val": "W",
+     "w": 1
+    },
+    {
+     "logo": "l:DEN",
+     "name": "VS DENVER",
+     "sub": "118-105",
+     "val": "W",
+     "w": 1
+    }
+   ],
+   "vo": "A three-point win at Detroit. A loss to Milwaukee. Then Brooklyn by twenty-four and Denver by thirteen.",
+   "dlg": "W AT DETROIT. L VS MILWAUKEE.|W BROOKLYN. W DENVER."
+  },
+  {
+   "kind": "fire",
+   "head": "BEFORE THAT",
+   "key": "l:TOR",
+   "name": "US",
+   "badge": "NOV 10-19",
+   "lines": [
+    [
+     "0-6",
+     "THE SKID"
+    ],
+    [
+     "3-1",
+     "SINCE"
+    ]
+   ],
+   "vo": "Before that, we'd lost six straight.",
+   "dlg": "BEFORE THAT:|6 STRAIGHT LOSSES."
+  },
+  {
+   "kind": "fire",
+   "head": "THE EAST",
+   "key": "l:TOR",
+   "name": "US",
+   "badge": "9TH IN THE EAST",
+   "lines": [
+    [
+     "8-11",
+     "RECORD"
+    ],
+    [
+     "1",
+     "GAME BACK OF 7TH"
+    ]
+   ],
+   "vo": "We're eight and eleven, ninth in the East, one game behind Orlando for seventh.",
+   "dlg": "8-11. 9TH IN THE EAST.|1 GAME BEHIND ORLANDO FOR 7TH."
+  },
+  {
+   "kind": "next",
+   "head": "REAL OR NOT?",
+   "logo": "l:TOR",
+   "rec": "3-1",
+   "ntxt": "TEST",
+   "nday": "TONIGHT",
+   "vo": "Three and one. Now two of the West's top three, on back-to-back nights. Are we back? Comment below.",
+   "dlg": "HOUSTON + SAN ANTONIO TELL US.|ARE WE BACK? COMMENT BELOW."
+  }
+ ],
+ "facts": [
+  {
+   "game": "401909955",
+   "score": "118-102"
+  },
+  {
+   "game": "401909968",
+   "score": "98-93"
+  },
+  {
+   "game": "401909976",
+   "score": "123-112"
+  },
+  {
+   "game": "401909990",
+   "score": "112-108"
+  },
+  {
+   "game": "401910002",
+   "score": "111-102"
+  },
+  {
+   "game": "401910012",
+   "score": "103-99"
+  },
+  {
+   "game": "401909308",
+   "score": "105-102"
+  },
+  {
+   "game": "401910039",
+   "score": "116-111"
+  },
+  {
+   "game": "401909329",
+   "score": "124-100"
+  },
+  {
+   "game": "401910057",
+   "score": "118-105"
+  },
+  {
+   "claim": "Raptors 2026-27 schedule: lost 6 straight Nov 10-19 (MEM, BOS, PHI, NY, NY, WSH) 0-6; since: W at DET 105-102 (by 3), L vs MIL, W vs BKN 124-100 (by 24), W vs DEN 118-105 (by 13): 3-1, 3 of 4; record 8-11; next Tue Dec 1 at Houston 8:30 PM ET (tonight), Wed Dec 2 at San Antonio 8 PM ET (tomorrow), back-to-back",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/tor/schedule"
+  },
+  {
+   "claim": "NBA standings Nov 30, 2026: East 7 ORL 9-10, 8 CLE 9-11, 9 TOR 8-11 (1 game behind Orlando for 7th, 9th); West 1 SA 17-4, 3 HOU 15-5 (1st, 3rd)",
+   "source": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
+  },
+  {
+   "claim": "row flags: 1 = win, 0 = loss",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/tor/schedule"
+  }
+ ]
+}

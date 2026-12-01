@@ -2,8 +2,8 @@
  "team": "raptors",
  "name": "big3",
  "pace": "wolves",
- "record": "7-11",
- "caption": "2 GAMES TOGETHER 🎮🏀 Kawhi, Scottie and RJ have played 2 games together this season. We won both.\n\n• Opening night: Chicago 135-92. Kawhi 23, Scottie 23, RJ 20\n• Game 2: at Washington 112-102. Scottie 28, RJ 23, Kawhi 16\n• Every other game: 5-11\n• Kawhi has played 2 of our 18. Scottie 13. RJ 14\n\nHow good are we with all 3? 👇",
+ "record": "8-11",
+ "caption": "2 GAMES TOGETHER 🎮🏀 Kawhi, Scottie and RJ have played 2 games together this season. We won both.\n\n• Opening night: Chicago 135-92. Kawhi 23, Scottie 23, RJ 20\n• Game 2: at Washington 112-102. Scottie 28, RJ 23, Kawhi 16\n• Every other game: 6-11\n• Kawhi has played 2 of our 19. Scottie 14. RJ 14\n\nHow good are we with all 3? 👇",
  "beats": [
   {
    "kind": "fire",
@@ -17,12 +17,12 @@
      "ALL 3 PLAY"
     ],
     [
-     "5-11",
+     "6-11",
      "EVERY OTHER GAME"
     ]
    ],
-   "vo": "Kawhi, Scottie and RJ have played two games together this season. We won both. Every other game? Five and eleven.",
-   "dlg": "ALL 3 TOGETHER: 2-0.|EVERY OTHER GAME: 5-11."
+   "vo": "Kawhi, Scottie and RJ have played two games together this season. We won both. Every other game? Six and eleven.",
+   "dlg": "ALL 3 TOGETHER: 2-0.|EVERY OTHER GAME: 6-11."
   },
   {
    "kind": "fire",
@@ -59,19 +59,19 @@
    "head": "SINCE THEN",
    "key": "p:4433134@TOR",
    "name": "SCOTTIE",
-   "badge": "18 GAMES",
+   "badge": "19 GAMES",
    "lines": [
     [
      "2",
      "KAWHI GAMES"
     ],
     [
-     "13",
+     "14",
      "SCOTTIE GAMES"
     ]
    ],
-   "vo": "Since then, Kawhi hasn't played. Scottie has missed five games, RJ four. The three of them haven't shared the floor since October twenty-third.",
-   "dlg": "KAWHI: 2 OF 18. SCOTTIE: 13.|RJ: 14. NOT TOGETHER SINCE OCT 23."
+   "vo": "Since then, Kawhi hasn't played. Scottie has missed five games, RJ five. The three of them haven't shared the floor since October twenty-third.",
+   "dlg": "KAWHI: 2 OF 19. SCOTTIE: 14.|RJ: 14. NOT TOGETHER SINCE OCT 23."
   },
   {
    "kind": "next",
@@ -139,7 +139,7 @@
    "player": "4433134",
    "season": "2026-27",
    "stat": "GP",
-   "value": 13
+   "value": 14
   },
   {
    "player": "4395625",
@@ -148,7 +148,7 @@
    "value": 14
   },
   {
-   "claim": "From ESPN box scores of all 18 Raptors games: Kawhi Leonard, Scottie Barnes and RJ Barrett all played only on Oct 21 (vs CHI, 135-92, won by 43) and Oct 23 (at WSH, 112-102), 2-0; every other game 5-11 (overall 7-11); Scottie missed 5 games, RJ 4 (missed 4 of 18); Kawhi 2 of 18",
+   "claim": "From ESPN box scores of all 19 Raptors games: Kawhi Leonard, Scottie Barnes and RJ Barrett all played only on Oct 21 (vs CHI, 135-92, won by 43) and Oct 23 (at WSH, 112-102), 2-0; every other game 6-11 (overall 8-11, incl. Nov 29 DEN 118-105 without Kawhi and RJ); Scottie missed 5 games, RJ 5 (missed 5 of 19); Kawhi 2 of 19",
    "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/tor/schedule"
   },
   {

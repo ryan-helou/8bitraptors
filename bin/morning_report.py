@@ -80,6 +80,9 @@ if "--no-send" not in sys.argv: notify("morning report", msg)
 # Self-improving loop, daily half (2026-11-23): score formats, re-order the next 7 days, flag a refill. No Claude tokens.
 try: subprocess.run([sys.executable, "-I", str(ROOT / "bin/learn.py")], cwd=str(ROOT), capture_output=True, timeout=300)
 except Exception as e: print("learn.py failed:", e)
+# Queue upkeep (2026-11-30): refresh stale stats in the next 3 days' reels (rebuild + re-queue), then fill short days.
+try: subprocess.run([sys.executable, "-I", str(ROOT / "bin/upkeep.py")], cwd=str(ROOT), capture_output=True, timeout=2400)
+except Exception as e: print("upkeep.py failed:", e)
 # Self-check (2026-11-23): notify Ryan only if a part of the system is failing.
 try: subprocess.run([sys.executable, "-I", str(ROOT / "bin/health.py")], cwd=str(ROOT), capture_output=True, timeout=300)
 except Exception as e: print("health.py failed:", e)

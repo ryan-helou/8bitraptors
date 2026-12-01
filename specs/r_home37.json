@@ -2,18 +2,18 @@
  "team": "raptors",
  "name": "home37",
  "pace": "wolves",
- "record": "7-11",
- "caption": "3-7 AT HOME 🎮🏀 Our first 10 home games: 3 wins. On the road we're 4-4.\n\n• Home losses by 5 or less: Boston 98-93, Knicks 112-108, Washington 103-99, Milwaukee 116-111\n• That's 4 of our 7 home losses\n• Our 3 home wins: Chicago by 43, Orlando by 30, Brooklyn by 24\n\nWe're in these games. We're not closing them. What's the fix? 👇",
+ "record": "8-11",
+ "caption": "4-7 AT HOME 🎮🏀 Our first 11 home games: 4 wins. On the road we're 4-4.\n\n• Home losses by 5 or less: Boston 98-93, Knicks 112-108, Washington 103-99, Milwaukee 116-111\n• That's 4 of our 7 home losses\n• Our 4 home wins: Chicago by 43, Orlando by 30, Brooklyn by 24, Denver by 13\n\nWe're in these games. We're not closing them. What's the fix? 👇",
  "beats": [
   {
    "kind": "fire",
-   "head": "3-7 AT HOME",
+   "head": "4-7 AT HOME",
    "key": "l:TOR",
    "name": "US",
-   "badge": "10 HOME GAMES",
+   "badge": "11 HOME GAMES",
    "lines": [
     [
-     "3-7",
+     "4-7",
      "AT HOME"
     ],
     [
@@ -21,8 +21,8 @@
      "ON THE ROAD"
     ]
    ],
-   "vo": "Three and seven at home. Four and four on the road. Why can't we win in our own building?",
-   "dlg": "3-7 AT HOME. 4-4 ON THE ROAD.|WHY CAN'T WE WIN AT HOME?"
+   "vo": "Four and seven at home. Four and four on the road. Why can't we win in our own building?",
+   "dlg": "4-7 AT HOME. 4-4 ON THE ROAD.|WHY CAN'T WE WIN AT HOME?"
   },
   {
    "kind": "hot",
@@ -91,14 +91,14 @@
      "VS BROOKLYN"
     ]
    ],
-   "vo": "And when we do win at home, it's a blowout. Chicago by forty-three. Orlando by thirty. Brooklyn by twenty-four.",
-   "dlg": "OUR 3 HOME WINS: BY 43,|BY 30 AND BY 24."
+   "vo": "And when we do win at home, we win big. Chicago by forty-three. Orlando by thirty. Brooklyn by twenty-four. Denver by thirteen.",
+   "dlg": "OUR 4 HOME WINS: BY 43,|30, 24 AND 13."
   },
   {
    "kind": "next",
    "head": "THE FIX?",
    "logo": "l:TOR",
-   "rec": "3-7",
+   "rec": "4-7",
    "ntxt": "AT",
    "nday": "HOME",
    "vo": "We win big or lose close. So what's the fix: Kawhi back healthy, or a real closer? Comment below.",
@@ -107,7 +107,7 @@
  ],
  "facts": [
   {
-   "claim": "Raptors 2026-27 first 10 home games: 3-7 (wins CHI 135-92 by 43, ORL 129-99 by 30, BKN 124-100 by 24; losses ORL 121-114, MEM 118-102, BOS 98-93 by 5, NYK 112-108 by 4, NYK 111-102, WSH 103-99 by 4, MIL 116-111 by 5). Road: 4-4. 4 of 7 home losses by 5 or less. Overall 7-11",
+   "claim": "Raptors 2026-27 first 11 home games: 4-7 (wins CHI 135-92 by 43, ORL 129-99 by 30, BKN 124-100 by 24, DEN 118-105 by 13 on Nov 29; losses ORL 121-114, MEM 118-102, BOS 98-93 by 5, NYK 112-108 by 4, NYK 111-102, WSH 103-99 by 4, MIL 116-111 by 5). Road: 4-4. 4 of 7 home losses by 5 or less. Overall 8-11",
    "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/tor/schedule"
   },
   {

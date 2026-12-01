@@ -2,27 +2,27 @@
  "team": "warriors",
  "name": "withoutsteph",
  "pace": "wolves",
- "record": "10-9",
- "caption": "7-3 WITH STEPH 🎮🏀 Without him: 3-6.\n\n• Steph, 10 games: 27.8 PPG, 45.7% from three\n• Since his last game (Nov 12 at Houston): 2-5\n• Four straight blowout losses: San Antonio by 38, New Orleans by 21, Dallas by 22, Memphis by 28\n• Steph is ruled out for at least our next 3 games (ESPN)\n• Yaxel Lendeborg, rookie: 18.9 PPG, 7.4 RPG\n\nCan we hold on until Steph's back? 👇",
+ "record": "11-9",
+ "caption": "7-3 WITH STEPH 🎮🏀 Without him: 4-6.\n\n• Steph, 10 games: 27.8 PPG, 45.7% from three\n• Since his last game (Nov 12 at Houston): 3-5\n• Four straight blowout losses: San Antonio by 38, New Orleans by 21, Dallas by 22, Memphis by 28\n• Steph is still out\n• Yaxel Lendeborg, rookie: 19.3 PPG, 7.4 RPG\n\nCan we hold on until Steph's back? 👇",
  "beats": [
   {
    "kind": "fire",
    "head": "WITH VS WITHOUT",
    "key": "p:3975@GSW",
    "name": "STEPH",
-   "badge": "FIRST 19 GAMES",
+   "badge": "FIRST 20 GAMES",
    "lines": [
     [
      "7-3",
      "WITH STEPH"
     ],
     [
-     "3-6",
+     "4-6",
      "WITHOUT"
     ]
    ],
-   "vo": "Seven and three with Steph. Three and six without him.",
-   "dlg": "7-3 WITH STEPH.|3-6 WITHOUT HIM."
+   "vo": "Seven and three with Steph. Four and six without him.",
+   "dlg": "7-3 WITH STEPH.|4-6 WITHOUT HIM."
   },
   {
    "kind": "fire",
@@ -87,7 +87,7 @@
    "badge": "ROOKIE",
    "lines": [
     [
-     "18.9",
+     "19.3",
      "PPG"
     ],
     [
@@ -95,18 +95,18 @@
      "RPG"
     ]
    ],
-   "vo": "Since then: a one-point win over Boston, a win over Sacramento, and a twenty-two point loss at Portland. Rookie Yaxel Lendeborg is giving us eighteen point nine a night.",
-   "dlg": "BEAT BOSTON + SACRAMENTO.|LOST AT PORTLAND BY 22."
+   "vo": "Since then: a one-point win over Boston, a win over Sacramento, a twenty-two point loss at Portland, and a two-point win over the Clippers. Rookie Yaxel Lendeborg is giving us nineteen point three a night.",
+   "dlg": "BEAT BOSTON, SACRAMENTO + LAC.|LOST AT PORTLAND BY 22."
   },
   {
    "kind": "next",
    "head": "HOLD ON?",
    "logo": "l:GSW",
-   "rec": "10-9",
-   "ntxt": "STEPH OUT",
-   "nday": "NEXT 3+",
-   "vo": "And Steph is ruled out for at least our next three games. Ten and nine. Can we hold on until he's back? Comment below.",
-   "dlg": "STEPH: OUT AT LEAST 3 MORE.|CAN WE HOLD ON?"
+   "rec": "11-9",
+   "ntxt": "STEPH",
+   "nday": "STILL OUT",
+   "vo": "And Steph is still out. Eleven and nine. Can we hold on until he's back? Comment below.",
+   "dlg": "STEPH: STILL OUT.|CAN WE HOLD ON?"
   }
  ],
  "facts": [
@@ -132,7 +132,7 @@
    "player": "5175737",
    "season": "2026-27",
    "stat": "PTS",
-   "value": 18.9
+   "value": 19.3
   },
   {
    "player": "5175737",
@@ -141,7 +141,7 @@
    "value": 7.4
   },
   {
-   "claim": "Warriors 2026-27 first 19 games, 10-9: with Stephen Curry 7-3, without him 3-6 (DNP vs PHX Oct 25, LAC Nov 2, and every game after Nov 12 (12) at Houston, his last game). Since Nov 12: lost at SA 123-85 (38), at NO 115-94 (21), at DAL 116-94 (22), at MEM 126-98 (28), beat BOS 88-87 (one point), beat SAC 129-110 (19), lost at POR 116-94: 2-5. Steph 45.7% from three is 46 percent rounded",
+   "claim": "Warriors 2026-27 first 20 games, 11-9: with Stephen Curry 7-3, without him 4-6 (DNP vs PHX Oct 25, LAC Nov 2, and every game after Nov 12 (12) at Houston, his last game). Since Nov 12: lost at SA 123-85 (38), at NO 115-94 (21), at DAL 116-94 (22), at MEM 126-98 (28), beat BOS 88-87 (one point), beat SAC 129-110 (19), lost at POR 116-94, beat LAC 105-103 (two points, Nov 29): 3-5. Steph 45.7% from three is 46 percent rounded",
    "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/gs/schedule"
   },
   {
@@ -149,7 +149,7 @@
    "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/gs/schedule"
   },
   {
-   "claim": "ESPN injuries: Curry (abdomen/oblique) ruled out for each of the Warriors next three (3) games; Warriors 10-9; Portland loss 116-94 by 22",
+   "claim": "ESPN injuries: Curry (abdomen/oblique) still out (DNP Nov 29 vs LAC); Warriors 11-9; Portland loss 116-94 by 22",
    "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries"
   }
  ]

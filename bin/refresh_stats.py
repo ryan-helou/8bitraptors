@@ -26,6 +26,29 @@ def fix_text(s, old, new, stat):
     return s, n
 
 
+ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+
+
+def words(num):
+    """How a voice line says a stat: 17 -> seventeen, 6.9 -> six point nine, 23.5 -> twenty-three point five."""
+    whole, _, dec = num.partition(".")
+    def w(n):
+        n = int(n)
+        if n < 20: return ONES[n]
+        if n < 100: return TENS[n // 10] + ("-" + ONES[n % 10] if n % 10 else "")
+        return ONES[n // 100] + " hundred" + (" " + w(n % 100) if n % 100 else "")
+    return w(whole) + ("" if not dec else " point " + " ".join(ONES[int(c)] for c in dec))
+
+
+def fix_words(s, old, new, stat):
+    """The same swap as fix_text, for the spelled-out number in a voice line (2026-11-30: IQ + Shead had to be fixed by hand)."""
+    o, nw = words(old), words(new)
+    if "." in old or stat.endswith("%"): return re.subn(rf"(?<![\w-]){re.escape(o)}(?![\w-])", nw, s, flags=re.I)
+    w = WORD.get(stat)
+    return re.subn(rf"(?<![\w-]){re.escape(o)}(\s+(?:{w})\b)", nw + r"\1", s, flags=re.I) if w else (s, 0)
+
+
 def refresh(spec):
     spec = ROOT / spec; out = check(spec)
     if "facts OK" in out: return "OK (already current)"
@@ -37,16 +60,20 @@ def refresh(spec):
             if pid in json.dumps(f) and f.get("stat") == stat and str(f.get("value")) in (old, str(float(old))): f["value"] = float(new) if "." in new else int(new)
     txt = json.dumps({k: v for k, v in d.items() if k != "facts"}, ensure_ascii=False)
     for pid, stat, old, new in bad:
-        if old not in txt: continue                       # the number isn't shown or said; only the fact changes
-        txt, n = fix_text(txt, old, new, stat)
-        if n == 0: return f"SKIP: couldn't safely place {stat} {old} -> {new} in the text"
+        said = re.search(rf"(?<![\w-]){re.escape(words(old))}(?![\w-])", txt, re.I)
+        if old not in txt and not said: continue          # the number isn't shown or said; only the fact changes
+        n = 0
+        if old in txt: txt, n = fix_text(txt, old, new, stat)
+        txt, m = fix_words(txt, old, new, stat)
+        if n + m == 0: return f"SKIP: couldn't safely place {stat} {old} -> {new} in the text"
     new_d = {**json.loads(txt), "facts": d.get("facts", [])}
-    # 2026-11-29 fix: the voice line spells numbers out ("twenty-three point five"), so the digit swap above never reaches it.
-    # If a beat's on-screen numbers changed and its voice line says any number, the audio would contradict the screen: skip.
-    NUMW = r"\b(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|point|percent|half)\b|\d"
+    # The voice line spells numbers out, so fix_words swaps those too. If a beat's screen changed but its voice line still
+    # says an old value (or digits), the audio would contradict the screen: skip rather than guess.
     for ob, nb in zip(d.get("beats", []), new_d.get("beats", [])):
-        if {k: v for k, v in ob.items() if k != "vo"} != {k: v for k, v in nb.items() if k != "vo"} and re.search(NUMW, nb.get("vo", ""), re.I):
-            return f"SKIP: voice line has numbers that changed on screen; rewrite the vo by hand: {nb.get('vo', '')[:80]}"
+        if {k: v for k, v in ob.items() if k != "vo"} == {k: v for k, v in nb.items() if k != "vo"}: continue
+        vo = nb.get("vo", "")
+        stale = [o for _, st, o, _ in bad if re.search(rf"(?<![\w-]){re.escape(words(o))}(?![\w-])", vo, re.I) and (("." in o) or re.search(rf"{re.escape(words(o))}\s+(?:{WORD.get(st, 'x^')})\b", vo, re.I))]
+        if stale or re.search(r"\d", vo): return f"SKIP: voice line still says an old number ({', '.join(stale) or 'digits'}); rewrite the vo by hand: {vo[:80]}"
     (ROOT / "cache" / f"{spec.stem}.json.bak_refresh").write_text(raw); spec.write_text(json.dumps(new_d, indent=1, ensure_ascii=False))
     if "facts OK" not in check(spec): spec.write_text(raw); return "SKIP: still fails the fact check after refresh (restored)"
     b = subprocess.run(["zsh", str(ROOT / "gen/batch.sh"), str(spec)], capture_output=True, text=True, cwd=str(ROOT), env=ENV)

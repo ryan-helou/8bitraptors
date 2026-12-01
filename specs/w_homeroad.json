@@ -1,0 +1,157 @@
+{
+ "team": "warriors",
+ "name": "homeroad",
+ "pace": "wolves",
+ "record": "11-9",
+ "caption": "9-1 AT HOME. 2-8 ON THE ROAD. 🎮🏀 Same team, two different seasons.\n\n• Home: only loss was Memphis by 3, opening week. We beat New Orleans by 51\n• Road: our last 5 road games were all losses by 21 or more (San Antonio, New Orleans, Dallas, Memphis, Portland)\n• Next: Utah at home, then 6 of our next 7 on the road, 5 straight from Dec 13\n\nCan we win on the road? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "9-1 AT HOME",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "FIRST 20 GAMES",
+   "lines": [
+    [
+     "9-1",
+     "AT HOME"
+    ],
+    [
+     "2-8",
+     "ON THE ROAD"
+    ]
+   ],
+   "vo": "Nine and one at home. Two and eight on the road. Same team.",
+   "dlg": "9-1 AT HOME.|2-8 ON THE ROAD."
+  },
+  {
+   "kind": "hot",
+   "head": "LAST 5 ROAD GAMES",
+   "rows": [
+    {
+     "logo": "l:SA",
+     "name": "AT SAN ANTONIO",
+     "sub": "85-123",
+     "val": "-38",
+     "w": 0
+    },
+    {
+     "logo": "l:NO",
+     "name": "AT NEW ORLEANS",
+     "sub": "94-115",
+     "val": "-21",
+     "w": 0
+    },
+    {
+     "logo": "l:DAL",
+     "name": "AT DALLAS",
+     "sub": "94-116",
+     "val": "-22",
+     "w": 0
+    },
+    {
+     "logo": "l:MEM",
+     "name": "AT MEMPHIS",
+     "sub": "98-126",
+     "val": "-28",
+     "w": 0
+    },
+    {
+     "logo": "l:POR",
+     "name": "AT PORTLAND",
+     "sub": "94-116",
+     "val": "-22",
+     "w": 0
+    }
+   ],
+   "vo": "Our last five road games: all losses, every one by twenty-one or more.",
+   "dlg": "LAST 5 ROAD GAMES: 5 LOSSES,|ALL BY 21 OR MORE."
+  },
+  {
+   "kind": "fire",
+   "head": "AT HOME",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "HOME",
+   "lines": [
+    [
+     "-3",
+     "ONLY LOSS"
+    ],
+    [
+     "+51",
+     "VS NEW ORLEANS"
+    ]
+   ],
+   "vo": "At home, our only loss was Memphis by three, back in opening week. We beat New Orleans by fifty-one.",
+   "dlg": "ONLY HOME LOSS: MEMPHIS BY 3.|BEAT NEW ORLEANS BY 51."
+  },
+  {
+   "kind": "fire",
+   "head": "WHAT'S NEXT",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "AFTER UTAH",
+   "lines": [
+    [
+     "6 OF 7",
+     "ON THE ROAD"
+    ],
+    [
+     "5",
+     "STRAIGHT AWAY"
+    ]
+   ],
+   "vo": "After Utah at home, six of our next seven are on the road. Five straight, starting December thirteenth.",
+   "dlg": "AFTER UTAH: 6 OF 7 ON THE ROAD.|5 STRAIGHT FROM DEC 13."
+  },
+  {
+   "kind": "next",
+   "head": "ROAD FIX?",
+   "logo": "l:GSW",
+   "rec": "2-8",
+   "ntxt": "ON THE",
+   "nday": "ROAD",
+   "vo": "Two and eight on the road. Can we win away from home? Comment below.",
+   "dlg": "2-8 ON THE ROAD.|CAN WE WIN AWAY? COMMENT BELOW."
+  }
+ ],
+ "facts": [
+  {
+   "game": "401909850",
+   "score": "111-108"
+  },
+  {
+   "game": "401909959",
+   "score": "138-87"
+  },
+  {
+   "game": "401909302",
+   "score": "123-85"
+  },
+  {
+   "game": "401910000",
+   "score": "115-94"
+  },
+  {
+   "game": "401910016",
+   "score": "116-94"
+  },
+  {
+   "game": "401910019",
+   "score": "126-98"
+  },
+  {
+   "game": "401909336",
+   "score": "116-94"
+  },
+  {
+   "claim": "Warriors 2026-27 first 20 games (11-9): home 9-1 (only loss Oct 24 vs MEM 108-111 by 3, opening week; beat NO 138-87 by 51), road 2-8; last 5 road games all losses by 21 or more: at SA by 38, at NO by 21, at DAL by 22, at MEM by 28, at POR by 22. Upcoming: Dec 2 vs UTA (home), then Dec 8 at NO, Dec 11 vs DEN, Dec 13 at CLE, Dec 15 at MEM, Dec 17 at IND, Dec 19 at TOR, Dec 21 at MIL: 6 of the next 7 on the road, 5 straight from Dec 13",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/gs/schedule"
+  },
+  {
+   "claim": "row flags: 1 = win, 0 = loss",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/gs/schedule"
+  }
+ ]
+}

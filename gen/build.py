@@ -157,7 +157,9 @@ def render(slug, kind, data, sp, total, vo=None):
     wav = OUT / f"{slug}_{kind}.wav"
     import shutil, atexit
     free_gb = shutil.disk_usage(str(ROOT)).free / 1e9
-    if free_gb < 3: sys.exit(f"DISK LOW: only {free_gb:.1f} GB free, need 3 GB to render {slug}_{kind}. Free space first (old renders in out/ are safe to clear).")
+    if free_gb < 3:   # try the safe cleaner first (old renders, crashed-build frames), then give up if still low
+        subprocess.run([sys.executable, str(ROOT / "bin/clean_disk.py")]); free_gb = shutil.disk_usage(str(ROOT)).free / 1e9
+    if free_gb < 3: sys.exit(f"DISK LOW: only {free_gb:.1f} GB free, need 3 GB to render {slug}_{kind}. bin/clean_disk.py already ran; free space outside this project.")
     frames = ROOT / "cache" / f"frames_{slug}_{kind}"; subprocess.run(["rm", "-rf", str(frames)]); frames.mkdir(parents=True)
     atexit.register(shutil.rmtree, str(frames), True)   # a crashed build never leaves its frames behind
     from playwright.sync_api import sync_playwright

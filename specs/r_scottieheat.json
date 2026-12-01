@@ -2,35 +2,54 @@
  "team": "raptors",
  "name": "scottieheat",
  "pace": "wolves",
- "record": "7-11",
- "caption": "29. 31. 34. 🎮🏀 Scottie Barnes's last 3 games. His best season before this was 19.9 a night. This year: 25.5.\n\n• Last 3: 29 at Detroit, 31 vs Milwaukee, 34 vs Brooklyn\n• 2026-27, 13 games: 25.5 PPG, 6.5 RPG, 5.0 APG\n• His best before this: 19.9 PPG in 2023-24\n• RJ and Kawhi are both out\n\nIs Scottie an All-Star this year? 👇",
+ "record": "8-11",
+ "caption": "41. TWICE. 🎮🏀 Scottie Barnes set his career high with 41 in October. On Sunday against Denver he tied it.\n\n• Oct 30 vs Orlando: 41 (we lost 121-114)\n• Nov 29 vs Denver: 41 and 10 rebounds (we won 118-105)\n• His last 3: 31, 34, 41\n• This season: 26.6 PPG. His best before this: 19.9\n\nIs Scottie an All-Star this year? 👇",
  "beats": [
   {
    "kind": "fire",
-   "head": "29. 31. 34.",
+   "head": "41. TWICE.",
    "key": "p:4433134@TOR",
    "name": "SCOTTIE",
-   "badge": "LAST 3 GAMES",
+   "badge": "CAREER HIGH",
    "lines": [
     [
-     "34",
-     "LAST GAME"
+     "41",
+     "POINTS"
+    ],
+    [
+     "2",
+     "TIMES"
     ]
    ],
-   "vo": "Twenty-nine. Thirty-one. Thirty-four. That's Scottie's last three games. And he's doing it without RJ and Kawhi.",
-   "dlg": "29. 31. 34.|SCOTTIE'S LAST 3 GAMES."
+   "vo": "Forty-one points. Twice this season. That's Scottie's career high, and he's hit it two times since October.",
+   "dlg": "41 POINTS. TWICE.|SCOTTIE'S CAREER HIGH."
   },
   {
    "kind": "hot",
-   "head": "THE LAST 3",
+   "head": "THE TWO 41s",
    "rows": [
     {
-     "logo": "l:DET",
-     "name": "AT DETROIT",
-     "sub": "W 105-102",
-     "val": "29",
-     "w": 1
+     "logo": "l:ORL",
+     "name": "VS ORLANDO",
+     "sub": "L 114-121",
+     "val": "41",
+     "w": 0
     },
+    {
+     "logo": "l:DEN",
+     "name": "VS DENVER",
+     "sub": "W 118-105",
+     "val": "41",
+     "w": 1
+    }
+   ],
+   "vo": "The first one, against Orlando, we lost. The second one, on Sunday against Denver: forty-one and ten rebounds, and a win.",
+   "dlg": "41 VS ORLANDO: A LOSS.|41 AND 10 VS DENVER: A WIN."
+  },
+  {
+   "kind": "hot",
+   "head": "HIS LAST 3",
+   "rows": [
     {
      "logo": "l:MIL",
      "name": "VS MILWAUKEE",
@@ -44,50 +63,42 @@
      "sub": "W 124-100",
      "val": "34",
      "w": 1
+    },
+    {
+     "logo": "l:DEN",
+     "name": "VS DENVER",
+     "sub": "W 118-105",
+     "val": "41",
+     "w": 1
     }
    ],
-   "vo": "Twenty-nine in a win at Detroit. Thirty-one against Milwaukee. Thirty-four as we beat Brooklyn by twenty-four.",
-   "dlg": "29 AT DETROIT. 31 VS MILWAUKEE.|34 VS BROOKLYN."
-  },
-  {
-   "kind": "fire",
-   "head": "HIS BEST BEFORE",
-   "key": "p:4433134@TOR",
-   "name": "SCOTTIE",
-   "badge": "2023-24",
-   "lines": [
-    [
-     "19.9",
-     "PPG"
-    ]
-   ],
-   "vo": "Before this season, his best scoring year was nineteen point nine a night.",
-   "dlg": "HIS BEST SEASON BEFORE:|19.9 PPG IN 2023-24."
+   "vo": "His last three games: thirty-one, thirty-four, forty-one.",
+   "dlg": "HIS LAST 3:|31, 34, 41."
   },
   {
    "kind": "fire",
    "head": "THIS YEAR",
    "key": "p:4433134@TOR",
    "name": "SCOTTIE",
-   "badge": "13 GAMES",
+   "badge": "14 GAMES",
    "lines": [
     [
-     "25.5",
+     "26.6",
      "PPG"
     ],
     [
-     "5.0",
-     "APG"
+     "19.9",
+     "BEST BEFORE"
     ]
    ],
-   "vo": "This year: twenty-five point five points, six point five rebounds and five assists a night. Almost six points better than his best ever.",
-   "dlg": "THIS YEAR: 25.5 PPG,|6.5 RPG, 5.0 APG."
+   "vo": "This season: twenty-six point six a night. Before this year, his best was nineteen point nine.",
+   "dlg": "THIS YEAR: 26.6 PPG.|HIS BEST BEFORE: 19.9."
   },
   {
    "kind": "next",
    "head": "ALL-STAR?",
    "logo": "l:TOR",
-   "rec": "25.5",
+   "rec": "26.6",
    "ntxt": "ALL-STAR",
    "nday": "SCOTTIE?",
    "vo": "Is Scottie an All-Star this year? Comment below.",
@@ -96,10 +107,30 @@
  ],
  "facts": [
   {
-   "game": "401909308",
+   "game": "401909281",
    "player": "4433134",
    "stat": "PTS",
-   "value": 29
+   "value": 41
+  },
+  {
+   "game": "401909281",
+   "score": "121-114"
+  },
+  {
+   "game": "401910057",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 41
+  },
+  {
+   "game": "401910057",
+   "player": "4433134",
+   "stat": "REB",
+   "value": 10
+  },
+  {
+   "game": "401910057",
+   "score": "118-105"
   },
   {
    "game": "401910039",
@@ -108,18 +139,14 @@
    "value": 31
   },
   {
+   "game": "401910039",
+   "score": "116-111"
+  },
+  {
    "game": "401909329",
    "player": "4433134",
    "stat": "PTS",
    "value": 34
-  },
-  {
-   "game": "401909308",
-   "score": "105-102"
-  },
-  {
-   "game": "401910039",
-   "score": "116-111"
   },
   {
    "game": "401909329",
@@ -135,33 +162,21 @@
    "player": "4433134",
    "season": "2026-27",
    "stat": "PTS",
-   "value": 25.5
-  },
-  {
-   "player": "4433134",
-   "season": "2026-27",
-   "stat": "REB",
-   "value": 6.5
-  },
-  {
-   "player": "4433134",
-   "season": "2026-27",
-   "stat": "AST",
-   "value": 5.0
+   "value": 26.6
   },
   {
    "player": "4433134",
    "season": "2026-27",
    "stat": "GP",
-   "value": 13
+   "value": 14
   },
   {
-   "claim": "Scottie Barnes career PPG by season: 15.3, 15.3, 19.9 (2023-24, best), 19.3, 18.1, 25.5 in 2026-27 (5.6 better); his last 3 games 29, 31, 34; RJ Barrett and Kawhi Leonard listed Out; BKN win by 24",
-   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433134/stats"
+   "claim": "Oct 30, 2026: Barnes scored a then career-high 41 points in a 121-114 loss to the Orlando Magic; Nov 29, 2026: he tied his career high with 41 points and 10 rebounds in a 118-105 win over the Denver Nuggets; 2 (twice); 2023-24 his best scoring season before this (19.9); his last 3 games: 31, 34, 41",
+   "source": "https://en.wikipedia.org/wiki/Scottie_Barnes"
   },
   {
    "claim": "row flags: 1 = win, 0 = loss",
-   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433134/stats"
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/tor/schedule"
   }
  ]
 }

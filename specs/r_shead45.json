@@ -3,7 +3,7 @@
  "name": "shead45",
  "pace": "wolves",
  "record": "5-5",
- "caption": "PICK 45. 82 OF 82 🎮🏀 Pick 45 played every game for us last season. This year: 6.3 assists in 2 starts.\n\n• 2024 draft: #45 to Sacramento, traded to us that night\n• College: first player ever named Big 12 Player and Defensive Player of the Year in the same season\n• Rookie year: 307 assists, #2 among rookies in our history\n• 2025-26: all 82 games. Oct 2026: 3-year extension\n• First 18 games this season: 6.3 APG, 2 starts, 16 assists at Milwaukee\n\nShould he start? 👇",
+ "caption": "PICK 45. 82 OF 82 🎮🏀 Pick 45 played every game for us last season. This year: 6.3 assists in 2 starts.\n\n• 2024 draft: #45 to Sacramento, traded to us that night\n• College: first player ever named Big 12 Player and Defensive Player of the Year in the same season\n• Rookie year: 307 assists, #2 among rookies in our history\n• 2025-26: all 82 games. Oct 2026: 3-year extension\n• First 19 games this season: 6.3 APG, 2 starts, 16 assists at Milwaukee\n\nShould he start? 👇",
  "beats": [
   {
    "kind": "fire",
@@ -66,8 +66,8 @@
      "AST AT MIL"
     ]
    ],
-   "vo": "This season he's started just two of our eighteen games. Still: six point three assists a night, and sixteen in our win at Milwaukee.",
-   "dlg": "2 STARTS IN 18 GAMES.|STILL 6.3 APG. 16 AT MILWAUKEE."
+   "vo": "This season he's started just two of our nineteen games. Still: six point three assists a night, and sixteen in our win at Milwaukee.",
+   "dlg": "2 STARTS IN 19 GAMES.|STILL 6.3 APG. 16 AT MILWAUKEE."
   },
   {
    "kind": "next",
@@ -91,7 +91,7 @@
    "player": "4432241",
    "season": "2026-27",
    "stat": "GP",
-   "value": 18
+   "value": 19
   },
   {
    "player": "4432241",
@@ -110,7 +110,7 @@
    "source": "https://en.wikipedia.org/wiki/Jamal_Shead"
   },
   {
-   "claim": "Jamal Shead 2026-27: 18 games, 2 starts; 2025-26 82 games",
+   "claim": "Jamal Shead 2026-27: 19 games, 2 starts; 2025-26 82 games",
    "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4432241/stats"
   }
  ]

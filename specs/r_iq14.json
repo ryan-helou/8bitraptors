@@ -1,0 +1,145 @@
+{
+ "team": "raptors",
+ "name": "iq14",
+ "pace": "wolves",
+ "record": "8-11",
+ "caption": "14 ASSISTS. TWICE IN A ROW. 🎮🏀 Immanuel Quickley's last 2 games, both wins.\n\n• vs Brooklyn: 24 points, 10 rebounds, 14 assists (triple-double), won 124-100\n• vs Denver: 18 points, 14 assists, won 118-105\n• This season: 17.9 PPG, 6.9 APG in 17 games\n\nIs IQ the point guard we need? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "14 AND 14",
+   "key": "p:4395724@TOR",
+   "name": "IQ",
+   "badge": "LAST 2 GAMES",
+   "lines": [
+    [
+     "14",
+     "ASSISTS"
+    ],
+    [
+     "14",
+     "ASSISTS"
+    ]
+   ],
+   "vo": "Fourteen assists. Then fourteen again. That's Immanuel Quickley's last two games, and we won both.",
+   "dlg": "14 ASSISTS. THEN 14 AGAIN.|IQ'S LAST 2 GAMES."
+  },
+  {
+   "kind": "hot",
+   "head": "THE LAST 2",
+   "rows": [
+    {
+     "logo": "l:BKN",
+     "name": "VS BROOKLYN",
+     "sub": "24 PTS, 10 REB",
+     "val": "14",
+     "w": 1
+    },
+    {
+     "logo": "l:DEN",
+     "name": "VS DENVER",
+     "sub": "18 PTS",
+     "val": "14",
+     "w": 1
+    }
+   ],
+   "vo": "Against Brooklyn: twenty-four points, ten rebounds, fourteen assists. A triple-double. Against Denver: eighteen and fourteen.",
+   "dlg": "VS BROOKLYN: 24, 10 AND 14.|VS DENVER: 18 AND 14."
+  },
+  {
+   "kind": "fire",
+   "head": "THIS SEASON",
+   "key": "p:4395724@TOR",
+   "name": "IQ",
+   "badge": "17 GAMES",
+   "lines": [
+    [
+     "6.9",
+     "APG"
+    ],
+    [
+     "17.9",
+     "PPG"
+    ]
+   ],
+   "vo": "On the season: seventeen point nine points and six point nine assists a night.",
+   "dlg": "THIS SEASON: 17.9 PPG,|6.9 APG."
+  },
+  {
+   "kind": "next",
+   "head": "OUR PG?",
+   "logo": "l:TOR",
+   "rec": "28",
+   "ntxt": "ASSISTS",
+   "nday": "IN 2 GAMES",
+   "vo": "Twenty-eight assists in two games. Is IQ the point guard we need? Comment below.",
+   "dlg": "28 ASSISTS IN 2 GAMES.|IS IQ OUR GUY? COMMENT BELOW."
+  }
+ ],
+ "facts": [
+  {
+   "game": "401909329",
+   "player": "4395724",
+   "stat": "PTS",
+   "value": 24
+  },
+  {
+   "game": "401909329",
+   "player": "4395724",
+   "stat": "REB",
+   "value": 10
+  },
+  {
+   "game": "401909329",
+   "player": "4395724",
+   "stat": "AST",
+   "value": 14
+  },
+  {
+   "game": "401909329",
+   "score": "124-100"
+  },
+  {
+   "game": "401910057",
+   "player": "4395724",
+   "stat": "PTS",
+   "value": 18
+  },
+  {
+   "game": "401910057",
+   "player": "4395724",
+   "stat": "AST",
+   "value": 14
+  },
+  {
+   "game": "401910057",
+   "score": "118-105"
+  },
+  {
+   "player": "4395724",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 17.9
+  },
+  {
+   "player": "4395724",
+   "season": "2026-27",
+   "stat": "AST",
+   "value": 6.9
+  },
+  {
+   "player": "4395724",
+   "season": "2026-27",
+   "stat": "GP",
+   "value": 17
+  },
+  {
+   "claim": "Quickley last 2 games (both wins): 14 + 14 = 28 assists in 2 games; 24-10-14 vs BKN is a triple-double",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4395724/stats"
+  },
+  {
+   "claim": "row flags: 1 = win, 0 = loss",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/tor/schedule"
+  }
+ ]
+}

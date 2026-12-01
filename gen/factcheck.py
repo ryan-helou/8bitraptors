@@ -91,6 +91,20 @@ def check(spec_path):
             else: probs.append(f"unknown fact shape: {f}")
         except Exception as e:
             probs.append(f"could not check {f}: {e}")
+    # Team record (2026-11-30: Home 37 + Without Steph were built at 7-11 / 10-9, then both teams won the night before
+    # they posted). A spec's top-level "record" is shown on screen; if it looks like this season's (W+L within 15 games
+    # of the team's games so far) it must equal ESPN's current record. Historical records (58-24) are left alone.
+    rec = str(spec.get("record", "")); tid = {"raptors": 28, "warriors": 9}.get(spec.get("team"))
+    # Only when the reel actually shows it: a trainer beat with a reveal draws D.team.record (gen/reel_t.html trainer()),
+    # specs with no story beats use the battle/box scenes that draw it, or the W-L is written into the text itself.
+    txt_all = json.dumps(spec.get("beats", [])) + spec.get("caption", "")
+    shows = (not spec.get("beats") or any((b.get("kind") in (None, "trainer")) and b.get("reveal") for b in spec["beats"])
+             or re.search(rf"(?<![\d-]){re.escape(rec)}(?![\d-])", txt_all))
+    if tid and re.fullmatch(r"\d+-\d+", rec) and shows:
+        try:
+            cur = espn.team_info(tid)["record"]; gp = sum(map(int, cur.split("-")))
+            if rec != cur and abs(sum(map(int, rec.split("-"))) - gp) <= 15: probs.append(f"team record: spec {rec} but ESPN has {cur} (rewrite every W-L in the reel by hand)")
+        except Exception as e: probs.append(f"could not check team record: {e}")
     shown = []
     for i, b in enumerate(spec.get("beats", [])):
         shown += [(f"beat {i}", json.dumps({k: v for k, v in b.items() if k not in ("vo", "kind", "sel", "i", "first", "stat", "hold") and not str(v).startswith(("p:", "l:", "auto:"))}))]
