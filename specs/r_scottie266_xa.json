@@ -1,0 +1,140 @@
+{
+ "team": "raptors",
+ "name": "scottie266_xa",
+ "pace": "wolves",
+ "caption": "18.1 TO 26.6 PPG 🎮🏀 Scottie Barnes added 8.5 points a night in one summer, and he's chasing Vince Carter's record.\n\n• Last season: 18.1 PPG. This season: 26.6, on 21.0 shots a night (up from 14.0) at 50.3%\n• His old best season was 19.9 PPG (2023-24). This year he's scored 41, twice (Orlando, Denver)\n• Our best scoring seasons: Vince Carter 27.6 (2000-01), DeMar DeRozan 27.3 (2016-17), then Scottie at 26.6 (Kawhi's 26.6 in 2018-19 is right behind)\n\nCan Scottie catch Vince? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "18.1 TO 26.6 PPG",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "PPG",
+   "lines": [
+    [
+     "18.1",
+     "LAST SEASON"
+    ],
+    [
+     "26.6",
+     "THIS SEASON"
+    ]
+   ],
+   "vo": "Scottie Barnes: eighteen point one last season. Twenty-six point six now. He's chasing Vince's record.",
+   "dlg": "SCOTTIE: 18.1 PPG LAST SEASON.|26.6 NOW. CHASING VINCE'S RECORD."
+  },
+  {
+   "kind": "fire",
+   "head": "MORE SHOTS",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "PER GAME",
+   "lines": [
+    [
+     "21.0",
+     "SHOTS"
+    ],
+    [
+     "50.3",
+     "FG%"
+    ]
+   ],
+   "vo": "He's taking twenty-one shots a night, up from fourteen. And he's still making fifty point three percent.",
+   "dlg": "21 SHOTS A NIGHT, UP FROM 14.|STILL 50.3% FROM THE FIELD."
+  },
+  {
+   "kind": "fire",
+   "head": "OLD BEST SEASON",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "BEST SEASON",
+   "lines": [
+    [
+     "19.9",
+     "2023-24"
+    ],
+    [
+     "41",
+     "TWICE"
+    ]
+   ],
+   "vo": "His best season before this was nineteen point nine. This year he's scored forty-one. Twice.",
+   "dlg": "OLD BEST: 19.9 IN 2023-24.|THIS YEAR: 41 POINTS, TWICE."
+  },
+  {
+   "kind": "fire",
+   "head": "OUR BEST EVER",
+   "key": "p:136@TOR",
+   "name": "VINCE",
+   "badge": "2000-01",
+   "lines": [
+    [
+     "27.6",
+     "PPG"
+    ],
+    [
+     "27.3",
+     "DEROZAN"
+    ]
+   ],
+   "vo": "Our best scoring season ever: Vince Carter, twenty-seven point six. Then DeMar DeRozan, twenty-seven point three. Scottie is third.",
+   "dlg": "OUR RECORD: VINCE, 27.6.|DEMAR 27.3. SCOTTIE IS 3RD."
+  },
+  {
+   "kind": "next",
+   "head": "27.6?",
+   "logo": "l:TOR",
+   "rec": "26.6",
+   "ntxt": "SCOTTIE",
+   "nday": "PPG",
+   "vo": "Can Scottie catch Vince? Comment below.",
+   "dlg": "CAN SCOTTIE CATCH VINCE?|COMMENT BELOW!"
+  }
+ ],
+ "facts": [
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 26.6
+  },
+  {
+   "player": "4433134",
+   "season": "2025-26",
+   "stat": "PTS",
+   "value": 18.1
+  },
+  {
+   "player": "4433134",
+   "season": "2023-24",
+   "stat": "PTS",
+   "value": 19.9
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "FG%",
+   "value": 50.3
+  },
+  {
+   "game": "401910057",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 41
+  },
+  {
+   "game": "401909281",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 41
+  },
+  {
+   "claim": "Scottie Barnes field goal attempts per game: 2026-27 21.0 (10.6-21.0), 2025-26 14.0 (7.1-14.0); 41 points twice (two times: Oct 30 vs ORL, Nov 29 vs DEN); 8.5 more points per game than last season (18.1 to 26.6); 21 shots a night, up from 14",
+   "source": "https://www.espn.com/nba/player/stats/_/id/4433134/scottie-barnes"
+  },
+  {
+   "claim": "Raptors single-season points per game leaders: 1. Vince Carter 2000-01 27.6, 2. DeMar DeRozan 2016-17 27.3, 3. Scottie Barnes 2026-27 26.6 (3rd, third), 4. Kawhi Leonard 2018-19 26.6",
+   "source": "https://www.basketball-reference.com/teams/TOR/leaders_season.html"
+  }
+ ]
+}

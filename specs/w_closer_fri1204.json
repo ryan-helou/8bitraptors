@@ -1,0 +1,145 @@
+{
+ "team": "warriors",
+ "name": "closer_fri1204",
+ "l1": "DOWN 1, 10 SECONDS LEFT...",
+ "q": "WHO TAKES IT?",
+ "boxA": "THIS SEASON ONLY",
+ "boxB": "THE BALL IS YOURS",
+ "rest": "",
+ "caption": "CHOOSE YOUR STARTER: CLOSER 🎮🏀 Down 1, 10 seconds left. Who gets the ball for us? This season's guys only, Steph included (he's targeting a Dec 7 return).\n\n1️⃣ Steph Curry: 44 at Minnesota, 75 of 76 at the line this season\n2️⃣ Yaxel Lendeborg: 37 points on 13 of 19 vs the Clippers, as a rookie\n3️⃣ Gui Santos: the buzzer-beating game-winner vs the Clippers (we won 105-103), 22 vs Sacramento\n\nComment 1, 2 or 3 👇 New pick every Friday.",
+ "cands": [
+  {
+   "id": "3975",
+   "name": "STEPH",
+   "full": "STEPHEN CURRY",
+   "jersey": "30",
+   "type": "AUTOMATIC",
+   "season": "2026-27",
+   "stats": [
+    [
+     "44",
+     "AT MIN"
+    ],
+    [
+     "75-76",
+     "FT"
+    ],
+    [
+     "16-16",
+     "FT AT MIN"
+    ]
+   ],
+   "team": "GSW"
+  },
+  {
+   "id": "5175737",
+   "name": "YAXEL",
+   "full": "YAXEL LENDEBORG",
+   "jersey": "1",
+   "type": "ROOKIE",
+   "season": "2026-27",
+   "stats": [
+    [
+     "37",
+     "VS LAC"
+    ],
+    [
+     "13-19",
+     "FG"
+    ],
+    [
+     "6-11",
+     "3PT"
+    ]
+   ],
+   "team": "GSW"
+  },
+  {
+   "id": "4997536",
+   "name": "GUI",
+   "full": "GUI SANTOS",
+   "jersey": "15",
+   "type": "WINNER",
+   "season": "2026-27",
+   "stats": [
+    [
+     "22",
+     "VS SAC"
+    ],
+    [
+     "13",
+     "VS BOS"
+    ],
+    [
+     "W",
+     "AT HORN"
+    ]
+   ],
+   "team": "GSW"
+  }
+ ],
+ "facts": [
+  {
+   "game": "401909888",
+   "player": "3975",
+   "stat": "PTS",
+   "value": 44
+  },
+  {
+   "game": "401909888",
+   "player": "3975",
+   "stat": "FT",
+   "value": "16-16"
+  },
+  {
+   "game": "401909905",
+   "player": "5175737",
+   "stat": "PTS",
+   "value": 37
+  },
+  {
+   "game": "401909905",
+   "player": "5175737",
+   "stat": "FG",
+   "value": "13-19"
+  },
+  {
+   "game": "401909905",
+   "player": "5175737",
+   "stat": "3PT",
+   "value": "6-11"
+  },
+  {
+   "game": "401910059",
+   "score": "105-103"
+  },
+  {
+   "game": "401909324",
+   "player": "4997536",
+   "stat": "PTS",
+   "value": 22
+  },
+  {
+   "claim": "Stephen Curry 2026-27: 75 of 76 free throws (75-76)",
+   "source": "https://www.espn.com/nba/player/gamelog/_/id/3975/stephen-curry"
+  },
+  {
+   "claim": "Gui Santos beat the buzzer with a reverse layup as the Warriors beat the LA Clippers 105-103",
+   "source": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans"
+  },
+  {
+   "claim": "Down 1 (one), 10 seconds left: a hypothetical poll; Warriors jerseys: Curry #30, Lendeborg #1, Santos #15; 2026-27 season; weekly Friday fixture; 3S / 3PT = three-pointers (3)",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/9/roster"
+  },
+  {
+   "game": "401910035",
+   "player": "4997536",
+   "stat": "PTS",
+   "value": 13
+  },
+  {
+   "claim": "Curry targeting a Dec 7 (Dec. 7) return",
+   "source": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans"
+  }
+ ]
+}

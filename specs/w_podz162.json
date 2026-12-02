@@ -1,0 +1,158 @@
+{
+ "team": "warriors",
+ "name": "podz162",
+ "pace": "wolves",
+ "caption": "9.2. 11.7. 13.8. 16.2. 🎮🏀 Brandin Podziemski has scored more every season he's been with us.\n\n• Pick 19 in 2023, out of Santa Clara\n• Points per game: 9.2, 11.7, 13.8, and 16.2 this season\n• 2.7 threes a night at 38.3%, in 32.5 minutes\n• Only Steph (27.8) and Yaxel (19.3) score more for us\n• Already 5 games of 20+ this season, including 24 vs the Clippers in his last game\n\nCan Podz score 20 every night? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "UP EVERY YEAR",
+   "key": "p:4709138@GSW",
+   "name": "PODZ",
+   "badge": "PPG",
+   "lines": [
+    [
+     "9.2",
+     "YEAR 1"
+    ],
+    [
+     "16.2",
+     "YEAR 4"
+    ]
+   ],
+   "vo": "Nine point two. Eleven point seven. Thirteen point eight. Sixteen point two.",
+   "dlg": "9.2. 11.7. 13.8. 16.2.|UP EVERY SINGLE YEAR."
+  },
+  {
+   "kind": "fire",
+   "head": "PICK 19",
+   "key": "p:4709138@GSW",
+   "name": "PODZ",
+   "badge": "2023 DRAFT",
+   "lines": [
+    [
+     "19",
+     "PICK"
+    ],
+    [
+     "32.5",
+     "MIN"
+    ]
+   ],
+   "vo": "We drafted him nineteenth in 2023, out of Santa Clara. Now he plays thirty-two minutes a night.",
+   "dlg": "PICK 19 IN 2023.|NOW 32.5 MINUTES A NIGHT."
+  },
+  {
+   "kind": "fire",
+   "head": "THE SHOT",
+   "key": "p:4709138@GSW",
+   "name": "PODZ",
+   "badge": "FROM THREE",
+   "lines": [
+    [
+     "2.7",
+     "3PM"
+    ],
+    [
+     "38.3",
+     "3P%"
+    ]
+   ],
+   "vo": "He's hitting two point seven threes a night, at thirty-eight percent.",
+   "dlg": "2.7 THREES A NIGHT,|AT 38.3%."
+  },
+  {
+   "kind": "fire",
+   "head": "OUR NO. 3",
+   "key": "p:4709138@GSW",
+   "name": "PODZ",
+   "badge": "SCORING",
+   "lines": [
+    [
+     "27.8",
+     "STEPH"
+    ],
+    [
+     "19.3",
+     "YAXEL"
+    ]
+   ],
+   "vo": "Only Steph and Yaxel score more for us.",
+   "dlg": "ONLY STEPH AND YAXEL|SCORE MORE FOR US."
+  },
+  {
+   "kind": "next",
+   "head": "20 EVERY NIGHT?",
+   "logo": "l:GSW",
+   "rec": "5",
+   "ntxt": "20-POINT",
+   "nday": "GAMES",
+   "vo": "He's already scored twenty or more five times this season, including twenty-four in his last game. Can he do it every night? Comment below.",
+   "dlg": "ALREADY 5 GAMES OF 20+,|24 LAST GAME. EVERY NIGHT NEXT?"
+  }
+ ],
+ "facts": [
+  {
+   "player": "4709138",
+   "season": "2023-24",
+   "stat": "PTS",
+   "value": 9.2
+  },
+  {
+   "player": "4709138",
+   "season": "2024-25",
+   "stat": "PTS",
+   "value": 11.7
+  },
+  {
+   "player": "4709138",
+   "season": "2025-26",
+   "stat": "PTS",
+   "value": 13.8
+  },
+  {
+   "player": "4709138",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 16.2
+  },
+  {
+   "player": "4709138",
+   "season": "2026-27",
+   "stat": "MIN",
+   "value": 32.5
+  },
+  {
+   "player": "4709138",
+   "season": "2026-27",
+   "stat": "3P%",
+   "value": 38.3
+  },
+  {
+   "player": "3975",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 27.8
+  },
+  {
+   "player": "5175737",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 19.3
+  },
+  {
+   "claim": "Brandin Podziemski: drafted 2023 Round 1 Pick 19 by Golden State out of Santa Clara; 2026-27 2.7 made threes per game (2.7-7.1); year 1 (2023-24) to year 4 (2026-27); can he reach 20 a night; our No. 3 (3rd) scorer; 3PM = threes made",
+   "source": "https://www.espn.com/nba/player/_/id/4709138/brandin-podziemski"
+  },
+  {
+   "game": "401910059",
+   "player": "4709138",
+   "stat": "PTS",
+   "value": 24
+  },
+  {
+   "claim": "Podziemski 2026-27 games with 20+ (20 or more) points: 5 (five): 24 vs LAC Nov 30, 22 at HOU, 25 vs NO, 20 vs PHX, 21 vs LAL",
+   "source": "https://www.espn.com/nba/player/gamelog/_/id/4709138/brandin-podziemski"
+  }
+ ]
+}

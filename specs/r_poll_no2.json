@@ -1,0 +1,159 @@
+{
+ "team": "raptors",
+ "name": "poll_no2",
+ "l1": "SCOTTIE IS #1.",
+ "q": "WHO'S OUR #2?",
+ "boxA": "THIS SEASON",
+ "boxB": "PICK ONE",
+ "rest": "",
+ "caption": "SCOTTIE IS #1. WHO'S #2? 🎮🏀 Scottie's at 26.6 a night. Who's our second-best player this season?\n\n1️⃣ Immanuel Quickley: 17.9 PPG, 6.9 APG, a triple-double vs Brooklyn\n2️⃣ RJ Barrett: 20.9 PPG in 14 games, out since Nov 18\n3️⃣ Ja'Kobe Walter: 11.8 PPG, every game this season\n\nComment 1, 2 or 3 👇",
+ "cands": [
+  {
+   "id": "4395724",
+   "name": "IQ",
+   "full": "IMMANUEL QUICKLEY",
+   "jersey": "5",
+   "type": "PASSER",
+   "season": "2026-27",
+   "stats": [
+    [
+     "17.9",
+     "PPG"
+    ],
+    [
+     "6.9",
+     "APG"
+    ],
+    [
+     "24-10-14",
+     "VS BKN"
+    ]
+   ],
+   "team": "TOR"
+  },
+  {
+   "id": "4395625",
+   "name": "RJ",
+   "full": "RJ BARRETT",
+   "jersey": "9",
+   "type": "SCORER",
+   "season": "2026-27",
+   "stats": [
+    [
+     "20.9",
+     "PPG"
+    ],
+    [
+     "14",
+     "GAMES"
+    ],
+    [
+     "6.4",
+     "RPG"
+    ]
+   ],
+   "team": "TOR"
+  },
+  {
+   "id": "4684272",
+   "name": "WALTER",
+   "full": "JA'KOBE WALTER",
+   "jersey": "14",
+   "type": "IRON MAN",
+   "season": "2026-27",
+   "stats": [
+    [
+     "11.8",
+     "PPG"
+    ],
+    [
+     "19",
+     "GAMES"
+    ],
+    [
+     "1.1",
+     "STEALS"
+    ]
+   ],
+   "team": "TOR"
+  }
+ ],
+ "facts": [
+  {
+   "player": "4395724",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 17.9
+  },
+  {
+   "player": "4395724",
+   "season": "2026-27",
+   "stat": "AST",
+   "value": 6.9
+  },
+  {
+   "game": "401909329",
+   "player": "4395724",
+   "stat": "PTS",
+   "value": 24
+  },
+  {
+   "game": "401909329",
+   "player": "4395724",
+   "stat": "REB",
+   "value": 10
+  },
+  {
+   "game": "401909329",
+   "player": "4395724",
+   "stat": "AST",
+   "value": 14
+  },
+  {
+   "player": "4395625",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 20.9
+  },
+  {
+   "player": "4395625",
+   "season": "2026-27",
+   "stat": "GP",
+   "value": 14
+  },
+  {
+   "player": "4395625",
+   "season": "2026-27",
+   "stat": "REB",
+   "value": 6.4
+  },
+  {
+   "player": "4684272",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 11.8
+  },
+  {
+   "player": "4684272",
+   "season": "2026-27",
+   "stat": "GP",
+   "value": 19
+  },
+  {
+   "player": "4684272",
+   "season": "2026-27",
+   "stat": "STL",
+   "value": 1.1
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 26.6
+  },
+  {
+   "claim": "Raptors jerseys: Quickley #5, Barrett #9, Walter #14; Scottie #1 (one) scorer at 26.6; RJ Barrett's last game Nov 18 (vs New York), listed Out; Walter has played every game (19 of 19); 1, 2 or 3 poll options; 2 (second-best)",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/28/roster"
+  }
+ ]
+}

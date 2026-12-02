@@ -1,0 +1,127 @@
+{
+ "team": "warriors",
+ "name": "poll_shooter",
+ "l1": "STEPH IS OUT...",
+ "q": "WHO'S OUR SHOOTER?",
+ "boxA": "FROM THREE",
+ "boxB": "THIS SEASON",
+ "rest": "",
+ "caption": "STEPH IS OUT. WHO'S OUR SHOOTER? 🎮🏀 One three to win it, and Steph's not on the floor. Who gets it?\n\n1️⃣ De'Anthony Melton: 40.4% from three\n2️⃣ Brandin Podziemski: 2.7 threes a game at 38.3%\n3️⃣ Yaxel Lendeborg: 35.6%, our top scorer at 19.3 PPG\n\nComment 1, 2 or 3 👇",
+ "cands": [
+  {
+   "id": "4066436",
+   "name": "MELTON",
+   "full": "DE'ANTHONY MELTON",
+   "jersey": "8",
+   "type": "SNIPER",
+   "season": "2026-27",
+   "stats": [
+    [
+     "40.4",
+     "3P%"
+    ],
+    [
+     "2.3",
+     "3PM"
+    ],
+    [
+     "9.6",
+     "PPG"
+    ]
+   ],
+   "team": "GSW"
+  },
+  {
+   "id": "4709138",
+   "name": "PODZ",
+   "full": "BRANDIN PODZIEMSKI",
+   "jersey": "2",
+   "type": "VOLUME",
+   "season": "2026-27",
+   "stats": [
+    [
+     "2.7",
+     "3PM"
+    ],
+    [
+     "38.3",
+     "3P%"
+    ],
+    [
+     "16.2",
+     "PPG"
+    ]
+   ],
+   "team": "GSW"
+  },
+  {
+   "id": "5175737",
+   "name": "YAXEL",
+   "full": "YAXEL LENDEBORG",
+   "jersey": "1",
+   "type": "ROOKIE",
+   "season": "2026-27",
+   "stats": [
+    [
+     "35.6",
+     "3P%"
+    ],
+    [
+     "19.3",
+     "PPG"
+    ],
+    [
+     "1.9",
+     "3PM"
+    ]
+   ],
+   "team": "GSW"
+  }
+ ],
+ "facts": [
+  {
+   "player": "4066436",
+   "season": "2026-27",
+   "stat": "3P%",
+   "value": 40.4
+  },
+  {
+   "player": "4066436",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 9.6
+  },
+  {
+   "player": "4709138",
+   "season": "2026-27",
+   "stat": "3P%",
+   "value": 38.3
+  },
+  {
+   "player": "4709138",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 16.2
+  },
+  {
+   "player": "5175737",
+   "season": "2026-27",
+   "stat": "3P%",
+   "value": 35.6
+  },
+  {
+   "player": "5175737",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 19.3
+  },
+  {
+   "claim": "Warriors roster: Stephen Curry listed Out; jerseys Melton #8, Podziemski #2, Lendeborg #1; Lendeborg leads available players at 19.3; one (1) three to win, hypothetical; 1, 2 or 3 poll options",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/9/roster"
+  },
+  {
+   "claim": "ESPN 2026-27 3PT made-attempted per game: Melton 2.3-5.7, Podziemski 2.7-7.1, Lendeborg 1.9-5.2 (threes a game)",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4709138/stats"
+  }
+ ]
+}

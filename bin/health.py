@@ -18,7 +18,7 @@ r = subprocess.run(["launchctl", "list"], capture_output=True, text=True)
 # 2. posts due in the last 24 h that did not go out
 q = json.loads((ROOT / "data/api_queue.json").read_text())
 due = [j for j in q if now - dt.timedelta(hours=24) <= dt.datetime.fromisoformat(j["due_et"]) <= now - dt.timedelta(minutes=45)]
-missed = [f"{j['label']} ({j['state']}{': ' + j.get('cloud_why', '')[:60] if j.get('cloud_why') else ''})" for j in due if j["state"] not in ("posted", "held", "bs_scheduled")]
+missed = [f"{j['label']} ({j['state']}{': ' + j.get('cloud_why', '')[:60] if j.get('cloud_why') else ''})" for j in due if j["state"] not in ("posted", "held", "bs_scheduled", "replaced", "moved", "cancelled", "skipped", "moved_to_bs")]   # replaced/moved: superseded by a newer entry (2026-12-01)
 (bad if missed else ok).append(f"posts due in 24 h: {len(due)}, not posted: {len(missed)} " + "; ".join(missed))
 
 # 3. queue depth

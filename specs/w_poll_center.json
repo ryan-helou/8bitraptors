@@ -1,0 +1,141 @@
+{
+ "team": "warriors",
+ "name": "poll_center",
+ "l1": "BIG GAME TONIGHT...",
+ "q": "WHO STARTS AT CENTER?",
+ "boxA": "THIS SEASON",
+ "boxB": "PICK ONE",
+ "rest": "",
+ "caption": "WHO STARTS AT CENTER? 🎮🏀 Three bigs, three different games. Who's your starter?\n\n1️⃣ Charles Bassey: 67% from the field, best on our team\n2️⃣ Draymond Green: 6.1 assists, the most of our bigs\n3️⃣ Al Horford: 1.0 blocks a game\n\nComment 1, 2 or 3 👇",
+ "cands": [
+  {
+   "id": "4397886",
+   "name": "BASSEY",
+   "full": "CHARLES BASSEY",
+   "jersey": "28",
+   "type": "FINISHER",
+   "season": "2026-27",
+   "stats": [
+    [
+     "67%",
+     "FG"
+    ],
+    [
+     "9.4",
+     "PPG"
+    ],
+    [
+     "6.4",
+     "RPG"
+    ]
+   ],
+   "team": "GSW"
+  },
+  {
+   "id": "6589",
+   "name": "DRAYMOND",
+   "full": "DRAYMOND GREEN",
+   "jersey": "23",
+   "type": "PLAYMAKER",
+   "season": "2026-27",
+   "stats": [
+    [
+     "6.1",
+     "APG"
+    ],
+    [
+     "4.8",
+     "RPG"
+    ],
+    [
+     "0.8",
+     "BLOCKS"
+    ]
+   ],
+   "team": "GSW"
+  },
+  {
+   "id": "3213",
+   "name": "HORFORD",
+   "full": "AL HORFORD",
+   "jersey": "20",
+   "type": "VETERAN",
+   "season": "2026-27",
+   "stats": [
+    [
+     "1.0",
+     "BLOCKS"
+    ],
+    [
+     "4.0",
+     "RPG"
+    ],
+    [
+     "1.9",
+     "APG"
+    ]
+   ],
+   "team": "GSW"
+  }
+ ],
+ "facts": [
+  {
+   "player": "4397886",
+   "season": "2026-27",
+   "stat": "FG%",
+   "value": 67.0
+  },
+  {
+   "player": "4397886",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 9.4
+  },
+  {
+   "player": "4397886",
+   "season": "2026-27",
+   "stat": "REB",
+   "value": 6.4
+  },
+  {
+   "player": "6589",
+   "season": "2026-27",
+   "stat": "AST",
+   "value": 6.1
+  },
+  {
+   "player": "6589",
+   "season": "2026-27",
+   "stat": "REB",
+   "value": 4.8
+  },
+  {
+   "player": "6589",
+   "season": "2026-27",
+   "stat": "BLK",
+   "value": 0.8
+  },
+  {
+   "player": "3213",
+   "season": "2026-27",
+   "stat": "BLK",
+   "value": 1.0
+  },
+  {
+   "player": "3213",
+   "season": "2026-27",
+   "stat": "REB",
+   "value": 4.0
+  },
+  {
+   "player": "3213",
+   "season": "2026-27",
+   "stat": "AST",
+   "value": 1.9
+  },
+  {
+   "claim": "Warriors 2026-27: Bassey's 67% field goal percentage is the best on the team; jerseys Bassey #28, Green #23, Horford #20; three (3) bigs; 1, 2 or 3 poll options",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/9/roster"
+  }
+ ]
+}

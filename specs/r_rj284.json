@@ -1,0 +1,164 @@
+{
+ "team": "raptors",
+ "name": "rj284",
+ "pace": "wolves",
+ "caption": "20.9 PPG ON 28% FROM 3? 🎮🏀 RJ Barrett is scoring more than last season with the worst three-point shooting of his career.\n\n• Three-point %: 35.0 (2024-25), 33.9 (2025-26), 28.4 now (21 of 74)\n• Free throws: 60.8%, down from 71.7%\n• How he's still scoring: 17.1 shots a night, up from 14.3, in 34.1 minutes (30.3 last season)\n\nIf RJ's shot comes back, how good are we? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "20.9 PPG ON 28% FROM 3?",
+   "key": "p:4395625@TOR",
+   "name": "RJ",
+   "badge": "THIS SEASON",
+   "lines": [
+    [
+     "20.9",
+     "PPG"
+    ],
+    [
+     "28.4",
+     "3P%"
+    ]
+   ],
+   "vo": "Twenty point nine a night. On twenty-eight percent from three. His worst ever.",
+   "dlg": "20.9 A NIGHT...|ON 28.4% FROM THREE? HIS WORST."
+  },
+  {
+   "kind": "fire",
+   "head": "THE JUMPER",
+   "key": "p:4395625@TOR",
+   "name": "RJ",
+   "badge": "3P%",
+   "lines": [
+    [
+     "35.0",
+     "2024-25"
+    ],
+    [
+     "33.9",
+     "2025-26"
+    ]
+   ],
+   "vo": "The last two seasons he shot thirty-five and thirty-four percent from three. This year: twenty-one of seventy-four.",
+   "dlg": "35.0%, THEN 33.9%...|THIS YEAR: 21 OF 74."
+  },
+  {
+   "kind": "fire",
+   "head": "AT THE LINE",
+   "key": "p:4395625@TOR",
+   "name": "RJ",
+   "badge": "FT%",
+   "lines": [
+    [
+     "71.7",
+     "LAST SEASON"
+    ],
+    [
+     "60.8",
+     "THIS SEASON"
+    ]
+   ],
+   "vo": "Even the free throws are off: sixty point eight, from seventy-one point seven. And he's still at twenty point nine.",
+   "dlg": "EVEN FREE THROWS: 60.8%, FROM 71.7%.|STILL 20.9 A NIGHT."
+  },
+  {
+   "kind": "fire",
+   "head": "STILL 20.9",
+   "key": "p:4395625@TOR",
+   "name": "RJ",
+   "badge": "HOW?",
+   "lines": [
+    [
+     "17.1",
+     "SHOTS"
+    ],
+    [
+     "14.3",
+     "LAST YEAR"
+    ]
+   ],
+   "vo": "How? Volume. Seventeen shots a night, up from fourteen. Four more minutes, too.",
+   "dlg": "HOW? 17.1 SHOTS A NIGHT,|UP FROM 14.3. MORE MINUTES TOO."
+  },
+  {
+   "kind": "next",
+   "head": "FIX THE SHOT?",
+   "logo": "l:TOR",
+   "rec": "28.4",
+   "ntxt": "RJ",
+   "nday": "3P%",
+   "vo": "If RJ's shot comes back, how good are we? Comment below.",
+   "dlg": "IF RJ'S SHOT COMES BACK...|HOW GOOD ARE WE?"
+  }
+ ],
+ "facts": [
+  {
+   "player": "4395625",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 20.9
+  },
+  {
+   "player": "4395625",
+   "season": "2026-27",
+   "stat": "3P%",
+   "value": 28.4
+  },
+  {
+   "player": "4395625",
+   "season": "2024-25",
+   "stat": "3P%",
+   "value": 35.0
+  },
+  {
+   "player": "4395625",
+   "season": "2025-26",
+   "stat": "3P%",
+   "value": 33.9
+  },
+  {
+   "player": "4395625",
+   "season": "2026-27",
+   "stat": "FT%",
+   "value": 60.8
+  },
+  {
+   "player": "4395625",
+   "season": "2025-26",
+   "stat": "FT%",
+   "value": 71.7
+  },
+  {
+   "player": "4395625",
+   "season": "2026-27",
+   "stat": "OR",
+   "value": 1.7
+  },
+  {
+   "player": "4395625",
+   "season": "2025-26",
+   "stat": "OR",
+   "value": 1.0
+  },
+  {
+   "claim": "RJ Barrett 2026-27: 21 of 74 (21-74) from three across 14 games; 17.1 field goal attempts per game (8.1-17.1); 2025-26 offensive rebounds 1.0 per game; three-point (3P, from 3) shooting by season: 2024-25 35.0, 2025-26 33.9",
+   "source": "https://www.espn.com/nba/player/gamelog/_/id/4395625/rj-barrett"
+  },
+  {
+   "player": "4395625",
+   "season": "2026-27",
+   "stat": "MIN",
+   "value": 34.1
+  },
+  {
+   "player": "4395625",
+   "season": "2025-26",
+   "stat": "MIN",
+   "value": 30.3
+  },
+  {
+   "claim": "RJ Barrett 2025-26 field goal attempts 14.3 per game (7.0-14.3), 2026-27 17.1 (14 to 17); 28.4% from three is his lowest in the seasons ESPN lists (worst of his career: 2019-20 32.0, 2020-21 40.1, 2021-22 34.2, 2022-23 31.0, 2023-24 33.1, 2024-25 35.0, 2025-26 33.9); about four (4) more minutes; 28% (28) from three this season",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4395625/stats?seasontype=2"
+  }
+ ]
+}

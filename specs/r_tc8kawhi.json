@@ -1,0 +1,151 @@
+{
+ "team": "raptors",
+ "name": "tc8kawhi",
+ "pace": "wolves",
+ "caption": "TRADE COURT, CASE #8: 5 PICKS FOR KAWHI 🎮🏀 We brought Kawhi Leonard back. He's played 2 games for us.\n\n• Sept 14, 2026: Brandon Ingram, Gradey Dick and 5 draft picks to the Clippers for Kawhi\n• Kawhi with us: 2 games, 19.5 PPG, 3.5 steals. Out since\n• Ingram with the Clippers: 4 games, 14.3 PPG\n• Gradey with the Clippers: 48% from three\n\nYour verdict: comment W or L 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "CASE #8",
+   "key": "p:6450@TOR",
+   "name": "KAWHI",
+   "badge": "TRADE COURT",
+   "lines": [
+    [
+     "5",
+     "PICKS"
+    ],
+    [
+     "2",
+     "GAMES"
+    ]
+   ],
+   "vo": "Trade Court, case eight. We gave up five draft picks to bring Kawhi back. He's played two games.",
+   "dlg": "CASE #8: 5 PICKS FOR KAWHI.|2 GAMES FOR US."
+  },
+  {
+   "kind": "fire",
+   "head": "THE TRADE",
+   "key": "p:3913176@TOR",
+   "name": "INGRAM",
+   "badge": "SEPT 2026",
+   "lines": [
+    [
+     "2",
+     "PLAYERS"
+    ],
+    [
+     "5",
+     "PICKS"
+    ]
+   ],
+   "vo": "September: Brandon Ingram, Gradey Dick and five picks to the Clippers. Kawhi back to us.",
+   "dlg": "INGRAM + GRADEY + 5 PICKS|TO THE CLIPPERS. KAWHI TO US."
+  },
+  {
+   "kind": "fire",
+   "head": "KAWHI FOR US",
+   "key": "p:6450@TOR",
+   "name": "KAWHI",
+   "badge": "2026-27",
+   "lines": [
+    [
+     "19.5",
+     "PPG"
+    ],
+    [
+     "3.5",
+     "STEALS"
+    ]
+   ],
+   "vo": "In his two games: nineteen point five points and three point five steals. He's been out since.",
+   "dlg": "2 GAMES: 19.5 PPG, 3.5 STEALS.|OUT SINCE."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR SIDE",
+   "rows": [
+    {
+     "logo": "l:LAC",
+     "name": "INGRAM",
+     "sub": "4 GAMES",
+     "val": "14.3",
+     "w": 0
+    },
+    {
+     "logo": "l:LAC",
+     "name": "GRADEY DICK",
+     "sub": "FROM THREE",
+     "val": "48%",
+     "w": 1
+    }
+   ],
+   "vo": "Ingram's played four games for the Clippers, fourteen point three a night. Gradey's shooting forty-eight percent from three.",
+   "dlg": "INGRAM: 4 GAMES, 14.3 PPG.|GRADEY: 48% FROM THREE."
+  },
+  {
+   "kind": "next",
+   "head": "THE VERDICT",
+   "logo": "l:TOR",
+   "rec": "CASE 8",
+   "ntxt": "W",
+   "nday": "OR L?",
+   "vo": "Five picks for Kawhi. Did we win this trade? W or L. Comment below.",
+   "dlg": "DID WE WIN THIS TRADE?|W OR L? COMMENT BELOW."
+  }
+ ],
+ "facts": [
+  {
+   "player": "6450",
+   "season": "2026-27",
+   "stat": "GP",
+   "value": 2
+  },
+  {
+   "player": "6450",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 19.5
+  },
+  {
+   "player": "6450",
+   "season": "2026-27",
+   "stat": "STL",
+   "value": 3.5
+  },
+  {
+   "player": "3913176",
+   "season": "2026-27",
+   "stat": "GP",
+   "value": 4
+  },
+  {
+   "player": "3913176",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 14.3
+  },
+  {
+   "player": "5106258",
+   "season": "2026-27",
+   "stat": "3P%",
+   "value": 48.0
+  },
+  {
+   "claim": "On September 14, 2026, Leonard was traded back to the Raptors in exchange for Brandon Ingram, Gradey Dick and five (5) draft picks (2 players); case #8 of our Trade Court series",
+   "source": "https://en.wikipedia.org/wiki/Kawhi_Leonard"
+  },
+  {
+   "claim": "Kawhi Leonard listed Out on the Raptors roster after 2 games",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/28/roster"
+  },
+  {
+   "claim": "row flags are colours only",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/28/roster"
+  },
+  {
+   "claim": "Gradey Dick 2026-27 with the Clippers: 48% (48.0) from three; row flags 0 / 1 are colours only",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/5106258/stats"
+  }
+ ]
+}

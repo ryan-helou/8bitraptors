@@ -1,0 +1,148 @@
+{
+ "team": "warriors",
+ "name": "steph1miss",
+ "pace": "wolves",
+ "caption": "1 MISS ALL SEASON 🎮🏀 Steph is 75 of 76 at the free throw line. He's 38.\n\n• The only miss: 11 of 12 vs Phoenix on Nov 2. He still scored 34 and we won 116-113\n• At Minnesota: 16 of 16 and 44 points\n• The NBA record for a season: 98.1%, José Calderón, 2008-09 (151 of 154)\n• Steph right now: 98.7%. He's targeting a Dec 7 return from his oblique, at New Orleans\n\nCan a 38-year-old finish the season above the record? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "1 MISS",
+   "key": "p:3975@GSW",
+   "name": "STEPH",
+   "badge": "AT THE LINE",
+   "lines": [
+    [
+     "75-76",
+     "FT"
+    ],
+    [
+     "98.7",
+     "FT%"
+    ]
+   ],
+   "vo": "Seventy-five of seventy-six at the free throw line. One miss all season.",
+   "dlg": "75 OF 76 AT THE LINE.|ONE MISS ALL SEASON."
+  },
+  {
+   "kind": "fire",
+   "head": "THE MISS",
+   "key": "p:3975@GSW",
+   "name": "STEPH",
+   "badge": "VS PHOENIX",
+   "lines": [
+    [
+     "11-12",
+     "FT"
+    ],
+    [
+     "34",
+     "PTS"
+    ]
+   ],
+   "vo": "The only miss came against Phoenix on November second. He still scored thirty-four, and we won by three.",
+   "dlg": "THE ONLY MISS: VS PHOENIX, NOV 2.|34 POINTS. WE WON 116-113."
+  },
+  {
+   "kind": "fire",
+   "head": "16 FOR 16",
+   "key": "p:3975@GSW",
+   "name": "STEPH",
+   "badge": "AT MINNESOTA",
+   "lines": [
+    [
+     "16-16",
+     "FT"
+    ],
+    [
+     "44",
+     "PTS"
+    ]
+   ],
+   "vo": "At Minnesota, he went sixteen for sixteen and scored forty-four.",
+   "dlg": "AT MINNESOTA: 16 FOR 16,|44 POINTS."
+  },
+  {
+   "kind": "fire",
+   "head": "THE RECORD",
+   "key": "p:2806@TOR",
+   "name": "CALDERON",
+   "badge": "2008-09",
+   "lines": [
+    [
+     "98.1",
+     "FT%"
+    ],
+    [
+     "151-154",
+     "FT"
+    ]
+   ],
+   "vo": "The NBA record for a season is ninety-eight point one. Jose Calderon, 2008-09. Steph is at ninety-eight point seven.",
+   "dlg": "NBA RECORD: 98.1%, CALDERON.|STEPH RIGHT NOW: 98.7%."
+  },
+  {
+   "kind": "next",
+   "head": "THE RECORD?",
+   "logo": "l:GSW",
+   "rec": "98.7",
+   "ntxt": "STEPH",
+   "nday": "FT%",
+   "vo": "He's thirty-eight, and he's back as soon as December seventh. Can he finish above the record? Comment below.",
+   "dlg": "AGE 38. BACK AS SOON AS DEC 7.|CAN HE FINISH ABOVE THE RECORD?"
+  }
+ ],
+ "facts": [
+  {
+   "player": "3975",
+   "season": "2026-27",
+   "stat": "FT%",
+   "value": 98.7
+  },
+  {
+   "player": "2806",
+   "season": "2008-09",
+   "stat": "FT%",
+   "value": 98.1
+  },
+  {
+   "game": "401909919",
+   "score": "116-113"
+  },
+  {
+   "game": "401909919",
+   "player": "3975",
+   "stat": "FT",
+   "value": "11-12"
+  },
+  {
+   "game": "401909919",
+   "player": "3975",
+   "stat": "PTS",
+   "value": 34
+  },
+  {
+   "game": "401909888",
+   "player": "3975",
+   "stat": "FT",
+   "value": "16-16"
+  },
+  {
+   "game": "401909888",
+   "player": "3975",
+   "stat": "PTS",
+   "value": 44
+  },
+  {
+   "claim": "Stephen Curry 2026-27: 75 of 76 free throws (75-76) in 10 games, one (1) miss (Nov 2 vs PHX, 11-12, won by 3), age 38",
+   "source": "https://www.espn.com/nba/player/gamelog/_/id/3975/stephen-curry"
+  },
+  {
+   "claim": "Jose Calderon 2008-09: 151 of 154 (151-154), .981, NBA single-season FT% record; B-Ref single-season leaders list Curry 2026-27 .9868 first",
+   "source": "https://www.basketball-reference.com/leaders/ft_pct_season.html"
+  },
+  {
+   "claim": "Curry (torn oblique) is targeting a Dec. 7 (December 7) return at New Orleans",
+   "source": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans"
+  }
+ ]
+}

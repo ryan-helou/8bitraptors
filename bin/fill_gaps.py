@@ -13,6 +13,7 @@ SLOTS = {"raptors": ["12:00", "13:00", "14:30", "16:00", "17:00", "18:30", "19:3
          "warriors": ["12:30", "14:00", "16:30", "18:30", "19:00", "21:00", "22:30"]}
 now = dt.datetime.now(TOR); qp = ROOT / "data/api_queue.json"; q = json.loads(qp.read_text())
 LIVE = ("queued", "bs_scheduled", "posted", "running")
+import re; FIXTURE = re.compile(r"_(mon|tue|wed|thu|fri|sat|sun)\d{4}(_|$)")   # e.g. api_raptors_closer_fri1204
 if "--place" in sys.argv:
     import subprocess
     label, acc, video, cap = sys.argv[sys.argv.index("--place") + 1:][:4]
@@ -34,7 +35,8 @@ for acc, tgt in TARGET.items():
         need = tgt - len(todays)
         while need > 0:
             later = sorted([j for j in q if j["account"] == acc and j["state"] == "queued" and not j.get("trial")
-                            and j["due_et"][:10] > str(day) and not j["label"].split("_")[1] == "starter"], key=lambda j: j["due_et"])
+                            and j["due_et"][:10] > str(day) and not j["label"].split("_")[1] == "starter"
+                            and not FIXTURE.search(j["label"])], key=lambda j: j["due_et"])   # a dated weekly fixture stays on its day (2026-12-01: the Friday poll got pulled to Wed)
             if not later: break
             taken = [dt.datetime.fromisoformat(j["due_et"]) for j in q if j["account"] == acc and j["state"] in LIVE and j["due_et"][:10] == str(day)]
             slot = None

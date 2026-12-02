@@ -1,0 +1,138 @@
+{
+ "team": "raptors",
+ "name": "scottie276",
+ "pace": "wolves",
+ "caption": "1 POINT FROM VINCE 🎮🏀 Scottie Barnes is averaging 26.6 a night. Our franchise record is Vince Carter's 27.6.\n\n• Vince, 2000-01: 27.6\n• DeMar, 2016-17: 27.3\n• Kawhi, 2018-19 (title year): 26.6\n• Scottie, 2026-27: 26.6, with two 41-point games\n\nDoes Scottie break Vince's record? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "1 POINT FROM VINCE",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "THIS SEASON",
+   "lines": [
+    [
+     "26.6",
+     "SCOTTIE"
+    ],
+    [
+     "27.6",
+     "OUR RECORD"
+    ]
+   ],
+   "vo": "Twenty-six point six a night. Our franchise record is twenty-seven point six. Scottie is one point away.",
+   "dlg": "SCOTTIE: 26.6 PPG.|OUR RECORD: 27.6."
+  },
+  {
+   "kind": "hot",
+   "head": "OUR BEST EVER",
+   "rows": [
+    {
+     "logo": "l:TOR",
+     "name": "VINCE CARTER",
+     "sub": "2000-01",
+     "val": "27.6",
+     "w": 1
+    },
+    {
+     "logo": "l:TOR",
+     "name": "DEMAR DEROZAN",
+     "sub": "2016-17",
+     "val": "27.3",
+     "w": 1
+    },
+    {
+     "logo": "l:TOR",
+     "name": "KAWHI LEONARD",
+     "sub": "2018-19",
+     "val": "26.6",
+     "w": 1
+    },
+    {
+     "logo": "l:TOR",
+     "name": "SCOTTIE BARNES",
+     "sub": "2026-27",
+     "val": "26.6",
+     "w": 1
+    }
+   ],
+   "vo": "Vince, twenty-seven point six. DeMar, twenty-seven point three. Kawhi in our title year, twenty-six point six. And Scottie, right there with him.",
+   "dlg": "VINCE 27.6. DEMAR 27.3.|KAWHI 26.6. SCOTTIE 26.6."
+  },
+  {
+   "kind": "fire",
+   "head": "HOW",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "2026-27",
+   "lines": [
+    [
+     "41",
+     "TWICE"
+    ],
+    [
+     "50.3",
+     "FG%"
+    ]
+   ],
+   "vo": "Two forty-point games already, and he's shooting just over fifty percent.",
+   "dlg": "TWO 41-POINT GAMES.|50.3% FROM THE FIELD."
+  },
+  {
+   "kind": "next",
+   "head": "THE RECORD",
+   "logo": "l:TOR",
+   "rec": "27.6",
+   "ntxt": "VINCE'S",
+   "nday": "RECORD",
+   "vo": "One point a night. Does Scottie break Vince's record? Comment below.",
+   "dlg": "1 POINT A NIGHT AWAY.|DOES SCOTTIE BREAK IT? COMMENT."
+  }
+ ],
+ "facts": [
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 26.6
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "FG%",
+   "value": 50.3
+  },
+  {
+   "player": "6450",
+   "season": "2018-19",
+   "stat": "PTS",
+   "value": 26.6
+  },
+  {
+   "player": "3978",
+   "season": "2016-17",
+   "stat": "PTS",
+   "value": 27.3
+  },
+  {
+   "game": "401909281",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 41
+  },
+  {
+   "game": "401910057",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 41
+  },
+  {
+   "claim": "Toronto Raptors records: highest points per game in a season: 27.6, Vince Carter (2000-01), franchise record; DeRozan's 27.3 in 2016-17 is second; 26.6 is 1 (one) point a night from 27.6; 41 twice (two 41-point games; 'two forty-point games' = 41-point games)",
+   "source": "https://en.wikipedia.org/wiki/Vince_Carter"
+  },
+  {
+   "claim": "Kawhi Leonard 2018-19 with Toronto: 26.6 PPG, the Raptors' title (championship) season",
+   "source": "https://en.wikipedia.org/wiki/Kawhi_Leonard"
+  }
+ ]
+}

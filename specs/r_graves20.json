@@ -1,0 +1,162 @@
+{
+ "team": "raptors",
+ "name": "graves20",
+ "pace": "wolves",
+ "caption": "SAME SCHOOL. SAME PICK. 🎮🏀 The last Santa Clara player taken 19th scores 16.2 a night now. Ours is 20.\n\n• Brandin Podziemski, pick 19 in 2023 out of Santa Clara: 9.2 as a rookie, 16.2 for Golden State this season\n• Allen Graves, pick 19 in 2026 out of Santa Clara, our youngest player\n• At Detroit on Nov 21: 20 points, 10 rebounds, 3 steals on 6-of-9, a 105-102 win\n• This season: 5.9 points and 3.5 rebounds in 18.1 minutes, 4 starts\n\nHow good can Graves get? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "SAME SCHOOL. SAME PICK.",
+   "key": "p:5149115@TOR",
+   "name": "GRAVES",
+   "badge": "PICK 19",
+   "lines": [
+    [
+     "19",
+     "PICK"
+    ],
+    [
+     "20",
+     "AGE"
+    ]
+   ],
+   "vo": "Same school, same draft pick. The last Santa Clara kid taken nineteenth scores sixteen a night now. Ours is twenty.",
+   "dlg": "SANTA CLARA. PICK 19.|THE LAST ONE SCORES 16 A NIGHT."
+  },
+  {
+   "kind": "fire",
+   "head": "THE LAST ONE",
+   "key": "p:4709138@GSW",
+   "name": "PODZ",
+   "badge": "PICK 19, 2023",
+   "lines": [
+    [
+     "9.2",
+     "ROOKIE"
+    ],
+    [
+     "16.2",
+     "NOW"
+    ]
+   ],
+   "vo": "The last one was Brandin Podziemski, in 2023. Nine point two as a rookie. Sixteen point two now.",
+   "dlg": "THE LAST ONE: PODZ, 2023.|9.2 AS A ROOKIE. 16.2 NOW."
+  },
+  {
+   "kind": "fire",
+   "head": "20 AND 10",
+   "key": "p:5149115@TOR",
+   "name": "GRAVES",
+   "badge": "AT DETROIT",
+   "lines": [
+    [
+     "20",
+     "PTS"
+    ],
+    [
+     "10",
+     "REB"
+    ]
+   ],
+   "vo": "Our pick nineteen already has a twenty and ten: at Detroit, two weeks ago, in a three-point win.",
+   "dlg": "OURS, AT DETROIT ON NOV 21:|20 PTS, 10 REB. WE WON 105-102."
+  },
+  {
+   "kind": "fire",
+   "head": "PICK 19",
+   "key": "p:5149115@TOR",
+   "name": "GRAVES",
+   "badge": "SANTA CLARA",
+   "lines": [
+    [
+     "18.1",
+     "MIN"
+    ],
+    [
+     "4",
+     "STARTS"
+    ]
+   ],
+   "vo": "He's our youngest player, playing eighteen minutes a night, with four starts.",
+   "dlg": "OUR YOUNGEST PLAYER:|18.1 MINUTES, 4 STARTS."
+  },
+  {
+   "kind": "next",
+   "head": "HOW GOOD?",
+   "logo": "l:TOR",
+   "rec": "PICK 19",
+   "ntxt": "AGE",
+   "nday": "20",
+   "vo": "Podz went from nine to sixteen. How good can ours get? Comment below.",
+   "dlg": "PODZ WENT FROM 9.2 TO 16.2.|HOW GOOD CAN OURS GET?"
+  }
+ ],
+ "facts": [
+  {
+   "game": "401909308",
+   "score": "105-102"
+  },
+  {
+   "game": "401909308",
+   "player": "5149115",
+   "stat": "PTS",
+   "value": 20
+  },
+  {
+   "game": "401909308",
+   "player": "5149115",
+   "stat": "REB",
+   "value": 10
+  },
+  {
+   "game": "401909308",
+   "player": "5149115",
+   "stat": "STL",
+   "value": 3
+  },
+  {
+   "game": "401909308",
+   "player": "5149115",
+   "stat": "FG",
+   "value": "6-9"
+  },
+  {
+   "player": "5149115",
+   "season": "2026-27",
+   "stat": "MIN",
+   "value": 18.1
+  },
+  {
+   "player": "5149115",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 5.9
+  },
+  {
+   "player": "5149115",
+   "season": "2026-27",
+   "stat": "REB",
+   "value": 3.5
+  },
+  {
+   "player": "4709138",
+   "season": "2023-24",
+   "stat": "PTS",
+   "value": 9.2
+  },
+  {
+   "player": "4709138",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 16.2
+  },
+  {
+   "claim": "Allen Graves: age 20, drafted 2026 Round 1 Pick 19 (19th) by Toronto out of Santa Clara; 4 starts (GS 4) in 2026-27; youngest player on the Raptors roster (next youngest Collin Murray-Boyles, 21). The Detroit game (Nov 21, 105-102) is the Raptors' only win by 3 or fewer (three) this season, our only close win; Detroit game Nov 21 (21), about two weeks before Dec 3; Podz scores about 16 a night",
+   "source": "https://www.espn.com/nba/player/_/id/5149115/allen-graves"
+  },
+  {
+   "claim": "Brandin Podziemski: drafted 2023 Round 1 Pick 19 by Golden State out of Santa Clara; 9.2 PPG as a rookie (2023-24), 16.2 PPG in 2026-27",
+   "source": "https://www.espn.com/nba/player/_/id/4709138/brandin-podziemski"
+  }
+ ]
+}

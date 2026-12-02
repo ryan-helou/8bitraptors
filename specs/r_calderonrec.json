@@ -1,0 +1,132 @@
+{
+ "team": "raptors",
+ "name": "calderonrec",
+ "pace": "wolves",
+ "caption": "STEPH IS COMING FOR OUR RECORD 🎮🏀 The best free throw season in NBA history belongs to a Raptor. Steph Curry is ahead of it right now.\n\n• José Calderón, 2008-09: 151 of 154, 98.1%, the NBA record\n• He's also #1 in our history at the line: 87.7%\n• Steph Curry this season: 75 of 76, 98.7%, at 38 years old\n• Why it's still ours: you need 125 made free throws to qualify. Steph needs 50 more\n• He's out with an oblique and targeting a Dec 7 return\n\nDoes Steph take Calderón's record? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "STEPH IS COMING",
+   "key": "p:3975@GSW",
+   "name": "STEPH",
+   "badge": "98.7 VS OUR 98.1",
+   "lines": [
+    [
+     "98.7",
+     "STEPH"
+    ],
+    [
+     "98.1",
+     "OUR RECORD"
+    ]
+   ],
+   "vo": "Steph Curry is coming for our record. Ninety-eight point seven from the line. The NBA record is ninety-eight point one, and it belongs to one of us.",
+   "dlg": "STEPH IS COMING FOR OUR RECORD.|98.7% VS CALDERON'S 98.1%."
+  },
+  {
+   "kind": "fire",
+   "head": "OUR BEST",
+   "key": "p:2806@TOR",
+   "name": "CALDERON",
+   "badge": "RAPTORS CAREER",
+   "lines": [
+    [
+     "87.7",
+     "FT%"
+    ],
+    [
+     "#1",
+     "ALL-TIME"
+    ]
+   ],
+   "vo": "Calderon is number one in our history at the line too: eighty-seven point seven.",
+   "dlg": "CALDERON IS #1 IN OUR HISTORY|AT THE LINE: 87.7%."
+  },
+  {
+   "kind": "fire",
+   "head": "3 MISSES",
+   "key": "p:2806@TOR",
+   "name": "CALDERON",
+   "badge": "ALL SEASON",
+   "lines": [
+    [
+     "151",
+     "MADE"
+    ],
+    [
+     "3",
+     "MISSED"
+    ]
+   ],
+   "vo": "Jose Calderon, 2008-09. A hundred fifty-one makes. Three misses. All season.",
+   "dlg": "JOSE CALDERON, 2008-09:|151 MADE, 3 MISSED."
+  },
+  {
+   "kind": "fire",
+   "head": "NOT YET",
+   "key": "p:3975@GSW",
+   "name": "STEPH",
+   "badge": "NEEDS 125 MAKES",
+   "lines": [
+    [
+     "75",
+     "MADE"
+    ],
+    [
+     "125",
+     "TO QUALIFY"
+    ]
+   ],
+   "vo": "So why is it still ours? To qualify, you need a hundred twenty-five made free throws. Steph has seventy-five. Fifty to go.",
+   "dlg": "WHY IT'S STILL OURS: YOU NEED 125 MAKES.|STEPH HAS 75. 50 TO GO."
+  },
+  {
+   "kind": "next",
+   "head": "OUR RECORD?",
+   "logo": "l:TOR",
+   "rec": "98.1",
+   "ntxt": "CALDERON",
+   "nday": "FT%",
+   "vo": "Steph is back as soon as December seventh. Does he take our record? Comment below.",
+   "dlg": "DOES STEPH TAKE OUR RECORD?|COMMENT BELOW!"
+  }
+ ],
+ "facts": [
+  {
+   "player": "2806",
+   "season": "2008-09",
+   "stat": "FT%",
+   "value": 98.1
+  },
+  {
+   "player": "3975",
+   "season": "2026-27",
+   "stat": "FT%",
+   "value": 98.7
+  },
+  {
+   "claim": "Jose Calderon 2008-09 Toronto: 151 of 154 free throws (151-154, 3 missed), .981, the NBA single-season record; B-Ref single-season FT% leaders: 1. Stephen Curry 2026-27 .9868, 2. Jose Calderon 2008-09 .9805",
+   "source": "https://www.basketball-reference.com/leaders/ft_pct_season.html"
+  },
+  {
+   "claim": "Calderon 2008-09 per Basketball Reference: FT 151, FTA 154, FT% .981",
+   "source": "https://www.basketball-reference.com/players/c/caldejo01.html"
+  },
+  {
+   "claim": "Raptors career leaders, free throw pct: #1 (1) Jose Calderon .877 (87.7%)",
+   "source": "https://www.basketball-reference.com/teams/TOR/leaders_career.html"
+  },
+  {
+   "claim": "Stephen Curry 2026-27: 75 of 76 free throws (75-76) in 10 games, age 38",
+   "source": "https://www.espn.com/nba/player/gamelog/_/id/3975/stephen-curry"
+  },
+  {
+   "claim": "Curry (torn oblique) is targeting a Dec. 7 (December 7) return at New Orleans",
+   "source": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans"
+  },
+  {
+   "claim": "NBA statistical minimums: free throw % leaders need 125 free throws made to qualify; Curry has 75, 50 (fifty) to go",
+   "source": "https://www.nba.com/stats/help/statminimums"
+  }
+ ]
+}

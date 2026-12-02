@@ -1,0 +1,156 @@
+{
+ "team": "warriors",
+ "name": "tc6cp3",
+ "pace": "wolves",
+ "caption": "TRADE COURT, CASE #6: POOLE FOR CP3 🎮🏀 We traded Jordan Poole and picks for Chris Paul. He lasted 1 season.\n\n• July 2023: Poole, Patrick Baldwin Jr., Ryan Rollins and 2 draft picks to Washington for Paul\n• The year before, Poole scored 20.4 a night for us\n• CP3 with us: 58 games, 9.2 PPG, 6.8 APG. Waived June 30, 2024\n• Poole after: 17.4 and 20.5 in Washington. Now 13.3 in New Orleans\n\nYour verdict: comment W or L 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "CASE #6",
+   "key": "p:2779@GSW",
+   "name": "CP3",
+   "badge": "TRADE COURT",
+   "lines": [
+    [
+     "1",
+     "SEASON"
+    ],
+    [
+     "58",
+     "GAMES"
+    ]
+   ],
+   "vo": "Trade Court, case six. We traded Jordan Poole and two picks for Chris Paul. He lasted one season.",
+   "dlg": "CASE #6: POOLE FOR CP3.|1 SEASON WITH US."
+  },
+  {
+   "kind": "fire",
+   "head": "POOLE BEFORE",
+   "key": "p:4277956@GSW",
+   "name": "POOLE",
+   "badge": "2022-23",
+   "lines": [
+    [
+     "20.4",
+     "PPG"
+    ],
+    [
+     "82",
+     "GAMES"
+    ]
+   ],
+   "vo": "The season before the trade, Poole gave us twenty point four a night, every game.",
+   "dlg": "POOLE, 2022-23:|20.4 PPG, ALL 82 GAMES."
+  },
+  {
+   "kind": "fire",
+   "head": "CP3 FOR US",
+   "key": "p:2779@GSW",
+   "name": "CP3",
+   "badge": "2023-24",
+   "lines": [
+    [
+     "9.2",
+     "PPG"
+    ],
+    [
+     "6.8",
+     "APG"
+    ]
+   ],
+   "vo": "Paul gave us nine point two points and six point eight assists in fifty-eight games. Then we waived him.",
+   "dlg": "CP3: 58 GAMES, 9.2 PPG, 6.8 APG.|WAIVED JUNE 30, 2024."
+  },
+  {
+   "kind": "fire",
+   "head": "POOLE AFTER",
+   "key": "p:4277956@GSW",
+   "name": "POOLE",
+   "badge": "SINCE",
+   "lines": [
+    [
+     "17.4",
+     "WASHINGTON"
+    ],
+    [
+     "13.3",
+     "NOW"
+    ]
+   ],
+   "vo": "Poole scored seventeen point four, then twenty point five in Washington. Now he's in New Orleans, at thirteen point three.",
+   "dlg": "POOLE: 17.4, THEN 20.5 IN WSH.|NOW: 13.3 IN NEW ORLEANS."
+  },
+  {
+   "kind": "next",
+   "head": "THE VERDICT",
+   "logo": "l:GSW",
+   "rec": "CASE 6",
+   "ntxt": "W",
+   "nday": "OR L?",
+   "vo": "Poole for Chris Paul. Did we win this trade? W or L. Comment below.",
+   "dlg": "DID WE WIN THIS TRADE?|W OR L? COMMENT BELOW."
+  }
+ ],
+ "facts": [
+  {
+   "player": "2779",
+   "season": "2023-24",
+   "stat": "GP",
+   "value": 58
+  },
+  {
+   "player": "2779",
+   "season": "2023-24",
+   "stat": "PTS",
+   "value": 9.2
+  },
+  {
+   "player": "2779",
+   "season": "2023-24",
+   "stat": "AST",
+   "value": 6.8
+  },
+  {
+   "player": "4277956",
+   "season": "2022-23",
+   "stat": "PTS",
+   "value": 20.4
+  },
+  {
+   "player": "4277956",
+   "season": "2022-23",
+   "stat": "GP",
+   "value": 82
+  },
+  {
+   "player": "4277956",
+   "season": "2023-24",
+   "stat": "PTS",
+   "value": 17.4
+  },
+  {
+   "player": "4277956",
+   "season": "2024-25",
+   "stat": "PTS",
+   "value": 20.5
+  },
+  {
+   "player": "4277956",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 13.3
+  },
+  {
+   "claim": "On July 6, 2023, the Warriors traded Poole, Patrick Baldwin Jr., Ryan Rollins and two (2) draft picks to the Washington Wizards in exchange for Chris Paul; Paul played 1 (one) season for Golden State and was waived on June 30, 2024; Poole now with New Orleans; case #6 of our Trade Court series",
+   "source": "https://en.wikipedia.org/wiki/Jordan_Poole"
+  },
+  {
+   "claim": "Chris Paul waived June 30, 2024",
+   "source": "https://en.wikipedia.org/wiki/Chris_Paul"
+  },
+  {
+   "claim": "CP3 is Chris Paul's nickname (the 3 is his jersey number)",
+   "source": "https://en.wikipedia.org/wiki/Chris_Paul"
+  }
+ ]
+}

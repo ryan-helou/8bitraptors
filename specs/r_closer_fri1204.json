@@ -1,0 +1,147 @@
+{
+ "team": "raptors",
+ "name": "closer_fri1204",
+ "l1": "DOWN 1, 10 SECONDS LEFT...",
+ "q": "WHO TAKES IT?",
+ "boxA": "THIS SEASON ONLY",
+ "boxB": "THE BALL IS YOURS",
+ "rest": "",
+ "caption": "CHOOSE YOUR STARTER: CLOSER 🎮🏀 Down 1, 10 seconds left. Who gets the ball for us? This season's guys only.\n\n1️⃣ Scottie Barnes: 41 points twice this season, 16 of 29 vs Denver\n2️⃣ Immanuel Quickley: a triple-double vs Brooklyn, 24 points, 10 rebounds and 14 assists\n3️⃣ Jamison Battle: 5 threes vs Washington, 20 points at the Lakers\n\nComment 1, 2 or 3 👇 New pick every Friday.",
+ "cands": [
+  {
+   "id": "4433134",
+   "name": "SCOTTIE",
+   "full": "SCOTTIE BARNES",
+   "jersey": "4",
+   "type": "41 TWICE",
+   "season": "2026-27",
+   "stats": [
+    [
+     "41",
+     "VS ORL"
+    ],
+    [
+     "41",
+     "VS DEN"
+    ],
+    [
+     "16-29",
+     "FG VS DEN"
+    ]
+   ],
+   "team": "TOR"
+  },
+  {
+   "id": "4395724",
+   "name": "IQ",
+   "full": "IMMANUEL QUICKLEY",
+   "jersey": "5",
+   "type": "PLAYMAKER",
+   "season": "2026-27",
+   "stats": [
+    [
+     "24",
+     "PTS"
+    ],
+    [
+     "14",
+     "AST"
+    ],
+    [
+     "10",
+     "REB"
+    ]
+   ],
+   "team": "TOR"
+  },
+  {
+   "id": "4431893",
+   "name": "BATTLE",
+   "full": "JAMISON BATTLE",
+   "jersey": "77",
+   "type": "SHOOTER",
+   "season": "2026-27",
+   "stats": [
+    [
+     "5",
+     "3S VS WSH"
+    ],
+    [
+     "20",
+     "AT LAL"
+    ],
+    [
+     "4",
+     "3S AT LAL"
+    ]
+   ],
+   "team": "TOR"
+  }
+ ],
+ "facts": [
+  {
+   "game": "401909281",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 41
+  },
+  {
+   "game": "401910057",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 41
+  },
+  {
+   "game": "401910057",
+   "player": "4433134",
+   "stat": "FG",
+   "value": "16-29"
+  },
+  {
+   "game": "401909329",
+   "player": "4395724",
+   "stat": "PTS",
+   "value": 24
+  },
+  {
+   "game": "401909329",
+   "player": "4395724",
+   "stat": "REB",
+   "value": 10
+  },
+  {
+   "game": "401909329",
+   "player": "4395724",
+   "stat": "AST",
+   "value": 14
+  },
+  {
+   "game": "401909920",
+   "player": "4395724",
+   "stat": "PTS",
+   "value": 27
+  },
+  {
+   "game": "401910012",
+   "player": "4431893",
+   "stat": "3PT",
+   "value": "5-10"
+  },
+  {
+   "game": "401909906",
+   "player": "4431893",
+   "stat": "PTS",
+   "value": 20
+  },
+  {
+   "game": "401909906",
+   "player": "4431893",
+   "stat": "3PT",
+   "value": "4-10"
+  },
+  {
+   "claim": "Down 1 (one), 10 seconds left: a hypothetical poll; Raptors jerseys: Scottie Barnes #4, Immanuel Quickley #5, Jamison Battle #77; 2026-27 season; 41 points twice (two); weekly Friday fixture; 3S / 3PT = three-pointers (3)",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/28/roster"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "team": "raptors",
+ "name": "poll_defender",
+ "l1": "LAST POSSESSION...",
+ "q": "WHO GUARDS THEIR STAR?",
+ "boxA": "DEFENSE",
+ "boxB": "THIS SEASON",
+ "rest": "",
+ "caption": "WHO GUARDS THEIR STAR? 🎮🏀 Up 1, last possession. You pick our stopper.\n\n1️⃣ Scottie Barnes: 1.6 steals, 1.2 blocks a game\n2️⃣ Collin Murray-Boyles: 1.3 steals, 1.1 blocks in just 23.8 minutes\n3️⃣ Jakob Poeltl: 7.1 rebounds, 1.1 steals\n\nComment 1, 2 or 3 👇",
+ "cands": [
+  {
+   "id": "4433134",
+   "name": "SCOTTIE",
+   "full": "SCOTTIE BARNES",
+   "jersey": "4",
+   "type": "ALL-AROUND",
+   "season": "2026-27",
+   "stats": [
+    [
+     "1.6",
+     "STEALS"
+    ],
+    [
+     "1.2",
+     "BLOCKS"
+    ],
+    [
+     "34.7",
+     "MINUTES"
+    ]
+   ],
+   "team": "TOR"
+  },
+  {
+   "id": "5093267",
+   "name": "CMB",
+   "full": "COLLIN MURRAY-BOYLES",
+   "jersey": "30",
+   "type": "STOPPER",
+   "season": "2026-27",
+   "stats": [
+    [
+     "1.3",
+     "STEALS"
+    ],
+    [
+     "1.1",
+     "BLOCKS"
+    ],
+    [
+     "23.8",
+     "MINUTES"
+    ]
+   ],
+   "team": "TOR"
+  },
+  {
+   "id": "3134908",
+   "name": "POELTL",
+   "full": "JAKOB POELTL",
+   "jersey": "19",
+   "type": "ANCHOR",
+   "season": "2026-27",
+   "stats": [
+    [
+     "7.1",
+     "RPG"
+    ],
+    [
+     "1.1",
+     "STEALS"
+    ],
+    [
+     "0.8",
+     "BLOCKS"
+    ]
+   ],
+   "team": "TOR"
+  }
+ ],
+ "facts": [
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "STL",
+   "value": 1.6
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "BLK",
+   "value": 1.2
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "MIN",
+   "value": 34.7
+  },
+  {
+   "player": "5093267",
+   "season": "2026-27",
+   "stat": "STL",
+   "value": 1.3
+  },
+  {
+   "player": "5093267",
+   "season": "2026-27",
+   "stat": "BLK",
+   "value": 1.1
+  },
+  {
+   "player": "5093267",
+   "season": "2026-27",
+   "stat": "MIN",
+   "value": 23.8
+  },
+  {
+   "player": "3134908",
+   "season": "2026-27",
+   "stat": "REB",
+   "value": 7.1
+  },
+  {
+   "player": "3134908",
+   "season": "2026-27",
+   "stat": "STL",
+   "value": 1.1
+  },
+  {
+   "player": "3134908",
+   "season": "2026-27",
+   "stat": "BLK",
+   "value": 0.8
+  },
+  {
+   "claim": "Raptors jerseys: Barnes #4, Murray-Boyles #30, Poeltl #19; up 1 (one), last possession, hypothetical; 1, 2 or 3 poll options",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/28/roster"
+  }
+ ]
+}
