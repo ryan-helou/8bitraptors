@@ -6,7 +6,7 @@
  "boxA": "FROM THREE",
  "boxB": "THIS SEASON",
  "rest": "",
- "caption": "ONE THREE TO WIN IT 🎮🏀 Who's our best shooter this season?\n\n1️⃣ Jamison Battle: 41.6% from three\n2️⃣ Immanuel Quickley: 2.7 threes a game, the most on our team, at 35.1%\n3️⃣ Ja'Kobe Walter: 2.4 threes a game at 33.8%\n\nPercentage or volume? Comment 1, 2 or 3 👇",
+ "caption": "ONE THREE TO WIN IT 🎮🏀 Who's our best shooter this season?\n\n1️⃣ Jamison Battle: 41.2% from three\n2️⃣ Immanuel Quickley: 2.7 threes a game, the most on our team, at 35.8%\n3️⃣ Ja'Kobe Walter: 2.2 threes a game at 33.8%\n\nPercentage or volume? Comment 1, 2 or 3 👇",
  "cands": [
   {
    "id": "4431893",
@@ -17,7 +17,7 @@
    "season": "2026-27",
    "stats": [
     [
-     "41.6",
+     "41.2",
      "3P%"
     ],
     [
@@ -25,7 +25,7 @@
      "3PM"
     ],
     [
-     "8.9",
+     "8.8",
      "PPG"
     ]
    ],
@@ -44,11 +44,11 @@
      "3PM"
     ],
     [
-     "35.1",
+     "35.8",
      "3P%"
     ],
     [
-     "17.9",
+     "17.7",
      "PPG"
     ]
    ],
@@ -63,7 +63,7 @@
    "season": "2026-27",
    "stats": [
     [
-     "2.4",
+     "2.2",
      "3PM"
     ],
     [
@@ -71,7 +71,7 @@
      "3P%"
     ],
     [
-     "11.8",
+     "11.6",
      "PPG"
     ]
    ],
@@ -83,25 +83,25 @@
    "player": "4431893",
    "season": "2026-27",
    "stat": "3P%",
-   "value": 41.6
+   "value": 41.2
   },
   {
    "player": "4431893",
    "season": "2026-27",
    "stat": "PTS",
-   "value": 8.9
+   "value": 8.8
   },
   {
    "player": "4395724",
    "season": "2026-27",
    "stat": "3P%",
-   "value": 35.1
+   "value": 35.8
   },
   {
    "player": "4395724",
    "season": "2026-27",
    "stat": "PTS",
-   "value": 17.9
+   "value": 17.7
   },
   {
    "player": "4684272",
@@ -113,14 +113,32 @@
    "player": "4684272",
    "season": "2026-27",
    "stat": "PTS",
-   "value": 11.8
+   "value": 11.6
   },
   {
    "claim": "Raptors 2026-27: Quickley's 2.7 threes (3s) a game are the most on the team; jerseys Battle #77, Quickley #5, Walter #14; one (1) three to win it, hypothetical; 1, 2 or 3 poll options",
    "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/28/roster"
   },
   {
-   "claim": "ESPN 2026-27 3PT made-attempted per game: Battle 1.9-4.7, Quickley 2.7-7.7, Walter 2.4-7.0 (threes a game)",
+   "player": "4431893",
+   "season": "2026-27",
+   "stat": "3PM",
+   "value": 1.9
+  },
+  {
+   "player": "4395724",
+   "season": "2026-27",
+   "stat": "3PM",
+   "value": 2.7
+  },
+  {
+   "player": "4684272",
+   "season": "2026-27",
+   "stat": "3PM",
+   "value": 2.2
+  },
+  {
+   "claim": "threes (3s, 3PM) made per game, ESPN 3PT column; most on the team as noted",
    "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4395724/stats"
   }
  ]

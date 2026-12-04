@@ -1,0 +1,117 @@
+{
+ "team": "raptors",
+ "name": "top5",
+ "pace": "wolves",
+ "caption": "5TH IN THE NBA 🎮🏀 Scottie Barnes is the 5th-highest scorer in the league (ESPN, qualified players).\n\n1. Luka Doncic: 36.3\n2. Shai Gilgeous-Alexander: 32.0\n3. Victor Wembanyama: 31.0\n4. Giannis Antetokounmpo: 28.4\n5. Scottie Barnes: 27.5\n\nAnd Immanuel Quickley is 10th in assists at 7.1.\n\nIs Scottie a top-5 player? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "5TH IN THE NBA",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "SCORING",
+   "lines": [
+    [
+     "5TH",
+     "IN THE NBA"
+    ],
+    [
+     "27.5",
+     "PPG"
+    ]
+   ],
+   "vo": "Fifth in the whole league in scoring. That's our guy.",
+   "dlg": "5TH IN THE NBA IN SCORING.|THAT'S OUR GUY."
+  },
+  {
+   "kind": "hot",
+   "head": "THE TOP 5",
+   "rows": [
+    {
+     "logo": "l:LAL",
+     "name": "LUKA DONCIC",
+     "sub": "1ST",
+     "val": "36.3",
+     "w": 0
+    },
+    {
+     "logo": "l:OKC",
+     "name": "SHAI G-A",
+     "sub": "2ND",
+     "val": "32.0",
+     "w": 0
+    },
+    {
+     "logo": "l:SA",
+     "name": "WEMBANYAMA",
+     "sub": "3RD",
+     "val": "31.0",
+     "w": 0
+    },
+    {
+     "logo": "l:MIA",
+     "name": "GIANNIS",
+     "sub": "4TH",
+     "val": "28.4",
+     "w": 0
+    },
+    {
+     "logo": "l:TOR",
+     "name": "SCOTTIE BARNES",
+     "sub": "5TH",
+     "val": "27.5",
+     "w": 1
+    }
+   ],
+   "vo": "Luka, Shai, Wembanyama, Giannis. Then Scottie, at twenty-seven point five.",
+   "dlg": "LUKA. SHAI. WEMBY. GIANNIS.|THEN SCOTTIE: 27.5."
+  },
+  {
+   "kind": "fire",
+   "head": "AND IQ",
+   "key": "p:4395724@TOR",
+   "name": "IQ",
+   "badge": "ASSISTS",
+   "lines": [
+    [
+     "10TH",
+     "IN THE NBA"
+    ],
+    [
+     "7.1",
+     "APG"
+    ]
+   ],
+   "vo": "And Immanuel Quickley is tenth in the league in assists, at seven point one.",
+   "dlg": "IQ: 10TH IN THE NBA|IN ASSISTS, 7.1 A GAME."
+  },
+  {
+   "kind": "next",
+   "head": "TOP 5?",
+   "logo": "l:TOR",
+   "rec": "27.5",
+   "ntxt": "TOP 5",
+   "nday": "PLAYER?",
+   "vo": "Fifth in scoring. Is Scottie a top-five player? Comment below.",
+   "dlg": "5TH IN SCORING.|IS SCOTTIE TOP 5? COMMENT BELOW."
+  }
+ ],
+ "facts": [
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 27.5
+  },
+  {
+   "player": "4395724",
+   "season": "2026-27",
+   "stat": "AST",
+   "value": 7.1
+  },
+  {
+   "claim": "ESPN NBA leaders, points per game (qualified), Dec 3, 2026: 1 (1st) Luka Doncic 36.3, 2 (2nd) Shai Gilgeous-Alexander 32.0, 3 (3rd) Victor Wembanyama 31.0, 4 (4th) Giannis Antetokounmpo 28.4, 5 (5th) Scottie Barnes 27.5; assists per game: Immanuel Quickley 10th (10) at 7.1; row flags 0 / 1 are colours; Giannis Antetokounmpo listed with Miami (MIA)",
+   "source": "https://site.api.espn.com/apis/site/v3/sports/basketball/nba/leaders"
+  }
+ ]
+}

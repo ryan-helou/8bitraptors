@@ -1,0 +1,91 @@
+{
+ "team": "raptors",
+ "name": "halfdemar",
+ "pace": "wolves",
+ "caption": "32 POINTS FROM HALFWAY 🎮🏀 DeMar DeRozan holds our all-time scoring record: 13,296 points. Halfway is 6,648. Scottie Barnes is at 6,616.\n\n• DeMar: 13,296 points in 9 seasons with us\n• Scottie: 6,616 points in his 6th season, 32 short of halfway\n• This season he's scoring 27.5 a night, the most of his career\n\nDoes Scottie catch DeMar? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "32 FROM HALFWAY",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "CAREER POINTS",
+   "lines": [
+    [
+     "6,616",
+     "SCOTTIE"
+    ],
+    [
+     "6,648",
+     "HALFWAY"
+    ]
+   ],
+   "vo": "Thirty-two points. That's how far Scottie is from halfway to our all-time scoring record.",
+   "dlg": "SCOTTIE: 6,616 POINTS.|32 SHORT OF HALFWAY."
+  },
+  {
+   "kind": "fire",
+   "head": "THE RECORD",
+   "key": "p:3978@TOR",
+   "name": "DEMAR",
+   "badge": "9 SEASONS",
+   "lines": [
+    [
+     "13,296",
+     "POINTS"
+    ],
+    [
+     "675",
+     "GAMES"
+    ]
+   ],
+   "vo": "DeMar DeRozan set it: thirteen thousand two hundred ninety-six points in nine seasons with us.",
+   "dlg": "DEMAR: 13,296 POINTS|IN 9 SEASONS WITH US."
+  },
+  {
+   "kind": "fire",
+   "head": "THE PACE",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "6TH SEASON",
+   "lines": [
+    [
+     "27.5",
+     "PPG NOW"
+    ],
+    [
+     "6,680",
+     "TO GO"
+    ]
+   ],
+   "vo": "And now, in his sixth season, Scottie is scoring twenty-seven point five a night, the best of his career. He needs six thousand six hundred eighty more.",
+   "dlg": "6TH SEASON. 27.5 PPG, HIS BEST.|6,680 POINTS TO GO."
+  },
+  {
+   "kind": "next",
+   "head": "CATCH HIM?",
+   "logo": "l:TOR",
+   "rec": "6,616",
+   "ntxt": "OF",
+   "nday": "13,296",
+   "vo": "One more game at this pace and he's halfway. Does Scottie catch DeMar? Comment below.",
+   "dlg": "ONE GAME FROM HALFWAY.|DOES SCOTTIE CATCH DEMAR?"
+  }
+ ],
+ "facts": [
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 27.5
+  },
+  {
+   "claim": "DeMar DeRozan, Toronto Raptors franchise records: most points scored (13,296), most games played (675); he spent nine (9) seasons with the Raptors; the franchise's all-time leading scorer",
+   "source": "https://en.wikipedia.org/wiki/DeMar_DeRozan"
+  },
+  {
+   "claim": "Scottie Barnes career regular-season points (ESPN career totals): 6,616 through Dec 3, 2026, in his 6th season (2021-22 to 2026-27); 13,296 - 6,616 = 6,680 to go; 27.5 PPG is his career best (previous best 19.9); half of 13,296 is 6,648, so 6,616 is 32 points short of halfway; one game at 27.5 a night covers it",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433134/stats"
+  }
+ ]
+}

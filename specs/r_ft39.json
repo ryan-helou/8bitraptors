@@ -1,0 +1,145 @@
+{
+ "team": "raptors",
+ "name": "ft39",
+ "pace": "wolves",
+ "record": "8-13",
+ "caption": "39 FREE THROWS TO 14 🎮🏀 Tuesday in Houston, the Rockets shot 39 free throws. We shot 14. We lost 119-114.\n\n• Scottie: 39 points and 9 assists on 32 shots, and 3 free throws\n• We were within 2 with just over 4 minutes left\n• Darko: \"it was not a fair game\", then he walked out. The league fined him $25,000\n• Second time: he got the same $25,000 fine in January 2024 after a Lakers game (36 free throws to our 13)\n• Scottie hurt his right knee in the 4th, finished the game, then sat out in San Antonio (we lost 120-109). He's day-to-day\n\nWas Darko right? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "39 FREE THROWS TO 14?",
+   "key": "l:TOR",
+   "name": "US",
+   "badge": "AT HOUSTON",
+   "lines": [
+    [
+     "39",
+     "THEIR FREE THROWS"
+    ],
+    [
+     "14",
+     "OURS"
+    ]
+   ],
+   "vo": "Thirty-nine free throws for Houston. Fourteen for us. Our coach called it five versus eight.",
+   "dlg": "HOUSTON: 39 FREE THROWS.|US: 14. FAIR?"
+  },
+  {
+   "kind": "fire",
+   "head": "SCOTTIE",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "39 POINTS",
+   "lines": [
+    [
+     "32",
+     "SHOTS"
+    ],
+    [
+     "3",
+     "FREE THROWS"
+    ]
+   ],
+   "vo": "Look at Scottie. Thirty-nine points on thirty-two shots, and three free throws.",
+   "dlg": "SCOTTIE: 39 ON 32 SHOTS.|3 FREE THROWS."
+  },
+  {
+   "kind": "fire",
+   "head": "THE RESULT",
+   "key": "l:TOR",
+   "name": "US",
+   "badge": "119-114",
+   "lines": [
+    [
+     "2",
+     "DOWN, 4 MIN LEFT"
+    ],
+    [
+     "5",
+     "LOST BY"
+    ]
+   ],
+   "vo": "We were down two with four minutes left. We lost by five.",
+   "dlg": "DOWN 2 WITH 4 MINUTES LEFT.|LOST BY 5."
+  },
+  {
+   "kind": "fire",
+   "head": "THE FINE",
+   "key": "l:TOR",
+   "name": "DARKO",
+   "badge": "FINED",
+   "lines": [
+    [
+     "$25K",
+     "FINE"
+    ],
+    [
+     "2ND",
+     "TIME"
+    ]
+   ],
+   "vo": "Darko said it was not a fair game, and walked out. The league fined him twenty-five thousand dollars. His second time.",
+   "dlg": "\"NOT A FAIR GAME.\"|FINED $25,000. AGAIN."
+  },
+  {
+   "kind": "next",
+   "head": "WAS HE RIGHT?",
+   "logo": "l:TOR",
+   "rec": "8-13",
+   "ntxt": "WAS DARKO",
+   "nday": "RIGHT?",
+   "vo": "Thirty-nine to fourteen. Was Darko right? Comment below.",
+   "dlg": "39 TO 14.|WAS DARKO RIGHT? COMMENT BELOW."
+  }
+ ],
+ "facts": [
+  {
+   "game": "401910072",
+   "score": "119-114"
+  },
+  {
+   "game": "401910088",
+   "score": "120-109"
+  },
+  {
+   "game": "401910072",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 39
+  },
+  {
+   "game": "401910072",
+   "player": "4433134",
+   "stat": "AST",
+   "value": 9
+  },
+  {
+   "game": "401910072",
+   "player": "4433134",
+   "stat": "FG",
+   "value": "17-32"
+  },
+  {
+   "game": "401910072",
+   "player": "4433134",
+   "stat": "FT",
+   "value": "3-3"
+  },
+  {
+   "claim": "Dec 1, 2026 (Tuesday) Raptors lost 119-114 at the Houston Rockets; free throws 39 (Houston) to 14 (Toronto); Barnes 39 points, 9 assists, 32 shots, 3 free throws; a Barnes basket got the Raptors within 2 (two) points with just over 4 (four) minutes remaining (down 2, 4 min left), lost by 5; Rajakovic: 'I think it was not a fair game... five vs. eight', stormed off",
+   "source": "https://www.espn.com/nba/story/_/id/50660569/raptors-rajakovic-calls-officiating-loss-unacceptable"
+  },
+  {
+   "claim": "The league fined Darko Rajakovic $25,000 (25K, 25) on Wednesday; second (2nd) time: in January 2024 he was fined $25,000 after a loss to the Lakers in which Los Angeles had 36 free throws to Toronto's 13",
+   "source": "https://www.espn.com/nba/story/_/id/50668693/raptors-rajakovic-fined-25k-rant-officiating"
+  },
+  {
+   "claim": "Barnes injured his right knee early in the fourth (4th) quarter vs Houston, finished the game, sat out Wednesday at San Antonio; listed day-to-day (knee soreness)",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433134"
+  },
+  {
+   "claim": "Raptors record 8-13",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/tor/schedule"
+  }
+ ]
+}

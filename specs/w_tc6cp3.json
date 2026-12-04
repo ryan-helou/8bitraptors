@@ -2,7 +2,7 @@
  "team": "warriors",
  "name": "tc6cp3",
  "pace": "wolves",
- "caption": "TRADE COURT, CASE #6: POOLE FOR CP3 🎮🏀 We traded Jordan Poole and picks for Chris Paul. He lasted 1 season.\n\n• July 2023: Poole, Patrick Baldwin Jr., Ryan Rollins and 2 draft picks to Washington for Paul\n• The year before, Poole scored 20.4 a night for us\n• CP3 with us: 58 games, 9.2 PPG, 6.8 APG. Waived June 30, 2024\n• Poole after: 17.4 and 20.5 in Washington. Now 13.3 in New Orleans\n\nYour verdict: comment W or L 👇",
+ "caption": "TRADE COURT, CASE #6: POOLE FOR CP3 🎮🏀 We traded Jordan Poole and picks for Chris Paul. He lasted 1 season.\n\n• July 2023: Poole, Patrick Baldwin Jr., Ryan Rollins and 2 draft picks to Washington for Paul\n• The year before, Poole scored 20.4 a night for us\n• CP3 with us: 58 games, 9.2 PPG, 6.8 APG. Waived June 30, 2024\n• Poole after: 17.4 and 20.5 in Washington. Now 12.9 in New Orleans\n\nYour verdict: comment W or L 👇",
  "beats": [
   {
    "kind": "fire",
@@ -73,12 +73,12 @@
      "WASHINGTON"
     ],
     [
-     "13.3",
+     "12.9",
      "NOW"
     ]
    ],
-   "vo": "Poole scored seventeen point four, then twenty point five in Washington. Now he's in New Orleans, at thirteen point three.",
-   "dlg": "POOLE: 17.4, THEN 20.5 IN WSH.|NOW: 13.3 IN NEW ORLEANS."
+   "vo": "Poole scored seventeen point four, then twenty point five in Washington. Now he's in New Orleans, at twelve point nine.",
+   "dlg": "POOLE: 17.4, THEN 20.5 IN WSH.|NOW: 12.9 IN NEW ORLEANS."
   },
   {
    "kind": "next",
@@ -138,7 +138,7 @@
    "player": "4277956",
    "season": "2026-27",
    "stat": "PTS",
-   "value": 13.3
+   "value": 12.9
   },
   {
    "claim": "On July 6, 2023, the Warriors traded Poole, Patrick Baldwin Jr., Ryan Rollins and two (2) draft picks to the Washington Wizards in exchange for Chris Paul; Paul played 1 (one) season for Golden State and was waived on June 30, 2024; Poole now with New Orleans; case #6 of our Trade Court series",

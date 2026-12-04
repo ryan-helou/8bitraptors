@@ -1,0 +1,141 @@
+{
+ "team": "warriors",
+ "name": "gamesin21",
+ "pace": "wolves",
+ "record": "11-10",
+ "caption": "0-3. 8-0. 0-5. 🎮🏀 21 games in, we're 11-10 and 9th in the West. The season in three parts:\n\n• Games 1-11: 0-3, then 8 straight wins, ending with a 51-point win over New Orleans\n• Games 12-16: Steph got hurt in Houston and we lost 5 straight, 4 of them by 21 or more\n• Games 17-21: 3-2, with Gui Santos's buzzer-beater vs the Clippers (105-103)\n• Part 4 starts Monday at New Orleans, Steph's target return date\n\nCan we go on another 8-game run? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "0-3. 8-0. 0-5.",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "21 GAMES IN",
+   "lines": [
+    [
+     "8-0",
+     "WIN STREAK"
+    ],
+    [
+     "0-5",
+     "LOSING STREAK"
+    ]
+   ],
+   "vo": "Oh and three. Then eight and oh. Then oh and five. Twenty-one games, and we're eleven and ten.",
+   "dlg": "0-3. 8-0. 0-5.|21 GAMES IN: 11-10."
+  },
+  {
+   "kind": "fire",
+   "head": "PART 1",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "GAMES 1-11",
+   "lines": [
+    [
+     "0-3",
+     "START"
+    ],
+    [
+     "8-0",
+     "THEN"
+    ]
+   ],
+   "vo": "Part one: oh and three, then eight in a row, ending with a fifty-one point win over New Orleans.",
+   "dlg": "PART 1: 0-3, THEN 8-0.|+51 VS NEW ORLEANS."
+  },
+  {
+   "kind": "fire",
+   "head": "PART 2",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "GAMES 12-16",
+   "lines": [
+    [
+     "0-5",
+     "STEPH HURT"
+    ],
+    [
+     "4",
+     "LOSSES BY 21+"
+    ]
+   ],
+   "vo": "Part two: Steph went down, and we lost five straight. Four by twenty-one or more.",
+   "dlg": "PART 2: 5 STRAIGHT LOSSES.|4 BY 21 OR MORE."
+  },
+  {
+   "kind": "fire",
+   "head": "PART 3",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "GAMES 17-21",
+   "lines": [
+    [
+     "3-2",
+     "LAST 5"
+    ],
+    [
+     "105-103",
+     "GUI'S BUZZER-BEATER"
+    ]
+   ],
+   "vo": "Part three: three and two, with Gui's buzzer-beater against the Clippers. Ninth in the West.",
+   "dlg": "PART 3: 3-2.|GUI'S BUZZER-BEATER VS LAC."
+  },
+  {
+   "kind": "next",
+   "head": "PART 4: STEPH?",
+   "logo": "l:NO",
+   "rec": "11-10",
+   "ntxt": "ANOTHER",
+   "nday": "8-0 RUN?",
+   "vo": "Part four starts Monday in New Orleans, maybe with Steph back. Can we go on another eight-game run? Comment below.",
+   "dlg": "PART 4 STARTS MONDAY.|ANOTHER 8-GAME RUN?"
+  }
+ ],
+ "facts": [
+  {
+   "game": "401909959",
+   "score": "138-87"
+  },
+  {
+   "game": "401909302",
+   "score": "123-85"
+  },
+  {
+   "game": "401910000",
+   "score": "115-94"
+  },
+  {
+   "game": "401910016",
+   "score": "116-94"
+  },
+  {
+   "game": "401910019",
+   "score": "126-98"
+  },
+  {
+   "game": "401909974",
+   "score": "115-108"
+  },
+  {
+   "game": "401910059",
+   "score": "105-103"
+  },
+  {
+   "claim": "Warriors 2026-27 schedule, 21 games, 11-10: games 1-11 (Oct 22-Nov 10) 0-3 then 8 straight wins (8-0), the 8th a 138-87 win vs NO (+51, 51 points); games 12-16 (Nov 12-20 UTC) 5 straight losses (0-5) at HOU, SA, NO, DAL, MEM, 4 of them by 21 or more (21+); games 17-21 3-2 (W BOS, W SAC, L POR, W LAC, L UTAH); next: Monday Dec 7 at New Orleans (part 4)",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/gs/schedule"
+  },
+  {
+   "claim": "Curry tore his oblique in the 1st quarter at Houston Nov 11 and has not played since (no Steph)",
+   "source": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans"
+  },
+  {
+   "claim": "ESPN standings Dec 3, 2026: Golden State 11-10, 9th in the West",
+   "source": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
+  },
+  {
+   "claim": "Curry's target return: Monday Dec 7 at New Orleans; Gui Santos buzzer-beating reverse layup beat the Clippers 105-103; 8-0 run (8-game)",
+   "source": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans"
+  }
+ ]
+}

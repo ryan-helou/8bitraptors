@@ -35,7 +35,9 @@ def season_avg(pid, season, stat, kind="regular"):
         lab = c["labels"]
         for s in c.get("statistics", []):
             if s.get("season", {}).get("displayName") == season:
-                return dict(zip(lab, s["stats"])).get(stat)
+                row = dict(zip(lab, s["stats"]))
+                if stat == "3PM" and row.get("3PT"): return row["3PT"].split("-")[0]   # threes made per game (2026-12-03)
+                return row.get(stat)
     return None
 
 

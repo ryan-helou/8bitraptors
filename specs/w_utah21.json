@@ -1,0 +1,111 @@
+{
+ "team": "warriors",
+ "name": "utah21",
+ "pace": "wolves",
+ "record": "11-10",
+ "caption": "UP 21. AND WE LOST? 🎮🏀 Tuesday at home, we led Utah by 21. Utah came in 4-17. We lost 114-110.\n\n• Third quarter: we scored 14, Utah scored 27\n• From three: 13 of 51\n• It ended our 9-game home win streak\n• Next: Monday at New Orleans, Steph's target return date\n\nWhat went wrong? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "UP 21. LOST?",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "VS UTAH",
+   "lines": [
+    [
+     "+21",
+     "OUR LEAD"
+    ],
+    [
+     "4-17",
+     "UTAH CAME IN"
+    ]
+   ],
+   "vo": "We led Utah by twenty-one. Utah came in four and seventeen. And we lost.",
+   "dlg": "UP 21 ON A 4-17 TEAM.|AND WE LOST?"
+  },
+  {
+   "kind": "hot",
+   "head": "BY QUARTER",
+   "rows": [
+    {
+     "logo": "l:GSW",
+     "name": "1ST QUARTER",
+     "sub": "34-18",
+     "val": "+16",
+     "w": 1
+    },
+    {
+     "logo": "l:GSW",
+     "name": "2ND QUARTER",
+     "sub": "26-29",
+     "val": "-3",
+     "w": 0
+    },
+    {
+     "logo": "l:GSW",
+     "name": "3RD QUARTER",
+     "sub": "14-27",
+     "val": "-13",
+     "w": 0
+    },
+    {
+     "logo": "l:GSW",
+     "name": "4TH QUARTER",
+     "sub": "36-40",
+     "val": "-4",
+     "w": 0
+    }
+   ],
+   "vo": "Our third quarter: fourteen points. Utah scored twenty-seven.",
+   "dlg": "3RD QUARTER:|US 14, UTAH 27."
+  },
+  {
+   "kind": "fire",
+   "head": "FROM THREE",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "114-110",
+   "lines": [
+    [
+     "13-51",
+     "FROM THREE"
+    ],
+    [
+     "9",
+     "HOME WIN STREAK OVER"
+    ]
+   ],
+   "vo": "We shot thirteen of fifty-one from three. And our nine-game home win streak is over.",
+   "dlg": "13 OF 51 FROM THREE.|9-GAME HOME STREAK: OVER."
+  },
+  {
+   "kind": "next",
+   "head": "WHAT WENT WRONG?",
+   "logo": "l:GSW",
+   "rec": "11-10",
+   "ntxt": "3RD QUARTER",
+   "nday": "OR THE 3s?",
+   "vo": "The third quarter, or the threes? What went wrong? Comment below.",
+   "dlg": "THE 3RD QUARTER OR THE 3s?|COMMENT BELOW."
+  }
+ ],
+ "facts": [
+  {
+   "game": "401910075",
+   "score": "114-110"
+  },
+  {
+   "claim": "Dec 1, 2026: Utah Jazz erased a 21-point deficit (largest Warriors lead 21) and beat the Warriors 114-110 at Golden State; Utah 5-17 after the win, so 4-17 coming in; quarters GS 34-26-14-36, UTAH 18-29-27-40 (1st +16, 2nd -3, 3rd -13, 4th -4); GS 13 of 51 (13-51) from three; row flags 1 = we won the quarter, 0 = lost it; quarter labels 1st 2nd 3rd 4th",
+   "source": "https://www.espn.com/nba/recap?gameId=401910075"
+  },
+  {
+   "claim": "ESPN preview: Golden State plays Utah, seeks 10th straight home win (a 9-game home win streak, ended); next game Monday Dec 7 at New Orleans, Curry's target return date",
+   "source": "https://www.espn.com/nba/preview?gameId=401910075"
+  },
+  {
+   "claim": "Warriors 11-10",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/gs/schedule"
+  }
+ ]
+}

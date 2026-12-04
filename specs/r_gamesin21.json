@@ -1,0 +1,165 @@
+{
+ "team": "raptors",
+ "name": "gamesin21",
+ "pace": "wolves",
+ "record": "8-13",
+ "caption": "0-6. STILL 10TH? 🎮🏀 We lost 6 straight this season and we're still in the last play-in spot in the East at 8-13. The season in three parts:\n\n• Games 1-9: 5-4, including a 43-point win over Chicago\n• Games 10-15: 6 straight losses\n• Games 16-21: 3-3, with Scottie's 41 vs Denver and 39 at Houston\n• The race: Chicago 8-12 (9th), us 8-13 (10th), Indiana 8-14 (11th), Washington 7-14 (12th)\n• Next: Charlotte (5-15) at home on Monday\n\nCan we hold the 10th spot? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "0-6. STILL 10TH?",
+   "key": "l:TOR",
+   "name": "US",
+   "badge": "21 GAMES IN",
+   "lines": [
+    [
+     "0-6",
+     "LOSING STREAK"
+    ],
+    [
+     "10TH",
+     "IN THE EAST"
+    ]
+   ],
+   "vo": "We lost six straight this year. And we're still tenth in the East, the last play-in spot. How?",
+   "dlg": "6 STRAIGHT LOSSES.|STILL 10TH IN THE EAST?"
+  },
+  {
+   "kind": "fire",
+   "head": "PART 1",
+   "key": "l:TOR",
+   "name": "US",
+   "badge": "GAMES 1-9",
+   "lines": [
+    [
+     "5-4",
+     "START"
+    ],
+    [
+     "+43",
+     "VS CHICAGO"
+    ]
+   ],
+   "vo": "Part one: five and four, with a forty-three point win over Chicago.",
+   "dlg": "PART 1: 5-4.|+43 VS CHICAGO."
+  },
+  {
+   "kind": "fire",
+   "head": "PART 2",
+   "key": "l:TOR",
+   "name": "US",
+   "badge": "GAMES 10-15",
+   "lines": [
+    [
+     "0-6",
+     "LOSING STREAK"
+    ]
+   ],
+   "vo": "Part two: the six straight losses.",
+   "dlg": "PART 2:|6 STRAIGHT LOSSES."
+  },
+  {
+   "kind": "fire",
+   "head": "PART 3",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "GAMES 16-21",
+   "lines": [
+    [
+     "3-3",
+     "LAST 6"
+    ],
+    [
+     "41",
+     "VS DENVER"
+    ]
+   ],
+   "vo": "Part three: three and three, with Scottie scoring forty-one and thirty-nine.",
+   "dlg": "PART 3: 3-3.|SCOTTIE: 41 AND 39."
+  },
+  {
+   "kind": "hot",
+   "head": "THE PLAY-IN RACE",
+   "rows": [
+    {
+     "logo": "l:CHI",
+     "name": "9TH CHICAGO",
+     "sub": "8-12",
+     "val": "+0.5",
+     "w": 0
+    },
+    {
+     "logo": "l:TOR",
+     "name": "10TH US",
+     "sub": "8-13",
+     "val": "8-13",
+     "w": 1
+    },
+    {
+     "logo": "l:IND",
+     "name": "11TH INDIANA",
+     "sub": "8-14",
+     "val": "-0.5",
+     "w": 0
+    },
+    {
+     "logo": "l:WSH",
+     "name": "12TH WASHINGTON",
+     "sub": "7-14",
+     "val": "-1",
+     "w": 0
+    }
+   ],
+   "vo": "And it's tight. Indiana is half a game behind us. Washington, one game.",
+   "dlg": "INDIANA: HALF A GAME BEHIND.|WASHINGTON: 1 GAME BEHIND."
+  },
+  {
+   "kind": "next",
+   "head": "HOLD 10TH?",
+   "logo": "l:CHA",
+   "rec": "8-13",
+   "ntxt": "NEXT",
+   "nday": "CHARLOTTE",
+   "vo": "Charlotte is next, on Monday. Can we hold tenth? Comment below.",
+   "dlg": "NEXT: CHARLOTTE, MONDAY.|CAN WE HOLD 10TH?"
+  }
+ ],
+ "facts": [
+  {
+   "game": "401909837",
+   "score": "135-92"
+  },
+  {
+   "game": "401910057",
+   "score": "118-105"
+  },
+  {
+   "game": "401910072",
+   "score": "119-114"
+  },
+  {
+   "game": "401910057",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 41
+  },
+  {
+   "game": "401910072",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 39
+  },
+  {
+   "claim": "Raptors 2026-27 schedule: games 1-9 (Oct 21-Nov 7) 5-4 incl. 135-92 win vs CHI (+43, 43 points); games 10-15 (Nov 10-19) 6 straight losses (0-6); games 16-21 (Nov 21-Dec 2) 3-3; 21 games, 8-13. Next: Charlotte at home Monday Dec 7 (7:30 PM ET)",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/tor/schedule"
+  },
+  {
+   "claim": "ESPN standings Dec 3, 2026: Toronto 8-13, 10th (playoff seed 10, last play-in spot) in the East; Charlotte 5-15",
+   "source": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
+  },
+  {
+   "claim": "ESPN standings Dec 3, 2026, East: 9th Chicago 8-12 (half a game, 0.5, ahead of Toronto: +0.5), 10th Toronto 8-13, 11th Indiana 8-14 (half a game behind, -0.5), 12th Washington 7-14 (1 game behind, -1)",
+   "source": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
+  }
+ ]
+}

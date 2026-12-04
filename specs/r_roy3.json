@@ -1,0 +1,117 @@
+{
+ "team": "raptors",
+ "name": "roy3",
+ "pace": "wolves",
+ "caption": "OUR LOWEST-SCORING ROOKIE OF THE YEAR IS NOW AT 27.5 🎮🏀 Only 3 of our players have won Rookie of the Year.\n\n• Damon Stoudamire, 1996: 19.0 PPG, 9.3 APG\n• Vince Carter, 1999: 18.3 PPG\n• Scottie Barnes, 2022: 15.3 PPG, 7.5 RPG\n• Scottie now: 27.5 PPG\n\nWhich of the 3 had the best rookie year? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "15.3 TO 27.5",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "ROOKIE AWARD",
+   "lines": [
+    [
+     "15.3",
+     "AS A ROOKIE"
+    ],
+    [
+     "27.5",
+     "NOW"
+    ]
+   ],
+   "vo": "Of our three Rookies of the Year, Scottie scored the fewest. Now he's at twenty-seven point five.",
+   "dlg": "OUR LOWEST-SCORING ROOKIE OF THE YEAR|IS NOW AT 27.5."
+  },
+  {
+   "kind": "fire",
+   "head": "3 ROOKIES OF THE YEAR",
+   "key": "l:TOR",
+   "name": "US",
+   "badge": "OUR ROYS",
+   "lines": [
+    [
+     "3",
+     "WINNERS"
+    ],
+    [
+     "1996",
+     "THE FIRST"
+    ]
+   ],
+   "vo": "Only three of our players have ever won Rookie of the Year.",
+   "dlg": "ONLY 3 OF OUR PLAYERS|HAVE WON IT."
+  },
+  {
+   "kind": "hot",
+   "head": "OUR ROOKIES OF THE YEAR",
+   "rows": [
+    {
+     "logo": "l:TOR",
+     "name": "DAMON STOUDAMIRE",
+     "sub": "1996",
+     "val": "19.0",
+     "w": 1
+    },
+    {
+     "logo": "l:TOR",
+     "name": "VINCE CARTER",
+     "sub": "1999",
+     "val": "18.3",
+     "w": 1
+    },
+    {
+     "logo": "l:TOR",
+     "name": "SCOTTIE BARNES",
+     "sub": "2022",
+     "val": "15.3",
+     "w": 1
+    }
+   ],
+   "vo": "Damon Stoudamire, nineteen points and nine assists. Vince Carter, eighteen point three. Scottie, fifteen point three and seven rebounds.",
+   "dlg": "DAMON 19.0. VINCE 18.3.|SCOTTIE 15.3."
+  },
+  {
+   "kind": "next",
+   "head": "BEST ROOKIE?",
+   "logo": "l:TOR",
+   "rec": "3",
+   "ntxt": "ROOKIES OF",
+   "nday": "THE YEAR",
+   "vo": "Damon, Vince or Scottie. Who had the best rookie year? Comment below.",
+   "dlg": "DAMON, VINCE OR SCOTTIE?|BEST ROOKIE YEAR? COMMENT BELOW."
+  }
+ ],
+ "facts": [
+  {
+   "player": "4433134",
+   "season": "2021-22",
+   "stat": "PTS",
+   "value": 15.3
+  },
+  {
+   "player": "4433134",
+   "season": "2021-22",
+   "stat": "REB",
+   "value": 7.5
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 27.5
+  },
+  {
+   "claim": "Damon Stoudamire won the 1995-96 Rookie of the Year Award (1996) with averages of 19.0 points and 9.3 assists (nine assists)",
+   "source": "https://en.wikipedia.org/wiki/Toronto_Raptors"
+  },
+  {
+   "claim": "Vince Carter won the NBA Rookie of the Year Award (1999) after averaging 18.3 points",
+   "source": "https://en.wikipedia.org/wiki/Vince_Carter"
+  },
+  {
+   "claim": "Scottie Barnes, Rookie of the Year (2021-22, awarded 2022); Raptors winners: Stoudamire, Carter, Barnes (3, three, the first in 1996); 7 rebounds (7.5); row flags 1 are colours",
+   "source": "https://en.wikipedia.org/wiki/Scottie_Barnes"
+  }
+ ]
+}

@@ -1,12 +1,12 @@
 {
  "team": "warriors",
  "name": "poll_center",
- "l1": "BIG GAME TONIGHT...",
+ "l1": "KP IS OUT...",
  "q": "WHO STARTS AT CENTER?",
  "boxA": "THIS SEASON",
  "boxB": "PICK ONE",
  "rest": "",
- "caption": "WHO STARTS AT CENTER? 🎮🏀 Three bigs, three different games. Who's your starter?\n\n1️⃣ Charles Bassey: 67% from the field, best on our team\n2️⃣ Draymond Green: 6.1 assists, the most of our bigs\n3️⃣ Al Horford: 1.0 blocks a game\n\nComment 1, 2 or 3 👇",
+ "caption": "WHO STARTS AT CENTER? 🎮🏀 Porzingis is out. Three bigs, three different games. Who's your starter?\n\n1️⃣ Charles Bassey: 67% from the field, best on our team\n2️⃣ Draymond Green: 5.8 assists, the most of our bigs\n3️⃣ Al Horford: 1.0 blocks a game\n\nComment 1, 2 or 3 👇",
  "cands": [
   {
    "id": "4397886",
@@ -21,7 +21,7 @@
      "FG"
     ],
     [
-     "9.4",
+     "9.3",
      "PPG"
     ],
     [
@@ -40,11 +40,11 @@
    "season": "2026-27",
    "stats": [
     [
-     "6.1",
+     "5.8",
      "APG"
     ],
     [
-     "4.8",
+     "4.5",
      "RPG"
     ],
     [
@@ -67,11 +67,11 @@
      "BLOCKS"
     ],
     [
-     "4.0",
+     "4.1",
      "RPG"
     ],
     [
-     "1.9",
+     "2.0",
      "APG"
     ]
    ],
@@ -83,13 +83,13 @@
    "player": "4397886",
    "season": "2026-27",
    "stat": "FG%",
-   "value": 67.0
+   "value": 66.7
   },
   {
    "player": "4397886",
    "season": "2026-27",
    "stat": "PTS",
-   "value": 9.4
+   "value": 9.3
   },
   {
    "player": "4397886",
@@ -101,13 +101,13 @@
    "player": "6589",
    "season": "2026-27",
    "stat": "AST",
-   "value": 6.1
+   "value": 5.8
   },
   {
    "player": "6589",
    "season": "2026-27",
    "stat": "REB",
-   "value": 4.8
+   "value": 4.5
   },
   {
    "player": "6589",
@@ -125,16 +125,20 @@
    "player": "3213",
    "season": "2026-27",
    "stat": "REB",
-   "value": 4.0
+   "value": 4.1
   },
   {
    "player": "3213",
    "season": "2026-27",
    "stat": "AST",
-   "value": 1.9
+   "value": 2.0
   },
   {
    "claim": "Warriors 2026-27: Bassey's 67% field goal percentage is the best on the team; jerseys Bassey #28, Green #23, Horford #20; three (3) bigs; 1, 2 or 3 poll options",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/9/roster"
+  },
+  {
+   "claim": "Kristaps Porzingis (KP) listed Out on the Warriors roster",
    "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/9/roster"
   }
  ]

@@ -6,7 +6,7 @@
  "boxA": "DEFENSE",
  "boxB": "THIS SEASON",
  "rest": "",
- "caption": "WHO GUARDS THEIR STAR? 🎮🏀 Up 1, last possession. You pick our stopper.\n\n1️⃣ Scottie Barnes: 1.6 steals, 1.2 blocks a game\n2️⃣ Collin Murray-Boyles: 1.3 steals, 1.1 blocks in just 23.8 minutes\n3️⃣ Jakob Poeltl: 7.1 rebounds, 1.1 steals\n\nComment 1, 2 or 3 👇",
+ "caption": "WHO GUARDS THEIR STAR? 🎮🏀 Up 1, last possession. You pick our stopper.\n\n1️⃣ Scottie Barnes: 1.7 steals, 1.2 blocks a game\n2️⃣ Collin Murray-Boyles: 1.4 steals, 1.1 blocks in just 23.9 minutes\n3️⃣ Jakob Poeltl: 7.3 rebounds, 1.0 steals\n\nComment 1, 2 or 3 👇",
  "cands": [
   {
    "id": "4433134",
@@ -17,7 +17,7 @@
    "season": "2026-27",
    "stats": [
     [
-     "1.6",
+     "1.7",
      "STEALS"
     ],
     [
@@ -25,7 +25,7 @@
      "BLOCKS"
     ],
     [
-     "34.7",
+     "34.9",
      "MINUTES"
     ]
    ],
@@ -40,7 +40,7 @@
    "season": "2026-27",
    "stats": [
     [
-     "1.3",
+     "1.4",
      "STEALS"
     ],
     [
@@ -48,7 +48,7 @@
      "BLOCKS"
     ],
     [
-     "23.8",
+     "23.9",
      "MINUTES"
     ]
    ],
@@ -63,11 +63,11 @@
    "season": "2026-27",
    "stats": [
     [
-     "7.1",
+     "7.3",
      "RPG"
     ],
     [
-     "1.1",
+     "1.0",
      "STEALS"
     ],
     [
@@ -83,7 +83,7 @@
    "player": "4433134",
    "season": "2026-27",
    "stat": "STL",
-   "value": 1.6
+   "value": 1.7
   },
   {
    "player": "4433134",
@@ -95,13 +95,13 @@
    "player": "4433134",
    "season": "2026-27",
    "stat": "MIN",
-   "value": 34.7
+   "value": 34.9
   },
   {
    "player": "5093267",
    "season": "2026-27",
    "stat": "STL",
-   "value": 1.3
+   "value": 1.4
   },
   {
    "player": "5093267",
@@ -113,19 +113,19 @@
    "player": "5093267",
    "season": "2026-27",
    "stat": "MIN",
-   "value": 23.8
+   "value": 23.9
   },
   {
    "player": "3134908",
    "season": "2026-27",
    "stat": "REB",
-   "value": 7.1
+   "value": 7.3
   },
   {
    "player": "3134908",
    "season": "2026-27",
    "stat": "STL",
-   "value": 1.1
+   "value": 1.0
   },
   {
    "player": "3134908",

@@ -1,0 +1,134 @@
+{
+ "team": "warriors",
+ "name": "rookiesteph",
+ "pace": "wolves",
+ "caption": "OUR ROOKIE IS OUTSCORING ROOKIE STEPH 🎮🏀 Yaxel Lendeborg, 21 games in: 19.4 a night.\n\n• Steph as a rookie (2009-10): 17.5 PPG\n• Klay as a rookie (2011-12): 12.5\n• Draymond as a rookie (2012-13): 2.9\n• Yaxel (2026-27): 19.4 PPG, 7.4 RPG\n\nHow good can Yaxel get? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "19.4 VS 17.5",
+   "key": "p:5175737@GSW",
+   "name": "YAXEL",
+   "badge": "ROOKIE",
+   "lines": [
+    [
+     "19.4",
+     "YAXEL"
+    ],
+    [
+     "17.5",
+     "ROOKIE STEPH"
+    ]
+   ],
+   "vo": "Nineteen point four a night. That's more than Steph scored as a rookie.",
+   "dlg": "YAXEL: 19.4 PPG.|ROOKIE STEPH: 17.5."
+  },
+  {
+   "kind": "hot",
+   "head": "OUR ROOKIE YEARS",
+   "rows": [
+    {
+     "logo": "l:GSW",
+     "name": "YAXEL LENDEBORG",
+     "sub": "2026-27",
+     "val": "19.4",
+     "w": 1
+    },
+    {
+     "logo": "l:GSW",
+     "name": "STEPH CURRY",
+     "sub": "2009-10",
+     "val": "17.5",
+     "w": 0
+    },
+    {
+     "logo": "l:GSW",
+     "name": "KLAY THOMPSON",
+     "sub": "2011-12",
+     "val": "12.5",
+     "w": 0
+    },
+    {
+     "logo": "l:GSW",
+     "name": "DRAYMOND GREEN",
+     "sub": "2012-13",
+     "val": "2.9",
+     "w": 0
+    }
+   ],
+   "vo": "Rookie Steph, seventeen point five. Rookie Klay, twelve point five. Rookie Draymond, two point nine.",
+   "dlg": "STEPH 17.5. KLAY 12.5.|DRAYMOND 2.9."
+  },
+  {
+   "kind": "fire",
+   "head": "THE FULL LINE",
+   "key": "p:5175737@GSW",
+   "name": "YAXEL",
+   "badge": "21 GAMES",
+   "lines": [
+    [
+     "19.4",
+     "PPG"
+    ],
+    [
+     "7.4",
+     "RPG"
+    ]
+   ],
+   "vo": "Yaxel's at nineteen point four points and seven point four rebounds, and he's played every game.",
+   "dlg": "19.4 PPG, 7.4 RPG.|EVERY GAME THIS SEASON."
+  },
+  {
+   "kind": "next",
+   "head": "HOW HIGH?",
+   "logo": "l:GSW",
+   "rec": "19.4",
+   "ntxt": "ROOKIE",
+   "nday": "YAXEL",
+   "vo": "Steph became Steph. How good can Yaxel get? Comment below.",
+   "dlg": "STEPH BECAME STEPH.|HOW GOOD CAN YAXEL GET?"
+  }
+ ],
+ "facts": [
+  {
+   "player": "5175737",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 19.4
+  },
+  {
+   "player": "5175737",
+   "season": "2026-27",
+   "stat": "REB",
+   "value": 7.4
+  },
+  {
+   "player": "5175737",
+   "season": "2026-27",
+   "stat": "GP",
+   "value": 21
+  },
+  {
+   "player": "3975",
+   "season": "2009-10",
+   "stat": "PTS",
+   "value": 17.5
+  },
+  {
+   "player": "6475",
+   "season": "2011-12",
+   "stat": "PTS",
+   "value": 12.5
+  },
+  {
+   "player": "6589",
+   "season": "2012-13",
+   "stat": "PTS",
+   "value": 2.9
+  },
+  {
+   "claim": "Rookie seasons with Golden State: Stephen Curry 2009-10, Klay Thompson 2011-12, Draymond Green 2012-13; Yaxel Lendeborg is a 2026 rookie who has played every Warriors game (21 of 21); Warriors 11-10; row flags 0 / 1 are colours",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/9/schedule"
+  }
+ ]
+}

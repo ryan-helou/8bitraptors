@@ -1,0 +1,151 @@
+{
+ "team": "raptors",
+ "name": "betterstats",
+ "pace": "wolves",
+ "record": "8-13",
+ "caption": "+19 AND 8-13? 🎮🏀 We've outscored teams by 19 points this season. We're still 8-13, 10th in the East.\n\n• Orlando (10-10, -44), Cleveland (9-12, -15) and Chicago (8-12, -104) are all ahead of us with a worse point differential\n• Games decided by 5 or fewer: we're 1-5\n• The 5: Boston by 5, New York by 4, Washington by 4, Milwaukee by 5, Houston by 5\n• Our only close win: 105-102 at Detroit\n\nBad luck, or is it us? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "+19. AND 8-13?",
+   "key": "l:TOR",
+   "name": "US",
+   "badge": "21 GAMES",
+   "lines": [
+    [
+     "+19",
+     "POINT DIFF"
+    ],
+    [
+     "8-13",
+     "RECORD"
+    ]
+   ],
+   "vo": "We've outscored teams by nineteen points this season. And we're eight and thirteen.",
+   "dlg": "+19 POINT DIFFERENTIAL.|AND WE'RE 8-13?"
+  },
+  {
+   "kind": "hot",
+   "head": "AHEAD OF US",
+   "rows": [
+    {
+     "logo": "l:ORL",
+     "name": "ORLANDO",
+     "sub": "10-10",
+     "val": "-44",
+     "w": 0
+    },
+    {
+     "logo": "l:CLE",
+     "name": "CLEVELAND",
+     "sub": "9-12",
+     "val": "-15",
+     "w": 0
+    },
+    {
+     "logo": "l:CHI",
+     "name": "CHICAGO",
+     "sub": "8-12",
+     "val": "-104",
+     "w": 0
+    },
+    {
+     "logo": "l:TOR",
+     "name": "US",
+     "sub": "8-13",
+     "val": "+19",
+     "w": 1
+    }
+   ],
+   "vo": "Three teams ahead of us in the East have been outscored. Chicago is minus one hundred and four.",
+   "dlg": "3 TEAMS AHEAD OF US|HAVE BEEN OUTSCORED."
+  },
+  {
+   "kind": "hot",
+   "head": "1-5 WITHIN 5",
+   "rows": [
+    {
+     "logo": "l:BOS",
+     "name": "VS BOSTON",
+     "sub": "93-98",
+     "val": "-5",
+     "w": 0
+    },
+    {
+     "logo": "l:NY",
+     "name": "VS NEW YORK",
+     "sub": "108-112",
+     "val": "-4",
+     "w": 0
+    },
+    {
+     "logo": "l:WSH",
+     "name": "VS WASHINGTON",
+     "sub": "99-103",
+     "val": "-4",
+     "w": 0
+    },
+    {
+     "logo": "l:MIL",
+     "name": "VS MILWAUKEE",
+     "sub": "111-116",
+     "val": "-5",
+     "w": 0
+    },
+    {
+     "logo": "l:HOU",
+     "name": "AT HOUSTON",
+     "sub": "114-119",
+     "val": "-5",
+     "w": 0
+    }
+   ],
+   "vo": "Here's why. In games decided by five or fewer, we're one and five. Boston, New York, Washington, Milwaukee, Houston.",
+   "dlg": "GAMES WITHIN 5:|WE'RE 1-5."
+  },
+  {
+   "kind": "next",
+   "head": "BAD LUCK?",
+   "logo": "l:TOR",
+   "rec": "8-13",
+   "ntxt": "BAD LUCK",
+   "nday": "OR US?",
+   "vo": "Plus nineteen, and eight and thirteen. Bad luck, or is it us? Comment below.",
+   "dlg": "+19 AND 8-13.|BAD LUCK OR US? COMMENT BELOW."
+  }
+ ],
+ "facts": [
+  {
+   "game": "401909968",
+   "score": "98-93"
+  },
+  {
+   "game": "401909990",
+   "score": "112-108"
+  },
+  {
+   "game": "401910012",
+   "score": "103-99"
+  },
+  {
+   "game": "401910039",
+   "score": "116-111"
+  },
+  {
+   "game": "401910072",
+   "score": "119-114"
+  },
+  {
+   "game": "401909308",
+   "score": "105-102"
+  },
+  {
+   "claim": "Raptors 2026-27 through 21 games (8-13): point differential +19 (scored 19 more than allowed); games decided by 5 or fewer: 1-5 (the 5 losses: vs BOS 93-98 by 5, vs NY 108-112 by 4, vs WSH 99-103 by 4, vs MIL 111-116 by 5, at HOU 114-119 by 5; only close win 105-102 at DET by 3); row flags 1 = us, 0 = others",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/tor/schedule"
+  },
+  {
+   "claim": "ESPN standings Dec 3, 2026, East: Toronto 8-13, 10th, +19; Orlando 10-10, -44; Cleveland 9-12, -15; Chicago 8-12, -104 (minus one hundred four); 3 teams ahead of us with worse differential",
+   "source": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
+  }
+ ]
+}

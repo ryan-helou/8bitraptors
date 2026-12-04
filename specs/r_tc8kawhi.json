@@ -2,7 +2,7 @@
  "team": "raptors",
  "name": "tc8kawhi",
  "pace": "wolves",
- "caption": "TRADE COURT, CASE #8: 5 PICKS FOR KAWHI 🎮🏀 We brought Kawhi Leonard back. He's played 2 games for us.\n\n• Sept 14, 2026: Brandon Ingram, Gradey Dick and 5 draft picks to the Clippers for Kawhi\n• Kawhi with us: 2 games, 19.5 PPG, 3.5 steals. Out since\n• Ingram with the Clippers: 4 games, 14.3 PPG\n• Gradey with the Clippers: 48% from three\n\nYour verdict: comment W or L 👇",
+ "caption": "TRADE COURT, CASE #8: 5 PICKS FOR KAWHI 🎮🏀 We brought Kawhi Leonard back. He's played 2 games for us.\n\n• Sept 14, 2026: Brandon Ingram, Gradey Dick and 5 draft picks to the Clippers for Kawhi\n• Kawhi with us: 2 games, 19.5 PPG, 3.5 steals. Out since\n• Ingram with the Clippers: 5 games, 15.0 PPG\n• Gradey with the Clippers: 48% from three\n\nYour verdict: comment W or L 👇",
  "beats": [
   {
    "kind": "fire",
@@ -68,8 +68,8 @@
     {
      "logo": "l:LAC",
      "name": "INGRAM",
-     "sub": "4 GAMES",
-     "val": "14.3",
+     "sub": "5 GAMES",
+     "val": "15.0",
      "w": 0
     },
     {
@@ -80,8 +80,8 @@
      "w": 1
     }
    ],
-   "vo": "Ingram's played four games for the Clippers, fourteen point three a night. Gradey's shooting forty-eight percent from three.",
-   "dlg": "INGRAM: 4 GAMES, 14.3 PPG.|GRADEY: 48% FROM THREE."
+   "vo": "Ingram's played five games for the Clippers, fifteen point zero a night. Gradey's shooting forty-eight percent from three.",
+   "dlg": "INGRAM: 5 GAMES, 15.0 PPG.|GRADEY: 48% FROM THREE."
   },
   {
    "kind": "next",
@@ -117,13 +117,13 @@
    "player": "3913176",
    "season": "2026-27",
    "stat": "GP",
-   "value": 4
+   "value": 5
   },
   {
    "player": "3913176",
    "season": "2026-27",
    "stat": "PTS",
-   "value": 14.3
+   "value": 15.0
   },
   {
    "player": "5106258",

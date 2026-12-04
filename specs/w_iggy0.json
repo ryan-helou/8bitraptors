@@ -1,0 +1,99 @@
+{
+ "team": "warriors",
+ "name": "iggy0",
+ "pace": "wolves",
+ "caption": "0 STARTS. FINALS MVP. 🎮🏀 In 2014-15, Andre Iguodala came off the bench for us in all 77 games. Then he won Finals MVP.\n\n• Before that season: 806 games, all as a starter\n• 2014-15 for us: 77 games, 0 starts, 7.8 PPG\n• Finals Game 4, down 2-1: his first start of the season, 22 points\n• We won in 6. He averaged 16.3 in the Finals\n• The first Finals MVP with no regular-season starts\n\nWho's our Iguodala now? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "0 STARTS. FINALS MVP.",
+   "key": "p:2386@GSW",
+   "name": "IGGY",
+   "badge": "2014-15",
+   "lines": [
+    [
+     "0",
+     "STARTS"
+    ],
+    [
+     "77",
+     "GAMES"
+    ]
+   ],
+   "vo": "Zero starts all season. Then Finals MVP. That's Andre Iguodala, twenty fifteen.",
+   "dlg": "0 STARTS ALL SEASON.|THEN FINALS MVP."
+  },
+  {
+   "kind": "fire",
+   "head": "THE SWITCH",
+   "key": "p:2386@GSW",
+   "name": "IGGY",
+   "badge": "BEFORE 2014-15",
+   "lines": [
+    [
+     "806",
+     "STARTS"
+    ],
+    [
+     "0",
+     "BENCH GAMES"
+    ]
+   ],
+   "vo": "Before that season he'd started all eight hundred six games of his career. Steve Kerr moved him to the bench.",
+   "dlg": "806 GAMES. ALL STARTS.|THEN KERR BENCHED HIM."
+  },
+  {
+   "kind": "fire",
+   "head": "GAME 4",
+   "key": "p:2386@GSW",
+   "name": "IGGY",
+   "badge": "2015 FINALS",
+   "lines": [
+    [
+     "22",
+     "POINTS"
+    ],
+    [
+     "2-1",
+     "DOWN"
+    ]
+   ],
+   "vo": "Down two to one in the Finals, he made his first start of the season. Twenty-two points. We won in six.",
+   "dlg": "DOWN 2-1: HIS FIRST START.|22 POINTS. WE WON IN 6."
+  },
+  {
+   "kind": "next",
+   "head": "OUR IGGY?",
+   "logo": "l:GSW",
+   "rec": "16.3",
+   "ntxt": "PPG IN",
+   "nday": "THE FINALS",
+   "vo": "The first Finals MVP who never started a regular-season game. Who's our Iguodala now? Comment below.",
+   "dlg": "WHO'S OUR IGUODALA NOW?|COMMENT BELOW."
+  }
+ ],
+ "facts": [
+  {
+   "player": "2386",
+   "season": "2014-15",
+   "stat": "GP",
+   "value": 77
+  },
+  {
+   "player": "2386",
+   "season": "2014-15",
+   "stat": "GS",
+   "value": 0
+  },
+  {
+   "player": "2386",
+   "season": "2014-15",
+   "stat": "PTS",
+   "value": 7.8
+  },
+  {
+   "claim": "2014-15: Kerr moved Iguodala to the bench; before that he had played in 806 games as a starter without entering a game as a reserve; down 2-1 in the 2015 Finals he made his first start of the season in Game 4 and scored 22 points; the Warriors won in six (6); he was named Finals MVP, the first to win it without starting a regular-season game (0 starts), averaging 16.3 points in the series; 2015 (twenty fifteen)",
+   "source": "https://en.wikipedia.org/wiki/Andre_Iguodala"
+  }
+ ]
+}

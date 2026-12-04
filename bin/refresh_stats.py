@@ -7,7 +7,7 @@ GAMES"). Any mismatch it can't place safely means the reel is skipped, never gue
 usage: python3 bin/refresh_stats.py specs/r_scottie41.json [...]   -> prints OK <spec> or SKIP <spec>: why"""
 import sys, re, json, subprocess, pathlib, os
 ROOT = pathlib.Path(__file__).resolve().parent.parent; PY = "/Library/Frameworks/Python.framework/Versions/3.12/bin/python3"
-WORD = {"GP": r"GAMES?|GP", "PTS": r"POINTS?|PTS|PPG", "REB": r"REBOUNDS?|BOARDS?|REB|RPG", "AST": r"ASSISTS?|DIMES?|AST|APG",
+WORD = {"3P%": r"3P%|FROM (?:3|THREE)", "FG%": r"FG%?|FROM THE FIELD", "3PM": r"3PM|THREES?", "GP": r"GAMES?|GP", "PTS": r"POINTS?|PTS|PPG", "REB": r"REBOUNDS?|BOARDS?|REB|RPG", "AST": r"ASSISTS?|DIMES?|AST|APG",
         "STL": r"STEALS?|STL", "BLK": r"BLOCKS?|BLK", "MIN": r"MINUTES?|MIN|MPG", "OR": r"OFFENSIVE|OREB|BOARDS?", "3PM": r"THREES?|3PM|3S"}
 ENV = {**os.environ, "PATH": "/Library/Frameworks/Python.framework/Versions/3.12/bin:/opt/homebrew/bin:/usr/bin:/bin"}
 
@@ -16,13 +16,19 @@ def check(spec):
     return subprocess.run([PY, str(ROOT / "gen/factcheck.py"), str(spec)], capture_output=True, text=True, cwd=str(ROOT), env=ENV).stdout
 
 
-def fix_text(s, old, new, stat):
+def fix_text(s, old, new, stat, shared=False):
+    """shared=True: another fact in the spec has the same value (2026-12-03: Poeltl's 1.1 steals -> 1.0 also rewrote CMB's
+    1.1 blocks). Then only swap the copy that sits next to its own stat word, never every copy."""
     n = 0
+    if shared:
+        w = WORD.get(stat)
+        if w: s, n = re.subn(rf"(?<![\d.]){re.escape(old)}(%?\s+(?:{w})\b|%?\",\s*\"(?:{w})\b)", new + r"\1", s, flags=re.I)
+        return s, n
     if "." in old or stat.endswith("%"):
         s, n = re.subn(rf"(?<![\d.]){re.escape(old)}(?![\d])", new, s)
     else:
         w = WORD.get(stat)
-        if w: s, n = re.subn(rf"(?<![\d.]){re.escape(old)}(\s+(?:{w})\b)", new + r"\1", s, flags=re.I)
+        if w: s, n = re.subn(rf"(?<![\d.]){re.escape(old)}(\s+(?:{w})\b|\",\s*\"(?:{w})\b)", new + r"\1", s, flags=re.I)   # also a poll stat box ["19", "GAMES"] (2026-12-03)
     return s, n
 
 
@@ -41,9 +47,12 @@ def words(num):
     return w(whole) + ("" if not dec else " point " + " ".join(ONES[int(c)] for c in dec))
 
 
-def fix_words(s, old, new, stat):
+def fix_words(s, old, new, stat, shared=False):
     """The same swap as fix_text, for the spelled-out number in a voice line (2026-11-30: IQ + Shead had to be fixed by hand)."""
     o, nw = words(old), words(new)
+    if "." in old and shared:   # ambiguous: only next to its stat word
+        w = WORD.get(stat)
+        return re.subn(rf"(?<![\w-]){re.escape(o)}(\s+(?:{w})\b)", nw + r"\1", s, flags=re.I) if w else (s, 0)
     if "." in old or stat.endswith("%"): return re.subn(rf"(?<![\w-]){re.escape(o)}(?![\w-])", nw, s, flags=re.I)
     w = WORD.get(stat)
     return re.subn(rf"(?<![\w-]){re.escape(o)}(\s+(?:{w})\b)", nw + r"\1", s, flags=re.I) if w else (s, 0)
@@ -63,8 +72,9 @@ def refresh(spec):
         said = re.search(rf"(?<![\w-]){re.escape(words(old))}(?![\w-])", txt, re.I)
         if old not in txt and not said: continue          # the number isn't shown or said; only the fact changes
         n = 0
-        if old in txt: txt, n = fix_text(txt, old, new, stat)
-        txt, m = fix_words(txt, old, new, stat)
+        sh = sum(1 for f in d.get("facts", []) if "value" in f and str(f["value"]) in (old, str(float(old)) if "." in old else old)) > 1
+        if old in txt: txt, n = fix_text(txt, old, new, stat, sh)
+        txt, m = fix_words(txt, old, new, stat, sh)
         if n + m == 0: return f"SKIP: couldn't safely place {stat} {old} -> {new} in the text"
     new_d = {**json.loads(txt), "facts": d.get("facts", [])}
     # The voice line spells numbers out, so fix_words swaps those too. If a beat's screen changed but its voice line still

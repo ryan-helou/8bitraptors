@@ -1,0 +1,116 @@
+{
+ "team": "warriors",
+ "name": "stephback",
+ "pace": "wolves",
+ "record": "11-10",
+ "caption": "7-3 WITH STEPH. 4-7 WITHOUT. 🎮🏀 And he's targeting Monday at New Orleans for his return.\n\n• Steph, 10 games: 27.8 PPG, 45.7% from three, 75 of 76 at the line\n• Torn oblique in the 1st quarter at Houston, Nov 11\n• Since then: 3-6 in the 9 games he's missed\n• If not Monday, the next target is Denver at home on Dec 10\n\nCan Steph save our season? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "7-3 WITH. 4-7 WITHOUT.",
+   "key": "p:3975@GSW",
+   "name": "STEPH",
+   "badge": "BACK MONDAY?",
+   "lines": [
+    [
+     "7-3",
+     "WITH STEPH"
+    ],
+    [
+     "4-7",
+     "WITHOUT"
+    ]
+   ],
+   "vo": "Seven and three with Steph. Four and seven without him. And he could be back Monday.",
+   "dlg": "7-3 WITH STEPH. 4-7 WITHOUT.|BACK MONDAY?"
+  },
+  {
+   "kind": "fire",
+   "head": "BEFORE THE INJURY",
+   "key": "p:3975@GSW",
+   "name": "STEPH",
+   "badge": "10 GAMES",
+   "lines": [
+    [
+     "27.8",
+     "PPG"
+    ],
+    [
+     "45.7%",
+     "FROM 3"
+    ]
+   ],
+   "vo": "Before he got hurt: twenty-seven point eight a night, and forty-five point seven percent from three.",
+   "dlg": "27.8 PPG.|45.7% FROM THREE."
+  },
+  {
+   "kind": "fire",
+   "head": "SINCE NOV 11",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "WITHOUT STEPH",
+   "lines": [
+    [
+     "9",
+     "GAMES MISSED"
+    ],
+    [
+     "3-6",
+     "RECORD"
+    ]
+   ],
+   "vo": "He tore his oblique in Houston. In the nine games since, we're three and six.",
+   "dlg": "9 GAMES MISSED.|WE'RE 3-6."
+  },
+  {
+   "kind": "next",
+   "head": "MONDAY?",
+   "logo": "l:NO",
+   "rec": "11-10",
+   "ntxt": "MONDAY",
+   "nday": "PELICANS",
+   "vo": "He's targeting Monday in New Orleans. If not, Denver on the tenth. Can he save our season? Comment below.",
+   "dlg": "TARGET: MONDAY AT NEW ORLEANS.|IF NOT: DENVER, DEC 10."
+  }
+ ],
+ "facts": [
+  {
+   "player": "3975",
+   "season": "2026-27",
+   "stat": "GP",
+   "value": 10
+  },
+  {
+   "player": "3975",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 27.8
+  },
+  {
+   "player": "3975",
+   "season": "2026-27",
+   "stat": "3P%",
+   "value": 45.7
+  },
+  {
+   "claim": "Warriors 2026-27, 21 games (11-10): with Stephen Curry playing 7-3 (his 10 games, last one Nov 11 ET at Houston, played 6 min); without him 4-7 (DNP Oct 25 at PHX L, Nov 2 vs LAC W, and the 9 straight since: at SA L, at NO L, at DAL L, at MEM L, vs BOS W, vs SAC W, at POR L, vs LAC W, vs UTAH L = 3-6); Curry 75 of 76 free throws this season",
+   "source": "https://www.espn.com/nba/player/gamelog/_/id/3975/stephen-curry"
+  },
+  {
+   "claim": "Curry suffered a torn oblique in the first (1st) quarter of a Nov. 11 road loss to Houston; he said he is targeting a Dec. 7 (Monday) return at New Orleans; if not, Denver at home on Dec. 10",
+   "source": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans"
+  },
+  {
+   "claim": "ESPN injury status Nov 30: Curry could return as soon as next Monday (Dec 7) against the Pelicans; return date 2026-12-07",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/3975"
+  },
+  {
+   "claim": "Warriors 11-10; next game Monday Dec 7 at New Orleans",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/gs/schedule"
+  },
+  {
+   "claim": "Dec 10 (tenth) vs Denver is the backup target",
+   "source": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans"
+  }
+ ]
+}

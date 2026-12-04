@@ -31,8 +31,17 @@ def assets(acc):
     return png, wav
 
 
+def has_own_card(label):
+    """Poll reels (gen/alltime.py, specs with "cands") already end on a FOLLOW card; a second one doubled them (2026-12-03)."""
+    import re
+    m = re.fullmatch(r"api_(raptors|warriors)_(.+?)(?:_v\d+|_x[ab])?", label)
+    sp = ROOT / "specs" / f"{m.group(1)[0]}_{m.group(2)}.json" if m else None
+    return bool(sp and sp.exists() and "cands" in json.loads(sp.read_text()))
+
+
 def add(it):
     if it.get("endcard"): return False
+    if has_own_card(it["label"]): it["endcard"] = True; return False
     png, wav = assets(it["account"]); v = pathlib.Path(it["video"]); tmp = v.with_suffix(".end.mp4")
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(wav)], capture_output=True, text=True).stdout) + 0.7
     fc = (f"[1:v]scale=1080:1920,fps=30,format=yuv420p,setsar=1,fade=in:st=0:d=0.15[cv];"

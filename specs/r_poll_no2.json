@@ -6,7 +6,7 @@
  "boxA": "THIS SEASON",
  "boxB": "PICK ONE",
  "rest": "",
- "caption": "SCOTTIE IS #1. WHO'S #2? 🎮🏀 Scottie's at 26.6 a night. Who's our second-best player this season?\n\n1️⃣ Immanuel Quickley: 17.9 PPG, 6.9 APG, a triple-double vs Brooklyn\n2️⃣ RJ Barrett: 20.9 PPG in 14 games, out since Nov 18\n3️⃣ Ja'Kobe Walter: 11.8 PPG, every game this season\n\nComment 1, 2 or 3 👇",
+ "caption": "SCOTTIE IS #1. WHO'S #2? 🎮🏀 Scottie's at 27.5 a night. Who's our second-best player this season?\n\n1️⃣ Immanuel Quickley: 17.7 PPG, 7.1 APG, a triple-double vs Brooklyn\n2️⃣ RJ Barrett: 20.9 PPG in 14 games, out since Nov 18\n3️⃣ Ja'Kobe Walter: 11.6 PPG, every game this season\n\nComment 1, 2 or 3 👇",
  "cands": [
   {
    "id": "4395724",
@@ -17,11 +17,11 @@
    "season": "2026-27",
    "stats": [
     [
-     "17.9",
+     "17.7",
      "PPG"
     ],
     [
-     "6.9",
+     "7.1",
      "APG"
     ],
     [
@@ -63,11 +63,11 @@
    "season": "2026-27",
    "stats": [
     [
-     "11.8",
+     "11.6",
      "PPG"
     ],
     [
-     "19",
+     "21",
      "GAMES"
     ],
     [
@@ -83,13 +83,13 @@
    "player": "4395724",
    "season": "2026-27",
    "stat": "PTS",
-   "value": 17.9
+   "value": 17.7
   },
   {
    "player": "4395724",
    "season": "2026-27",
    "stat": "AST",
-   "value": 6.9
+   "value": 7.1
   },
   {
    "game": "401909329",
@@ -131,13 +131,13 @@
    "player": "4684272",
    "season": "2026-27",
    "stat": "PTS",
-   "value": 11.8
+   "value": 11.6
   },
   {
    "player": "4684272",
    "season": "2026-27",
    "stat": "GP",
-   "value": 19
+   "value": 21
   },
   {
    "player": "4684272",
@@ -149,10 +149,10 @@
    "player": "4433134",
    "season": "2026-27",
    "stat": "PTS",
-   "value": 26.6
+   "value": 27.5
   },
   {
-   "claim": "Raptors jerseys: Quickley #5, Barrett #9, Walter #14; Scottie #1 (one) scorer at 26.6; RJ Barrett's last game Nov 18 (vs New York), listed Out; Walter has played every game (19 of 19); 1, 2 or 3 poll options; 2 (second-best)",
+   "claim": "Raptors jerseys: Quickley #5, Barrett #9, Walter #14; Scottie #1 (one) scorer at 26.6; RJ Barrett's last game Nov 18 (vs New York), listed Out; Walter has played every game (21 of 21); 1, 2 or 3 poll options; 2 (second-best)",
    "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/28/roster"
   }
  ]

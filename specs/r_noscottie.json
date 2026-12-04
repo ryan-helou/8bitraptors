@@ -1,0 +1,160 @@
+{
+ "team": "raptors",
+ "name": "noscottie",
+ "pace": "wolves",
+ "record": "8-13",
+ "caption": "1-5 WITHOUT SCOTTIE 🎮🏀 With Scottie Barnes we're 7-8. Without him, 1-5. And his right knee is sore.\n\n• Scottie this season: 27.5 PPG in 15 games\n• Tuesday at Houston: 39 points, then he hurt his knee in the 4th and finished the game\n• Wednesday at San Antonio without him: lost 120-109\n• Our only win without him: 121-107 at Milwaukee\n• He's day-to-day. Next: Charlotte at home on Monday\n\nDoes Scottie play Monday? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "1-5 WITHOUT SCOTTIE",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "KNEE",
+   "lines": [
+    [
+     "7-8",
+     "WITH HIM"
+    ],
+    [
+     "1-5",
+     "WITHOUT"
+    ]
+   ],
+   "vo": "Seven and eight with Scottie. One and five without him. And now his knee is sore.",
+   "dlg": "7-8 WITH SCOTTIE.|1-5 WITHOUT HIM."
+  },
+  {
+   "kind": "fire",
+   "head": "HIS SEASON",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "15 GAMES",
+   "lines": [
+    [
+     "27.5",
+     "PPG"
+    ],
+    [
+     "39",
+     "AT HOUSTON"
+    ]
+   ],
+   "vo": "This season, he's scoring twenty-seven point five a night. Tuesday in Houston he scored thirty-nine, and hurt his right knee in the fourth.",
+   "dlg": "27.5 PPG.|39 AT HOUSTON, THEN THE KNEE."
+  },
+  {
+   "kind": "hot",
+   "head": "5 LOSSES WITHOUT HIM",
+   "rows": [
+    {
+     "logo": "l:MEM",
+     "name": "VS MEMPHIS",
+     "sub": "102-118",
+     "val": "L",
+     "w": 0
+    },
+    {
+     "logo": "l:BOS",
+     "name": "VS BOSTON",
+     "sub": "93-98",
+     "val": "L",
+     "w": 0
+    },
+    {
+     "logo": "l:PHI",
+     "name": "AT PHILADELPHIA",
+     "sub": "112-123",
+     "val": "L",
+     "w": 0
+    },
+    {
+     "logo": "l:WSH",
+     "name": "VS WASHINGTON",
+     "sub": "99-103",
+     "val": "L",
+     "w": 0
+    },
+    {
+     "logo": "l:SA",
+     "name": "AT SAN ANTONIO",
+     "sub": "109-120",
+     "val": "L",
+     "w": 0
+    }
+   ],
+   "vo": "Without him: one win in six. Five losses, the latest Wednesday in San Antonio.",
+   "dlg": "WITHOUT SCOTTIE:|1 WIN, 5 LOSSES."
+  },
+  {
+   "kind": "next",
+   "head": "MONDAY?",
+   "logo": "l:CHA",
+   "rec": "8-13",
+   "ntxt": "SCOTTIE",
+   "nday": "MONDAY?",
+   "vo": "He's day-to-day, and Charlotte is Monday. Does Scottie play? Comment below.",
+   "dlg": "DAY-TO-DAY. CHARLOTTE MONDAY.|DOES SCOTTIE PLAY?"
+  }
+ ],
+ "facts": [
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 27.5
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "GP",
+   "value": 15
+  },
+  {
+   "game": "401910072",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 39
+  },
+  {
+   "game": "401909292",
+   "score": "121-107"
+  },
+  {
+   "game": "401909955",
+   "score": "118-102"
+  },
+  {
+   "game": "401909968",
+   "score": "98-93"
+  },
+  {
+   "game": "401909976",
+   "score": "123-112"
+  },
+  {
+   "game": "401910012",
+   "score": "103-99"
+  },
+  {
+   "game": "401910088",
+   "score": "120-109"
+  },
+  {
+   "claim": "Raptors 2026-27 (8-13): in games Scottie Barnes played 7-8 (15 games); games he missed 1-5 (6): W at MIL 121-107, L vs MEM 102-118, L vs BOS 93-98, L at PHI 112-123, L vs WSH 99-103, L at SA 109-120 (Wednesday); next: Charlotte at home Monday Dec 7; row flags 1 = win, 0 = loss",
+   "source": "https://www.espn.com/nba/player/gamelog/_/id/4433134/scottie-barnes"
+  },
+  {
+   "claim": "Barnes injured his right knee early in the fourth (4th) quarter Tuesday at Houston, was helped off and returned to finish; sat out Wednesday at San Antonio; listed day-to-day (knee soreness)",
+   "source": "https://www.espn.com/nba/story/_/id/50660569/raptors-rajakovic-calls-officiating-loss-unacceptable"
+  },
+  {
+   "claim": "ESPN injury status Dec 3: Barnes day-to-day, right knee soreness",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433134"
+  },
+  {
+   "claim": "schedule",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/tor/schedule"
+  }
+ ]
+}

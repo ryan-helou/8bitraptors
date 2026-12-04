@@ -1,0 +1,151 @@
+{
+ "team": "warriors",
+ "name": "clutch",
+ "pace": "wolves",
+ "record": "11-10",
+ "caption": "OUTSCORED BY 19. STILL 11-10? 🎮🏀 Our point differential is -19. Our record is above .500.\n\n• Games decided by 5 or fewer: 4-2 (Boston by 1, the Clippers by 2 at the buzzer, Phoenix by 3, Minnesota by 5)\n• But 6 losses by 21 or more: the Lakers, San Antonio (by 38), New Orleans, Dallas, Memphis, Portland\n• The Raptors are the opposite: +19 and 8-13\n\nClutch, or lucky? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "-19. AND 11-10?",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "21 GAMES",
+   "lines": [
+    [
+     "-19",
+     "POINT DIFF"
+    ],
+    [
+     "11-10",
+     "RECORD"
+    ]
+   ],
+   "vo": "Our point differential this season: minus nineteen. And we're eleven and ten.",
+   "dlg": "OUTSCORED BY 19.|STILL 11-10?"
+  },
+  {
+   "kind": "hot",
+   "head": "4 CLOSE WINS",
+   "rows": [
+    {
+     "logo": "l:BOS",
+     "name": "VS BOSTON",
+     "sub": "88-87",
+     "val": "+1",
+     "w": 1
+    },
+    {
+     "logo": "l:LAC",
+     "name": "VS CLIPPERS",
+     "sub": "105-103",
+     "val": "+2",
+     "w": 1
+    },
+    {
+     "logo": "l:PHX",
+     "name": "VS PHOENIX",
+     "sub": "116-113",
+     "val": "+3",
+     "w": 1
+    },
+    {
+     "logo": "l:MIN",
+     "name": "AT MINNESOTA",
+     "sub": "119-114",
+     "val": "+5",
+     "w": 1
+    }
+   ],
+   "vo": "Here's why. In games decided by five or fewer, we're four and two. Boston by one. The Clippers by two.",
+   "dlg": "GAMES WITHIN 5:|WE'RE 4-2."
+  },
+  {
+   "kind": "fire",
+   "head": "THE BLOWOUTS",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "THE OTHER SIDE",
+   "lines": [
+    [
+     "6",
+     "LOSSES BY 21+"
+    ],
+    [
+     "-38",
+     "AT SAN ANTONIO"
+    ]
+   ],
+   "vo": "But we've lost six games by twenty-one or more. San Antonio beat us by thirty-eight.",
+   "dlg": "6 LOSSES BY 21 OR MORE.|SAN ANTONIO BY 38."
+  },
+  {
+   "kind": "next",
+   "head": "CLUTCH OR LUCKY?",
+   "logo": "l:GSW",
+   "rec": "11-10",
+   "ntxt": "CLUTCH",
+   "nday": "OR LUCKY?",
+   "vo": "Four and two in close games. Clutch, or lucky? Comment below.",
+   "dlg": "4-2 IN CLOSE GAMES.|CLUTCH OR LUCKY? COMMENT BELOW."
+  }
+ ],
+ "facts": [
+  {
+   "game": "401910035",
+   "score": "88-87"
+  },
+  {
+   "game": "401910059",
+   "score": "105-103"
+  },
+  {
+   "game": "401909919",
+   "score": "116-113"
+  },
+  {
+   "game": "401909888",
+   "score": "119-114"
+  },
+  {
+   "game": "401909850",
+   "score": "111-108"
+  },
+  {
+   "game": "401910075",
+   "score": "114-110"
+  },
+  {
+   "game": "401909092",
+   "score": "127-105"
+  },
+  {
+   "game": "401909302",
+   "score": "123-85"
+  },
+  {
+   "game": "401910000",
+   "score": "115-94"
+  },
+  {
+   "game": "401910016",
+   "score": "116-94"
+  },
+  {
+   "game": "401910019",
+   "score": "126-98"
+  },
+  {
+   "game": "401909336",
+   "score": "116-94"
+  },
+  {
+   "claim": "Warriors 2026-27 through 21 games (11-10, above .500): point differential -19; games decided by 5 or fewer 4-2 (W vs BOS 88-87 by 1, W vs LAC 105-103 by 2 on a buzzer-beater, W vs PHX 116-113 by 3, W at MIN 119-114 by 5; L vs MEM 108-111 by 3, L vs UTAH 110-114 by 4); 6 losses by 21 or more (at LAL by 22, at SA by 38, at NO by 21, at DAL by 22, at MEM by 28, at POR by 22); row flags 1 = win, 0 = loss; 21+",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/gs/schedule"
+  },
+  {
+   "claim": "ESPN standings Dec 3, 2026: Golden State 11-10, -19; Toronto 8-13, +19",
+   "source": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
+  }
+ ]
+}
