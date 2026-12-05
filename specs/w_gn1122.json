@@ -1,0 +1,139 @@
+{
+ "team": "warriors",
+ "name": "gn1122",
+ "pace": "wolves",
+ "record": "9-8",
+ "caption": "W 88-87 vs CELTICS 🎮🏀 Final: we beat the Celtics by 1. Down to the wire.\n\n• Podz: 18 points, 7 rebounds, 2 assists\n• Their best: Tatum, 27 points\n• We're 9-8. Next: at the Pelicans, Monday\n\nOur take: We just beat the Celtics, and they're 11-6. Respect us.\n\nAre we for real? 👇\n\nGame Night #1",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "W BY 1",
+   "rows": [
+    {
+     "logo": "l:GSW",
+     "name": "WARRIORS",
+     "sub": "9-8",
+     "val": "88",
+     "w": 1
+    },
+    {
+     "logo": "l:BOS",
+     "name": "CELTICS",
+     "sub": "11-6",
+     "val": "87",
+     "w": 0
+    }
+   ],
+   "vo": "Final: we beat the Celtics by one. Down to the wire.",
+   "dlg": "W 88-87 VS CELTICS.|THE CELTICS ARE 11-6."
+  },
+  {
+   "kind": "fire",
+   "head": "THE MOMENT",
+   "key": "p:4709138@GSW",
+   "name": "PODZ",
+   "badge": "Q4 2:38",
+   "lines": [
+    [
+     "18",
+     "POINTS"
+    ],
+    [
+     "7 / 2",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Podz put us ahead for good with two thirty-eight left in the fourth. Podz finished with eighteen, seven rebounds and two assists.",
+   "dlg": "PODZ PUTS US AHEAD|FOR GOOD, 2:38 LEFT."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:BOS",
+     "name": "TATUM",
+     "sub": "10 REB / 6 AST",
+     "val": "27",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Tatum, with twenty-seven points.",
+   "dlg": "THEIR BEST: TATUM,|27 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:GSW",
+   "rec": "9-8",
+   "ntxt": "NEXT:",
+   "nday": "AT PELICANS MON",
+   "vo": "That puts us at nine and eight. Next: the Pelicans, Monday.",
+   "dlg": "WE'RE 9-8.|NEXT: AT PELICANS MON."
+  },
+  {
+   "kind": "fire",
+   "head": "OUR TAKE",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "THE TAKE",
+   "lines": [
+    [
+     "11-6",
+     "CELTICS"
+    ]
+   ],
+   "vo": "We just beat the Celtics, and they're eleven and six. Respect us. Are we for real? Comment below.",
+   "dlg": "WE JUST BEAT THE CELTICS, AND THEY'RE 11-6. RESPECT US.|ARE WE FOR REAL?"
+  }
+ ],
+ "event": "401910035",
+ "take": "good_w",
+ "hashtags": "#NBA #Warriors #DubNation #Basketball",
+ "facts": [
+  {
+   "game": "401910035",
+   "score": "88-87"
+  },
+  {
+   "game": "401910035",
+   "player": "4709138",
+   "stat": "PTS",
+   "value": 18
+  },
+  {
+   "game": "401910035",
+   "player": "4709138",
+   "stat": "REB",
+   "value": 7
+  },
+  {
+   "game": "401910035",
+   "player": "4709138",
+   "stat": "AST",
+   "value": 2
+  },
+  {
+   "game": "401910035",
+   "player": "4065648",
+   "stat": "PTS",
+   "value": 27
+  },
+  {
+   "game": "401910035",
+   "player": "4065648",
+   "stat": "REB",
+   "value": 10
+  },
+  {
+   "game": "401910035",
+   "player": "4065648",
+   "stat": "AST",
+   "value": 6
+  },
+  {
+   "claim": "ESPN final 401910035: Warriors 88, Celtics 87 (win by 1); our record after: 9-8; Celtics record after: 11-6; free throws attempted Warriors 10, Celtics 12; our turnovers 19; our threes made 14; next game: New Orleans Pelicans Mon Dec 7 (away); streak: 1 straight wins (W1); decisive play: Brandin Podziemski makes 23-foot three point jumper (Gui Santos assists) (Q4 2:38); Game Night episode #1; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 11-6 CELTICS",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910035"
+  }
+ ]
+}

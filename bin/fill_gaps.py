@@ -8,7 +8,7 @@ usage: python3 bin/fill_gaps.py [--dry]
 import json, sys, pathlib, datetime as dt
 from zoneinfo import ZoneInfo
 ROOT = pathlib.Path(__file__).resolve().parent.parent; TOR = ZoneInfo("America/Toronto"); DRY = "--dry" in sys.argv
-TARGET = {"raptors": 5, "warriors": 3}
+TARGET = {"raptors": 2, "warriors": 1}   # pivot 2026-12-04 (was 5 / 3)
 SLOTS = {"raptors": ["12:00", "13:00", "14:30", "16:00", "17:00", "18:30", "19:30", "21:00", "22:00"],
          "warriors": ["12:30", "14:00", "16:30", "18:30", "19:00", "21:00", "22:30"]}
 now = dt.datetime.now(TOR); qp = ROOT / "data/api_queue.json"; q = json.loads(qp.read_text())

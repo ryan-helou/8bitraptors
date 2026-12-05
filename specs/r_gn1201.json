@@ -1,0 +1,154 @@
+{
+ "team": "raptors",
+ "name": "gn1201",
+ "pace": "wolves",
+ "record": "8-12",
+ "caption": "L 114-119 at ROCKETS 🎮🏀 Final: we lost to the Rockets by 5. We were right there.\n\n• Scottie: 39 points, 4 rebounds, 9 assists\n• Their best: Durant, 23 points\n• Free throws: Rockets 39, us 14\n• We're 8-12. Next: vs the Hornets, Monday\n\nSIX’s take: 39 to 14 at the line. I'm just saying.\n\nRefs or us? 👇\n\nGame Night #1",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "L BY 5",
+   "rows": [
+    {
+     "logo": "l:TOR",
+     "name": "RAPTORS",
+     "sub": "8-12",
+     "val": "114",
+     "w": 0
+    },
+    {
+     "logo": "l:HOU",
+     "name": "ROCKETS",
+     "sub": "17-5",
+     "val": "119",
+     "w": 1
+    }
+   ],
+   "vo": "Final: we lost to the Rockets by five. We were right there. They shot thirty-nine free throws. We shot fourteen.",
+   "dlg": "L 114-119 AT ROCKETS.|THEY SHOT 39 FTS. WE SHOT 14."
+  },
+  {
+   "kind": "fire",
+   "head": "SO CLOSE",
+   "key": "l:TOR",
+   "name": "US",
+   "badge": "Q4 1:29",
+   "lines": [
+    [
+     "-3",
+     "1:29 LEFT"
+    ]
+   ],
+   "vo": "And we got within three with one twenty-nine left. Couldn't finish it.",
+   "dlg": "WE GOT WITHIN 3,|1:29 LEFT. COULDN'T FINISH."
+  },
+  {
+   "kind": "fire",
+   "head": "SCOTTIE'S NIGHT",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "39",
+     "POINTS"
+    ],
+    [
+     "4 / 9",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Scottie: thirty-nine points, four rebounds, nine assists.",
+   "dlg": "SCOTTIE: 39 POINTS,|4 REBOUNDS, 9 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:HOU",
+     "name": "DURANT",
+     "sub": "6 REB / 9 AST",
+     "val": "23",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Durant, with twenty-three points.",
+   "dlg": "THEIR BEST: DURANT,|23 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:TOR",
+   "rec": "8-12",
+   "ntxt": "NEXT:",
+   "nday": "HORNETS",
+   "vo": "That puts us at eight and twelve. Next: the Hornets, Monday.",
+   "dlg": "WE'RE 8-12.|NEXT: VS HORNETS MON."
+  },
+  {
+   "kind": "fire",
+   "head": "SIX'S TAKE",
+   "key": "m:six_mad",
+   "name": "SIX",
+   "badge": "FROM THE 6",
+   "lines": [
+    [
+     "39-14",
+     "FT ATT"
+    ]
+   ],
+   "vo": "thirty-nine to fourteen at the line. I'm just saying. Refs or us? Comment below. That's the take from the six.",
+   "dlg": "39 TO 14 AT THE LINE. I'M JUST SAYING.|REFS OR US?"
+  }
+ ],
+ "event": "401910072",
+ "take": "ft",
+ "hashtags": "#NBA #Raptors #WeTheNorth #Basketball",
+ "facts": [
+  {
+   "game": "401910072",
+   "score": "119-114"
+  },
+  {
+   "game": "401910072",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 39
+  },
+  {
+   "game": "401910072",
+   "player": "4433134",
+   "stat": "REB",
+   "value": 4
+  },
+  {
+   "game": "401910072",
+   "player": "4433134",
+   "stat": "AST",
+   "value": 9
+  },
+  {
+   "game": "401910072",
+   "player": "3202",
+   "stat": "PTS",
+   "value": 23
+  },
+  {
+   "game": "401910072",
+   "player": "3202",
+   "stat": "REB",
+   "value": 6
+  },
+  {
+   "game": "401910072",
+   "player": "3202",
+   "stat": "AST",
+   "value": 9
+  },
+  {
+   "claim": "ESPN final 401910072: Raptors 114, Rockets 119 (loss by 5); our record after: 8-12; Rockets record after: 17-5; free throws attempted Raptors 14, Rockets 39; our turnovers 16; our threes made 11; next game: Charlotte Hornets Mon Dec 7 (home); streak: 1 straight losses (L1); closest late: Scottie Barnes makes 24-foot three point jumper (Immanuel Quickley assists) (Q4 1:29), down 3; Game Night episode #1; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 39-14 FT ATT",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910072"
+  }
+ ]
+}

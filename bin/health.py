@@ -26,12 +26,12 @@ for acc, need in (("raptors", 3), ("warriors", 2)):
     days = len({j["due_et"][:10] for j in q if j["account"] == acc and j["state"] == "queued" and dt.datetime.fromisoformat(j["due_et"]) > now})
     (bad if days < need else ok).append(f"{acc}: {days} days queued")
 
-# 3b. every day at its target (5 Raptors, 3 Warriors)
-for acc, tgt in (("raptors", 5), ("warriors", 3)):
+# 3b. every day at its target (pivot 2026-12-04: 2 Raptors, 1 Warriors; over target is flagged too, volume hurt us)
+for acc, tgt in (("raptors", 2), ("warriors", 1)):
     for off in (0, 1):
         d = str((now + dt.timedelta(days=off)).date())
         n = len([j for j in q if j["account"] == acc and j["state"] in ("queued", "bs_scheduled", "posted", "running") and j["due_et"][:10] == d])
-        (bad if n < tgt else ok).append(f"{acc} {d}: {n} of {tgt} posts")
+        (bad if n < tgt or n > tgt + 1 else ok).append(f"{acc} {d}: {n} of {tgt} posts")   # +1 allowed for a game-night reel
 
 # 4. the moving parts ran recently
 for name, p, hours in (("learn (daily)", ROOT / "data/learn/latest.md", 30),

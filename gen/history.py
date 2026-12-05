@@ -74,5 +74,5 @@ if spec.get("duck_depth"):                                                      
 if spec.get("voice_eq"):                                                            # copy skill: "bright" = presence lift on the narration (audio.py)
     for v in vo: v["eq"] = spec["voice_eq"]
 mp4 = B.render(slug, name, data, sp, total, vo)
-(B.OUT / f"{slug}_{name}.caption.txt").write_text(spec["caption"].strip() + f"\n\n#NBA {B.HASH.get(slug, '')} #Basketball #NBAHistory")
+(B.OUT / f"{slug}_{name}.caption.txt").write_text(spec["caption"].strip() + "\n\n" + (spec.get("hashtags") or f"#NBA {B.HASH.get(slug, '')} #Basketball #NBAHistory"))   # specs may set their own tags (game night: no #NBAHistory)
 print(mp4)

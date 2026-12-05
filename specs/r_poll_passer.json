@@ -1,0 +1,139 @@
+{
+ "team": "raptors",
+ "name": "poll_passer",
+ "l1": "7.1. 6.3. 5.2. ASSISTS.",
+ "q": "WHO RUNS OUR OFFENSE?",
+ "boxA": "ASSISTS",
+ "boxB": "THIS SEASON",
+ "rest": "",
+ "caption": "WHO RUNS OUR OFFENSE? 🎮🏀 7.1, 6.3 or 5.2 assists a game. Three passers, three different cases.\n\n1️⃣ Immanuel Quickley: 7.1 assists a game, the most on our team, and only 1.4 turnovers\n2️⃣ Jamal Shead: 6.3 assists in just 23.4 minutes, off the bench\n3️⃣ Scottie Barnes: 5.2 assists while scoring 27.5 a night\n\nComment 1, 2 or 3 👇",
+ "cands": [
+  {
+   "id": "4395724",
+   "name": "IQ",
+   "full": "IMMANUEL QUICKLEY",
+   "jersey": "5",
+   "type": "PASSER",
+   "season": "2026-27",
+   "stats": [
+    [
+     "7.1",
+     "APG"
+    ],
+    [
+     "1.4",
+     "TOV"
+    ],
+    [
+     "17.7",
+     "PPG"
+    ]
+   ],
+   "team": "TOR"
+  },
+  {
+   "id": "4432241",
+   "name": "SHEAD",
+   "full": "JAMAL SHEAD",
+   "jersey": "23",
+   "type": "SPARK",
+   "season": "2026-27",
+   "stats": [
+    [
+     "6.3",
+     "APG"
+    ],
+    [
+     "23.4",
+     "MIN"
+    ],
+    [
+     "8.3",
+     "PPG"
+    ]
+   ],
+   "team": "TOR"
+  },
+  {
+   "id": "4433134",
+   "name": "SCOTTIE",
+   "full": "SCOTTIE BARNES",
+   "jersey": "4",
+   "type": "ENGINE",
+   "season": "2026-27",
+   "stats": [
+    [
+     "5.2",
+     "APG"
+    ],
+    [
+     "27.5",
+     "PPG"
+    ],
+    [
+     "6.6",
+     "RPG"
+    ]
+   ],
+   "team": "TOR"
+  }
+ ],
+ "facts": [
+  {
+   "player": "4395724",
+   "season": "2026-27",
+   "stat": "AST",
+   "value": 7.1
+  },
+  {
+   "player": "4395724",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 17.7
+  },
+  {
+   "player": "4432241",
+   "season": "2026-27",
+   "stat": "AST",
+   "value": 6.3
+  },
+  {
+   "player": "4432241",
+   "season": "2026-27",
+   "stat": "MIN",
+   "value": 23.4
+  },
+  {
+   "player": "4432241",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 8.3
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "AST",
+   "value": 5.2
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 27.5
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "REB",
+   "value": 6.6
+  },
+  {
+   "claim": "Quickley 1.4 turnovers (TOV) a game; 7.1 assists the most on the team; Shead 3 starts in 21 games (off the bench); jerseys Quickley #5, Shead #23, Barnes #4; last possession hypothetical; 1, 2 or 3 poll options; 7.1, 6.3, 5.2 assists a game",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4395724/stats"
+  },
+  {
+   "claim": "Shead 2026-27: 21 GP, 3 GS, 23.4 MIN, 6.3 APG",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4432241/stats"
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "team": "warriors",
+ "name": "steph65",
+ "pace": "wolves",
+ "record": "11-10",
+ "caption": "STEPH CAN MISS 5 MORE 🎮🏀 Then he's out of the MVP race and All-NBA. It's the 65-game rule.\n\n• To win MVP or make All-NBA, a player needs 65 games of 20+ minutes (two games of 15-19 minutes can count too)\n• Steph has played 10 games. Houston on Nov 11 was 6 minutes before the oblique tear, so it doesn't count: 9\n• We have 61 games left. 9 + 61 = 70, so he can miss 5 more\n• He's expected back on a minutes limit, and games under 20 minutes mostly don't count\n\nShould we care about the rule? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "5 MORE",
+   "key": "p:3975@GSW",
+   "name": "STEPH",
+   "badge": "65-GAME RULE",
+   "lines": [
+    [
+     "5",
+     "MORE MISSES"
+    ],
+    [
+     "65",
+     "GAMES NEEDED"
+    ]
+   ],
+   "vo": "Steph can miss five more games. One more after that, and he's out of the MVP race and All-NBA.",
+   "dlg": "STEPH CAN MISS 5 MORE.|THEN NO MVP, NO ALL-NBA."
+  },
+  {
+   "kind": "fire",
+   "head": "THE RULE",
+   "key": "p:3975@GSW",
+   "name": "STEPH",
+   "badge": "AWARDS",
+   "lines": [
+    [
+     "65",
+     "GAMES"
+    ],
+    [
+     "20+",
+     "MINUTES EACH"
+    ]
+   ],
+   "vo": "Here's the rule. To win MVP or make All-NBA, you need sixty-five games of at least twenty minutes. Two games of fifteen to nineteen can count too.",
+   "dlg": "MVP OR ALL-NBA:|65 GAMES OF 20+ MINUTES."
+  },
+  {
+   "kind": "fire",
+   "head": "HIS COUNT",
+   "key": "p:3975@GSW",
+   "name": "STEPH",
+   "badge": "OBLIQUE",
+   "lines": [
+    [
+     "10",
+     "PLAYED"
+    ],
+    [
+     "9",
+     "COUNT"
+    ]
+   ],
+   "vo": "So far, Steph has played ten games. But at Houston he only lasted six minutes before tearing his oblique. That one doesn't count. So, nine.",
+   "dlg": "10 GAMES PLAYED.|HOUSTON WAS 6 MINUTES: 9 COUNT."
+  },
+  {
+   "kind": "fire",
+   "head": "THE MATH",
+   "key": "l:GSW",
+   "name": "WARRIORS",
+   "badge": "11-10",
+   "lines": [
+    [
+     "61",
+     "GAMES LEFT"
+    ],
+    [
+     "70",
+     "MOST HE CAN GET"
+    ]
+   ],
+   "vo": "Now, the math. We have sixty-one games left. Nine plus sixty-one is seventy. Five to spare.",
+   "dlg": "9 + 61 GAMES LEFT = 70.|5 TO SPARE."
+  },
+  {
+   "kind": "next",
+   "head": "THE CATCH",
+   "logo": "l:NO",
+   "rec": "11-10",
+   "ntxt": "MINUTES",
+   "nday": "LIMIT?",
+   "vo": "And here's the catch: he's expected back on a minutes limit, and short nights mostly don't count. Should we care about the rule? Comment below.",
+   "dlg": "THE CATCH: A MINUTES LIMIT.|SHOULD WE CARE? COMMENT BELOW."
+  }
+ ],
+ "facts": [
+  {
+   "player": "3975",
+   "season": "2026-27",
+   "stat": "GP",
+   "value": 10
+  },
+  {
+   "claim": "Curry 2026-27 regular season game log: 10 games; minutes 21, 30, 27, 32, 31, 33, 28, 36, 21, and 6 (six) at Houston Nov 11 ET (event 401909974). 9 (nine) games of 20+ minutes",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/3975/gamelog"
+  },
+  {
+   "claim": "Curry out since Nov 11 with an oblique abdominal tear; could return Monday vs the Pelicans (New Orleans); will likely face (minutes) restrictions upon his return",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/3975"
+  },
+  {
+   "claim": "65-game rule: MVP and All-NBA (also DPOY, MIP, All-Defensive) need 65 (sixty-five) games of 20+ (twenty) minutes; up to two (2) games of 15 (fifteen) to 19 (nineteen) minutes count; games under 15 minutes do not count",
+   "source": "https://hoopsrumors.com/2024/03/hoops-rumors-glossary-65-game-rule.html"
+  },
+  {
+   "claim": "Warriors 11-10 after 21 games of 82, so 61 (sixty-one) left; 9 + 61 = 70 (seventy); 70 - 65 = 5 (five) more games he can miss (five to spare); one more after that (6) and he cannot reach 65",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/gs/schedule"
+  }
+ ]
+}

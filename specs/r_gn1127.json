@@ -1,0 +1,139 @@
+{
+ "team": "raptors",
+ "name": "gn1127",
+ "pace": "wolves",
+ "record": "7-11",
+ "caption": "W 124-100 vs NETS 🎮🏀 Final: we beat the Nets by 24. Not close.\n\n• Scottie: 34 points, 1 rebounds, 5 assists\n• Their best: Randle, 21 points\n• We're 7-11. Next: Vs Cha Mon\n\nSIX’s take: A win's a win. But that's a 4-14 team. Let's not get carried away.\n\nStatement win or nothing win? 👇\n\nGame Night #1",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "W BY 24",
+   "rows": [
+    {
+     "logo": "l:TOR",
+     "name": "RAPTORS",
+     "sub": "7-11",
+     "val": "124",
+     "w": 1
+    },
+    {
+     "logo": "l:BKN",
+     "name": "NETS",
+     "sub": "4-14",
+     "val": "100",
+     "w": 0
+    }
+   ],
+   "vo": "Final: we beat the Nets by 24. Not close.",
+   "dlg": "W 124-100 VS NETS.|WE'RE 7-11."
+  },
+  {
+   "kind": "fire",
+   "head": "SCOTTIE'S NIGHT",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "34",
+     "POINTS"
+    ],
+    [
+     "1 / 5",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Scottie: thirty-four points, one rebounds, five assists.",
+   "dlg": "SCOTTIE: 34 POINTS,|1 REBOUNDS, 5 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:BKN",
+     "name": "RANDLE",
+     "sub": "5 REB / 5 AST",
+     "val": "21",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Randle, with twenty-one points.",
+   "dlg": "THEIR BEST: RANDLE,|21 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:TOR",
+   "rec": "7-11",
+   "ntxt": "NEXT:",
+   "nday": "VS CHA MON",
+   "vo": "That puts us at seven-eleven, one straight wins. Next: the Hornets, Monday.",
+   "dlg": "7-11. 1 STRAIGHT WINS.|NEXT: VS CHA MON."
+  },
+  {
+   "kind": "fire",
+   "head": "SIX'S TAKE",
+   "key": "m:six",
+   "name": "SIX",
+   "badge": "FROM THE 6",
+   "lines": [
+    [
+     "4-14",
+     "NETS"
+    ]
+   ],
+   "vo": "A win's a win. But that's a four-fourteen team. Let's not get carried away. Statement win or nothing win? Comment below. That's the take from the 6.",
+   "dlg": "A WIN'S A WIN. BUT THAT'S A 4-14 TEAM. LET'S NOT GET CARRIED AWAY.|STATEMENT WIN OR NOTHING WIN?"
+  }
+ ],
+ "event": "401909329",
+ "take": "bad_w",
+ "hashtags": "#NBA #Raptors #WeTheNorth #Basketball",
+ "facts": [
+  {
+   "game": "401909329",
+   "score": "124-100"
+  },
+  {
+   "game": "401909329",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 34
+  },
+  {
+   "game": "401909329",
+   "player": "4433134",
+   "stat": "REB",
+   "value": 1
+  },
+  {
+   "game": "401909329",
+   "player": "4433134",
+   "stat": "AST",
+   "value": 5
+  },
+  {
+   "game": "401909329",
+   "player": "3064514",
+   "stat": "PTS",
+   "value": 21
+  },
+  {
+   "game": "401909329",
+   "player": "3064514",
+   "stat": "REB",
+   "value": 5
+  },
+  {
+   "game": "401909329",
+   "player": "3064514",
+   "stat": "AST",
+   "value": 5
+  },
+  {
+   "claim": "ESPN final 401909329: Raptors 124, Nets 100 (win by 24); our record after: 7-11; Nets record after: 4-14; free throws attempted Raptors 33, Nets 24; our turnovers 14; our threes made 12; next game: Charlotte Hornets Mon Dec 7 (home); streak: 1 straight wins (W1); Game Night episode #1; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 4-14 NETS",
+   "source": "https://www.espn.com/nba/game/_/gameId/401909329"
+  }
+ ]
+}

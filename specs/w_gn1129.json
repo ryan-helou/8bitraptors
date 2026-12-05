@@ -1,0 +1,160 @@
+{
+ "team": "warriors",
+ "name": "gn1129",
+ "pace": "wolves",
+ "record": "11-9",
+ "caption": "W 105-103 vs CLIPPERS 🎮🏀 Final: Santos, with 0.3 seconds left. We win.\n\n• Yaxel: 26 points, 8 rebounds, 6 assists\n• Their best: Hachimura, 19 points\n• We're 11-9. Next: at the Pelicans, Monday\n\nOur take: A win's a win. But the Clippers are 4-15. Let's not get carried away.\n\nStatement win or nothing win? 👇\n\nGame Night #1",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "GAME-WINNER",
+   "rows": [
+    {
+     "logo": "l:GSW",
+     "name": "WARRIORS",
+     "sub": "11-9",
+     "val": "105",
+     "w": 1
+    },
+    {
+     "logo": "l:LAC",
+     "name": "CLIPPERS",
+     "sub": "4-15",
+     "val": "103",
+     "w": 0
+    }
+   ],
+   "vo": "Final: Santos, with zero point three seconds left. We win.",
+   "dlg": "W 105-103 VS CLIPPERS.|THE CLIPPERS ARE 4-15."
+  },
+  {
+   "kind": "fire",
+   "head": "THE SHOT",
+   "key": "p:4997536@GSW",
+   "name": "SANTOS",
+   "badge": "Q4 0.3s",
+   "lines": [
+    [
+     "4",
+     "POINTS"
+    ]
+   ],
+   "vo": "Santos had four points all night. The last two won it.",
+   "dlg": "SANTOS: 4 POINTS ALL NIGHT.|THE LAST 2 WON IT."
+  },
+  {
+   "kind": "fire",
+   "head": "YAXEL'S NIGHT",
+   "key": "p:5175737@GSW",
+   "name": "YAXEL",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "26",
+     "POINTS"
+    ],
+    [
+     "8 / 6",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Yaxel: twenty-six points, eight rebounds, six assists.",
+   "dlg": "YAXEL: 26 POINTS,|8 REBOUNDS, 6 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:LAC",
+     "name": "HACHIMURA",
+     "sub": "7 REB / 2 AST",
+     "val": "19",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Hachimura, with nineteen points.",
+   "dlg": "THEIR BEST: HACHIMURA,|19 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:GSW",
+   "rec": "11-9",
+   "ntxt": "NEXT:",
+   "nday": "PELICANS",
+   "vo": "That puts us at eleven and nine. Next: the Pelicans, Monday.",
+   "dlg": "WE'RE 11-9.|NEXT: AT PELICANS MON."
+  },
+  {
+   "kind": "fire",
+   "head": "OUR TAKE",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "THE TAKE",
+   "lines": [
+    [
+     "4-15",
+     "CLIPPERS"
+    ]
+   ],
+   "vo": "A win's a win. But the Clippers are four and fifteen. Let's not get carried away. Statement win or nothing win? Comment below.",
+   "dlg": "A WIN'S A WIN. BUT THE CLIPPERS ARE 4-15. LET'S NOT GET CARRIED AWAY."
+  }
+ ],
+ "event": "401910059",
+ "take": "bad_w",
+ "hashtags": "#NBA #Warriors #DubNation #Basketball",
+ "facts": [
+  {
+   "game": "401910059",
+   "score": "105-103"
+  },
+  {
+   "game": "401910059",
+   "player": "5175737",
+   "stat": "PTS",
+   "value": 26
+  },
+  {
+   "game": "401910059",
+   "player": "5175737",
+   "stat": "REB",
+   "value": 8
+  },
+  {
+   "game": "401910059",
+   "player": "5175737",
+   "stat": "AST",
+   "value": 6
+  },
+  {
+   "game": "401910059",
+   "player": "4066648",
+   "stat": "PTS",
+   "value": 19
+  },
+  {
+   "game": "401910059",
+   "player": "4066648",
+   "stat": "REB",
+   "value": 7
+  },
+  {
+   "game": "401910059",
+   "player": "4066648",
+   "stat": "AST",
+   "value": 2
+  },
+  {
+   "game": "401910059",
+   "player": "4997536",
+   "stat": "PTS",
+   "value": 4
+  },
+  {
+   "claim": "ESPN final 401910059: Warriors 105, Clippers 103 (win by 2); our record after: 11-9; Clippers record after: 4-15; free throws attempted Warriors 10, Clippers 8; our turnovers 17; our threes made 16; next game: New Orleans Pelicans Mon Dec 7 (away); streak: 1 straight wins (W1); decisive play: Gui Santos makes 4-foot layup (Yaxel Lendeborg assists) (Q4 0.3s); Game Night episode #1; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 4-15 CLIPPERS",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910059"
+  }
+ ]
+}

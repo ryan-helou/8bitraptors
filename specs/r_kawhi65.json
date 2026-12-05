@@ -1,0 +1,129 @@
+{
+ "team": "raptors",
+ "name": "kawhi65",
+ "pace": "wolves",
+ "record": "8-13",
+ "caption": "KAWHI CAN'T MAKE ALL-NBA 🎮🏀 It's already math. 2 games played, 61 left, and the rule needs 65.\n\n• MVP and All-NBA need 65 games of 20+ minutes (two of 15-19 minutes can count)\n• Kawhi has played 2 of our 21 games (left knee inflammation). 2 + 61 = 63\n• Scottie has played 15, all 20+ minutes. 15 + 61 = 76, so he can miss 11 more\n• Scottie's right knee is sore and he's day-to-day\n\nScottie is our only All-NBA shot. Does he make it? 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "IT'S MATH",
+   "key": "p:6450@TOR",
+   "name": "KAWHI",
+   "badge": "LEFT KNEE",
+   "lines": [
+    [
+     "2",
+     "GAMES PLAYED"
+    ],
+    [
+     "63",
+     "MOST HE CAN GET"
+    ]
+   ],
+   "vo": "Kawhi can't make All-NBA this year. It's not a hot take. It's math.",
+   "dlg": "KAWHI CAN'T MAKE ALL-NBA.|IT'S ALREADY MATH."
+  },
+  {
+   "kind": "fire",
+   "head": "THE RULE",
+   "key": "l:TOR",
+   "name": "RAPTORS",
+   "badge": "AWARDS",
+   "lines": [
+    [
+     "65",
+     "GAMES"
+    ],
+    [
+     "20+",
+     "MINUTES EACH"
+    ]
+   ],
+   "vo": "To make All-NBA or win MVP, you need sixty-five games of at least twenty minutes.",
+   "dlg": "ALL-NBA OR MVP:|65 GAMES OF 20+ MINUTES."
+  },
+  {
+   "kind": "fire",
+   "head": "KAWHI'S COUNT",
+   "key": "p:6450@TOR",
+   "name": "KAWHI",
+   "badge": "OUT",
+   "lines": [
+    [
+     "2",
+     "OF 21"
+    ],
+    [
+     "61",
+     "GAMES LEFT"
+    ]
+   ],
+   "vo": "Kawhi has played two of our twenty-one games. Even if he plays every game left, that's sixty-three. Still two games short.",
+   "dlg": "2 GAMES + 61 LEFT = 63.|2 SHORT, EVEN IF HE PLAYS THEM ALL."
+  },
+  {
+   "kind": "fire",
+   "head": "SCOTTIE'S COUNT",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "KNEE",
+   "lines": [
+    [
+     "15",
+     "COUNT"
+    ],
+    [
+     "11",
+     "MORE MISSES"
+    ]
+   ],
+   "vo": "Scottie has fifteen, every one over twenty minutes. He can miss eleven more. But his right knee is sore.",
+   "dlg": "SCOTTIE: 15 GAMES THAT COUNT.|HE CAN MISS 11 MORE."
+  },
+  {
+   "kind": "next",
+   "head": "ALL-NBA?",
+   "logo": "l:CHA",
+   "rec": "8-13",
+   "ntxt": "SCOTTIE",
+   "nday": "ALL-NBA?",
+   "vo": "So Scottie is our only All-NBA shot. Does he make it? Comment below.",
+   "dlg": "SCOTTIE IS OUR ONLY SHOT.|DOES HE MAKE ALL-NBA? COMMENT BELOW."
+  }
+ ],
+ "facts": [
+  {
+   "player": "6450",
+   "season": "2026-27",
+   "stat": "GP",
+   "value": 2
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "GP",
+   "value": 15
+  },
+  {
+   "claim": "Leonard 2026-27 regular season: 2 (two) games, Oct 21 vs CHI 24 min, Oct 23 at WSH 28 min; out since with left knee inflammation",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/6450/gamelog"
+  },
+  {
+   "claim": "Leonard injury: left knee inflammation, out",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/6450"
+  },
+  {
+   "claim": "Barnes 2026-27 regular season: 15 (fifteen) games, every one 22+ minutes (over twenty); right knee soreness, day-to-day",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433134/gamelog"
+  },
+  {
+   "claim": "65-game rule: MVP and All-NBA need 65 (sixty-five) games of 20+ (twenty) minutes; up to two (2) games of 15-19 minutes count; the 62-game season-ending-injury exception needs 62 games",
+   "source": "https://hoopsrumors.com/2024/03/hoops-rumors-glossary-65-game-rule.html"
+  },
+  {
+   "claim": "Raptors 8-13 after 21 (twenty-one) games of 82: 61 (sixty-one) left. Kawhi 2 + 61 = 63 (sixty-three), two (2) short of 65. Scottie 15 + 61 = 76, so 11 (eleven) more he can miss. Next: Charlotte (CHA) at home Monday",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/tor/schedule"
+  }
+ ]
+}

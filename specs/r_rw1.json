@@ -1,0 +1,176 @@
+{
+ "team": "raptors",
+ "name": "rw1",
+ "pace": "wolves",
+ "caption": "RECORD WATCH #1 🎮🏀 Scottie Barnes: 27.5 PPG. Vince Carter's franchise record: 27.6.\n\n• This week: 34 vs BKN, 41 vs DEN, 39 at HOU, out at SA\n• Our best: Vince 27.6, DeMar 27.3, Kawhi 26.6\n• Scottie: 27.5 in 15 games\n\nSIX's take: Big games keep coming. That record is in trouble.\n\nDoes he break it? New episode every Monday. 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "RECORD WATCH #1",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "WEEK 1",
+   "lines": [
+    [
+     "27.5",
+     "SCOTTIE"
+    ],
+    [
+     "27.6",
+     "OUR RECORD"
+    ]
+   ],
+   "vo": "Record Watch, week one. Scottie is at twenty-seven point five a night. That's a tenth of a point behind Vince's record.",
+   "dlg": "SCOTTIE: 27.5 PPG. VINCE'S RECORD: 27.6.|0.1 BEHIND VINCE."
+  },
+  {
+   "kind": "hot",
+   "head": "THIS WEEK",
+   "rows": [
+    {
+     "logo": "l:BKN",
+     "name": "VS BKN",
+     "sub": "NOV 27",
+     "val": "34",
+     "w": 1
+    },
+    {
+     "logo": "l:DEN",
+     "name": "VS DEN",
+     "sub": "NOV 29",
+     "val": "41",
+     "w": 1
+    },
+    {
+     "logo": "l:HOU",
+     "name": "AT HOU",
+     "sub": "DEC 1",
+     "val": "39",
+     "w": 1
+    },
+    {
+     "logo": "l:SA",
+     "name": "AT SA",
+     "sub": "DEC 2",
+     "val": "OUT",
+     "w": 0
+    }
+   ],
+   "vo": "This week: thirty-four against the Nets, forty-one against the Nuggets, thirty-nine at the Rockets, out at the Spurs.",
+   "dlg": "THIS WEEK: 34, 41, 39, OUT."
+  },
+  {
+   "kind": "hot",
+   "head": "THE CHASE",
+   "rows": [
+    {
+     "logo": "l:TOR",
+     "name": "VINCE CARTER",
+     "sub": "2000-01",
+     "val": "27.6",
+     "w": 0
+    },
+    {
+     "logo": "l:TOR",
+     "name": "SCOTTIE BARNES",
+     "sub": "2026-27",
+     "val": "27.5",
+     "w": 1
+    },
+    {
+     "logo": "l:TOR",
+     "name": "DEMAR DEROZAN",
+     "sub": "2016-17",
+     "val": "27.3",
+     "w": 0
+    },
+    {
+     "logo": "l:TOR",
+     "name": "KAWHI LEONARD",
+     "sub": "2018-19",
+     "val": "26.6",
+     "w": 0
+    }
+   ],
+   "vo": "Our best scoring seasons ever. Scottie is number two.",
+   "dlg": "OUR BEST SCORING SEASONS.|SCOTTIE: NO. 2."
+  },
+  {
+   "kind": "fire",
+   "head": "SIX'S TAKE",
+   "key": "m:six_hype",
+   "name": "SIX",
+   "badge": "FROM THE 6",
+   "lines": [
+    [
+     "27.5",
+     "NOW"
+    ]
+   ],
+   "vo": "Big games keep coming. That record is in trouble.",
+   "dlg": "BIG GAMES KEEP COMING.|THAT RECORD IS IN TROUBLE."
+  },
+  {
+   "kind": "next",
+   "head": "THE RECORD",
+   "logo": "l:TOR",
+   "rec": "27.5",
+   "ntxt": "TO BEAT",
+   "nday": "27.6",
+   "vo": "Does Scottie break it? Comment below. That's the take from the 6.",
+   "dlg": "DOES SCOTTIE BREAK IT?|COMMENT BELOW."
+  }
+ ],
+ "facts": [
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 27.5
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "GP",
+   "value": 15
+  },
+  {
+   "game": "401909329",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 34
+  },
+  {
+   "game": "401910057",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 41
+  },
+  {
+   "game": "401910072",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 39
+  },
+  {
+   "player": "6450",
+   "season": "2018-19",
+   "stat": "PTS",
+   "value": 26.6
+  },
+  {
+   "player": "3978",
+   "season": "2016-17",
+   "stat": "PTS",
+   "value": 27.3
+  },
+  {
+   "claim": "Toronto Raptors record: highest points per game in a season, 27.6, Vince Carter (2000-01); Record Watch episode 1 (#1, week 1); gap 0.1; Scottie ranks 2 of these 4 (No. 1-4); 60 games is roughly what's left of 82",
+   "source": "https://en.wikipedia.org/wiki/Vince_Carter"
+  },
+  {
+   "claim": "game dates NOV 27, NOV 29, DEC 1, DEC 2; row flags 0 / 1 are colours; OUT = did not play; SIX is our original pixel fan character; the 6 = Toronto (6)",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/28/schedule"
+  }
+ ]
+}

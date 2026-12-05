@@ -113,7 +113,7 @@ moves, depth = [], {}
 for acc in ("raptors", "warriors"):
     lo, hi = now + dt.timedelta(hours=2), now + dt.timedelta(days=7)
     allq = [j for j in q if j["account"] == acc and j["state"] == "queued" and dt.datetime.fromisoformat(j["due_et"]) > now]
-    depth[acc] = round(len([j for j in allq if not j.get("trial")]) / {"raptors": 5, "warriors": 3}[acc], 1)   # full days of posts at the daily target
+    depth[acc] = round(len([j for j in allq if not j.get("trial")]) / {"raptors": 2, "warriors": 1}[acc], 1)   # full days of posts at the daily target
     js = [j for j in allq if lo <= dt.datetime.fromisoformat(j["due_et"]) <= hi and not j.get("trial")]
     if len(js) < 2: continue
     fixed = [dt.datetime.fromisoformat(j["due_et"]) for j in allq if j not in js]

@@ -1,0 +1,154 @@
+{
+ "team": "raptors",
+ "name": "gn1129",
+ "pace": "wolves",
+ "record": "8-11",
+ "caption": "W 118-105 vs NUGGETS 🎮🏀 Final: we beat the Nuggets by 13. Not close.\n\n• Scottie: 41 points, 10 rebounds, 4 assists\n• Their best: Jokic, 24 points\n• We're 8-11. Next: vs the Hornets, Monday\n\nSIX’s take: Scottie with 41. Put some respect on his name.\n\nIs Scottie top 10 in the league right now? 👇\n\nGame Night #1",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "W BY 13",
+   "rows": [
+    {
+     "logo": "l:TOR",
+     "name": "RAPTORS",
+     "sub": "8-11",
+     "val": "118",
+     "w": 1
+    },
+    {
+     "logo": "l:DEN",
+     "name": "NUGGETS",
+     "sub": "11-7",
+     "val": "105",
+     "w": 0
+    }
+   ],
+   "vo": "Final: we beat the Nuggets by thirteen. Not close. Scottie had forty-one.",
+   "dlg": "W 118-105 VS NUGGETS.|SCOTTIE: 41 POINTS."
+  },
+  {
+   "kind": "fire",
+   "head": "THE RUN",
+   "key": "l:TOR",
+   "name": "US",
+   "badge": "Q3",
+   "lines": [
+    [
+     "12-0",
+     "RUN"
+    ]
+   ],
+   "vo": "The difference: a twelve-oh run by us in the third quarter.",
+   "dlg": "THE DIFFERENCE: A 12-0|RUN BY US."
+  },
+  {
+   "kind": "fire",
+   "head": "SCOTTIE'S NIGHT",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "41",
+     "POINTS"
+    ],
+    [
+     "10 / 4",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Scottie: forty-one points, ten rebounds, four assists.",
+   "dlg": "SCOTTIE: 41 POINTS,|10 REBOUNDS, 4 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:DEN",
+     "name": "JOKIC",
+     "sub": "8 REB / 4 AST",
+     "val": "24",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Jokic, with twenty-four points.",
+   "dlg": "THEIR BEST: JOKIC,|24 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:TOR",
+   "rec": "8-11",
+   "ntxt": "NEXT:",
+   "nday": "VS HORNETS MON",
+   "vo": "That puts us at eight and eleven, two straight wins. Next: the Hornets, Monday.",
+   "dlg": "WE'RE 8-11. 2 STRAIGHT WINS.|NEXT: VS HORNETS MON."
+  },
+  {
+   "kind": "fire",
+   "head": "SIX'S TAKE",
+   "key": "m:six_hype",
+   "name": "SIX",
+   "badge": "FROM THE 6",
+   "lines": [
+    [
+     "41",
+     "SCOTTIE"
+    ]
+   ],
+   "vo": "Scottie with forty-one. Put some respect on his name. Is Scottie top ten in the league right now? Comment below. That's the take from the six.",
+   "dlg": "SCOTTIE WITH 41. PUT SOME RESPECT ON HIS NAME.|IS SCOTTIE TOP 10 IN THE LEAGUE RIGHT NOW?"
+  }
+ ],
+ "event": "401910057",
+ "take": "star_w",
+ "hashtags": "#NBA #Raptors #WeTheNorth #Basketball",
+ "facts": [
+  {
+   "game": "401910057",
+   "score": "118-105"
+  },
+  {
+   "game": "401910057",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 41
+  },
+  {
+   "game": "401910057",
+   "player": "4433134",
+   "stat": "REB",
+   "value": 10
+  },
+  {
+   "game": "401910057",
+   "player": "4433134",
+   "stat": "AST",
+   "value": 4
+  },
+  {
+   "game": "401910057",
+   "player": "3112335",
+   "stat": "PTS",
+   "value": 24
+  },
+  {
+   "game": "401910057",
+   "player": "3112335",
+   "stat": "REB",
+   "value": 8
+  },
+  {
+   "game": "401910057",
+   "player": "3112335",
+   "stat": "AST",
+   "value": 4
+  },
+  {
+   "claim": "ESPN final 401910057: Raptors 118, Nuggets 105 (win by 13); our record after: 8-11; Nuggets record after: 11-7; free throws attempted Raptors 30, Nuggets 20; our turnovers 11; our threes made 9; next game: Charlotte Hornets Mon Dec 7 (home); streak: 2 straight wins (W2); biggest run: 12-0 (12, 0) by us in Q3 (Q3 3:57), from \"Trayce Jackson-Davis makes free throw 2 of 2\" to \"Collin Murray-Boyles makes free throw 2 of 2\"; Game Night episode #1; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 41 SCOTTIE",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910057"
+  }
+ ]
+}

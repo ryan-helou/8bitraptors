@@ -1,0 +1,154 @@
+{
+ "team": "raptors",
+ "name": "gn1109",
+ "pace": "wolves",
+ "record": "5-5",
+ "caption": "L 102-118 vs GRIZZLIES 🎮🏀 Final: the Grizzlies beat us by 16. Ugly.\n\n• Shead: 20 points, 3 rebounds, 11 assists\n• Their best: Jerome, 27 points\n• We're 5-5. Next: vs the Hornets, Monday\n\nSIX’s take: Burn the tape. I'm not watching that again.\n\nBounce back next game? 👇\n\nGame Night #1",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "L BY 16",
+   "rows": [
+    {
+     "logo": "l:TOR",
+     "name": "RAPTORS",
+     "sub": "5-5",
+     "val": "102",
+     "w": 0
+    },
+    {
+     "logo": "l:MEM",
+     "name": "GRIZZLIES",
+     "sub": "7-3",
+     "val": "118",
+     "w": 1
+    }
+   ],
+   "vo": "Final: the Grizzlies beat us by sixteen. Ugly.",
+   "dlg": "L 102-118 VS GRIZZLIES.|WE'RE 5-5."
+  },
+  {
+   "kind": "fire",
+   "head": "THE RUN",
+   "key": "l:MEM",
+   "name": "GRIZZLIES",
+   "badge": "Q3",
+   "lines": [
+    [
+     "12-0",
+     "RUN"
+    ]
+   ],
+   "vo": "The difference: a twelve-oh run by them in the third quarter.",
+   "dlg": "THE DIFFERENCE: A 12-0|RUN BY THEM."
+  },
+  {
+   "kind": "fire",
+   "head": "SHEAD'S NIGHT",
+   "key": "p:4432241@TOR",
+   "name": "SHEAD",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "20",
+     "POINTS"
+    ],
+    [
+     "3 / 11",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Shead: twenty points, three rebounds, eleven assists.",
+   "dlg": "SHEAD: 20 POINTS,|3 REBOUNDS, 11 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:MEM",
+     "name": "JEROME",
+     "sub": "6 REB / 2 AST",
+     "val": "27",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Jerome, with twenty-seven points.",
+   "dlg": "THEIR BEST: JEROME,|27 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:TOR",
+   "rec": "5-5",
+   "ntxt": "NEXT:",
+   "nday": "VS HORNETS MON",
+   "vo": "That puts us at five and five. Next: the Hornets, Monday.",
+   "dlg": "WE'RE 5-5.|NEXT: VS HORNETS MON."
+  },
+  {
+   "kind": "fire",
+   "head": "SIX'S TAKE",
+   "key": "m:six_mad",
+   "name": "SIX",
+   "badge": "FROM THE 6",
+   "lines": [
+    [
+     "-16",
+     "MARGIN"
+    ]
+   ],
+   "vo": "Burn the tape. I'm not watching that again. Bounce back next game? Comment below. That's the take from the six.",
+   "dlg": "BURN THE TAPE. I'M NOT WATCHING THAT AGAIN.|BOUNCE BACK NEXT GAME?"
+  }
+ ],
+ "event": "401909955",
+ "take": "blow_l",
+ "hashtags": "#NBA #Raptors #WeTheNorth #Basketball",
+ "facts": [
+  {
+   "game": "401909955",
+   "score": "118-102"
+  },
+  {
+   "game": "401909955",
+   "player": "4432241",
+   "stat": "PTS",
+   "value": 20
+  },
+  {
+   "game": "401909955",
+   "player": "4432241",
+   "stat": "REB",
+   "value": 3
+  },
+  {
+   "game": "401909955",
+   "player": "4432241",
+   "stat": "AST",
+   "value": 11
+  },
+  {
+   "game": "401909955",
+   "player": "4065733",
+   "stat": "PTS",
+   "value": 27
+  },
+  {
+   "game": "401909955",
+   "player": "4065733",
+   "stat": "REB",
+   "value": 6
+  },
+  {
+   "game": "401909955",
+   "player": "4065733",
+   "stat": "AST",
+   "value": 2
+  },
+  {
+   "claim": "ESPN final 401909955: Raptors 102, Grizzlies 118 (loss by 16); our record after: 5-5; Grizzlies record after: 7-3; free throws attempted Raptors 17, Grizzlies 19; our turnovers 13; our threes made 13; next game: Charlotte Hornets Mon Dec 7 (home); streak: 1 straight losses (L1); biggest run: 12-0 (12, 0) by Grizzlies in Q3 (Q3 10:18), from \"Jaylen Wells makes 22-foot three point jumper (Cameron Boozer assists)\" to \"Cameron Boozer makes two point shot (Zach Edey assists)\"; Game Night episode #1; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat -16 MARGIN",
+   "source": "https://www.espn.com/nba/game/_/gameId/401909955"
+  }
+ ]
+}
