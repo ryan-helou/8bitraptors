@@ -40,6 +40,11 @@ def draft(account, items):
               "Return ONLY a JSON array of objects {\"id\": \"...\", \"reply\": \"...\"} for the ones to reply to; leave out the ones to skip. No other text.\n\n"
               + json.dumps(items, ensure_ascii=False))
     r = subprocess.run(["claude", "-p", prompt, "--model", "claude-sonnet-5-5"], capture_output=True, text=True, timeout=600)
+    if r.returncode or "Failed to authenticate" in (r.stdout + r.stderr):   # 2026-12-05: an expired login silently gave 0 drafts for weeks
+        msg = f"reply_comments: claude CLI failed ({(r.stdout + r.stderr).strip()[:120]}). Run `claude` in Terminal and log in again."
+        log(msg)
+        with open(ROOT / "data/logs/alerts.log", "a") as f: f.write(f"{dt.datetime.now():%Y-%m-%dT%H:%M:%S} {msg}\n")
+        return []
     m = re.search(r"\[.*\]", r.stdout, re.S)
     try: return json.loads(m.group(0)) if m else []
     except Exception: log("could not parse drafts:", r.stdout[:200]); return []
