@@ -10,6 +10,7 @@ HANDLE = {"raptors": "8bitraptors", "warriors": "8bitwarriors"}
 MOVE = {"raptors": "ROAR", "warriors": "SPLASH"}
 HASH = {"raptors": "#Raptors #WeTheNorth #Toronto", "warriors": "#Warriors #DubNation #GoldBloodedFamily"}
 
+
 def fetch(url, path):
     if not path.exists():
         path.write_bytes(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=25).read())
@@ -164,7 +165,7 @@ def render(slug, kind, data, sp, total, vo=None):
     atexit.register(shutil.rmtree, str(frames), True)   # a crashed build never leaves its frames behind
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
-        b = p.chromium.launch(executable_path=os.path.expanduser("~/Library/Caches/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-mac-arm64/chrome-headless-shell"))
+        b = p.chromium.launch(executable_path=__import__('shell_path').headless_shell())
         pg = b.new_page(viewport={"width": 540, "height": 960}); pg.goto("file://" + str(ROOT / "gen" / data.get("template", "reel_t.html"))); pg.evaluate("d=>setData(d)", data)   # new formats live in their own gen/fmt_*.html
         tl.write_text(json.dumps({"spans": sp, "total": total, "events": pg.evaluate("EVENTS()"), "vo": vo or []}))
         subprocess.run([sys.executable, "-I", str(ROOT / "gen/audio.py"), str(tl), str(wav)], check=True, stdout=subprocess.DEVNULL)

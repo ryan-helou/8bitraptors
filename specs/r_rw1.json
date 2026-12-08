@@ -2,7 +2,7 @@
  "team": "raptors",
  "name": "rw1",
  "pace": "wolves",
- "caption": "RECORD WATCH #1 🎮🏀 Scottie Barnes: 27.5 PPG. Vince Carter's franchise record: 27.6.\n\n• This week: 34 vs BKN, 41 vs DEN, 39 at HOU, out at SA\n• Our best: Vince 27.6, DeMar 27.3, Kawhi 26.6\n• Scottie: 27.5 in 15 games\n\nSIX's take: Big games keep coming. That record is in trouble.\n\nDoes he break it? New episode every Monday. 👇",
+ "caption": "RECORD WATCH #1 🎮🏀 Scottie Barnes: 27.5 PPG. Vince Carter's franchise record: 27.6.\n\n• This week: 39 at HOU, out at SA\n• Our best: Vince 27.6, DeMar 27.3, Kawhi 26.6\n• Scottie: 27.5 in 15 games\n\nSIX's take: Big games keep coming. That record is in trouble.\n\nDoes he break it? New episode every Monday. 👇",
  "beats": [
   {
    "kind": "fire",
@@ -28,20 +28,6 @@
    "head": "THIS WEEK",
    "rows": [
     {
-     "logo": "l:BKN",
-     "name": "VS BKN",
-     "sub": "NOV 27",
-     "val": "34",
-     "w": 1
-    },
-    {
-     "logo": "l:DEN",
-     "name": "VS DEN",
-     "sub": "NOV 29",
-     "val": "41",
-     "w": 1
-    },
-    {
      "logo": "l:HOU",
      "name": "AT HOU",
      "sub": "DEC 1",
@@ -56,8 +42,9 @@
      "w": 0
     }
    ],
-   "vo": "This week: thirty-four against the Nets, forty-one against the Nuggets, thirty-nine at the Rockets, out at the Spurs.",
-   "dlg": "THIS WEEK: 34, 41, 39, OUT."
+   "vo": "This week: thirty-nine at the Rockets, out at the Spurs.",
+   "dlg": "THIS WEEK: 39, OUT.",
+   "nobar": true
   },
   {
    "kind": "hot",
@@ -92,8 +79,9 @@
      "w": 0
     }
    ],
-   "vo": "Our best scoring seasons ever. Scottie is number two.",
-   "dlg": "OUR BEST SCORING SEASONS.|SCOTTIE: NO. 2."
+   "vo": "Our best scoring seasons ever. Scottie is number two, and only Vince is ahead of him.",
+   "dlg": "OUR BEST SCORING SEASONS.|SCOTTIE: NO. 2.",
+   "nobar": true
   },
   {
    "kind": "fire",
@@ -107,7 +95,7 @@
      "NOW"
     ]
    ],
-   "vo": "Big games keep coming. That record is in trouble.",
+   "vo": "Fifteen games in, the big nights keep coming. That record is in trouble.",
    "dlg": "BIG GAMES KEEP COMING.|THAT RECORD IS IN TROUBLE."
   },
   {
@@ -117,8 +105,9 @@
    "rec": "27.5",
    "ntxt": "TO BEAT",
    "nday": "27.6",
-   "vo": "Does Scottie break it? Comment below. That's the take from the 6.",
-   "dlg": "DOES SCOTTIE BREAK IT?|COMMENT BELOW."
+   "vo": "So, will Scottie break it? Comment below. That's the take from the 6.",
+   "dlg": "WILL SCOTTIE BREAK IT?|COMMENT BELOW.",
+   "who": "SCOTTIE"
   }
  ],
  "facts": [
@@ -133,18 +122,6 @@
    "season": "2026-27",
    "stat": "GP",
    "value": 15
-  },
-  {
-   "game": "401909329",
-   "player": "4433134",
-   "stat": "PTS",
-   "value": 34
-  },
-  {
-   "game": "401910057",
-   "player": "4433134",
-   "stat": "PTS",
-   "value": 41
   },
   {
    "game": "401910072",
@@ -169,7 +146,7 @@
    "source": "https://en.wikipedia.org/wiki/Vince_Carter"
   },
   {
-   "claim": "game dates NOV 27, NOV 29, DEC 1, DEC 2; row flags 0 / 1 are colours; OUT = did not play; SIX is our original pixel fan character; the 6 = Toronto (6)",
+   "claim": "game dates DEC 1, DEC 2; row flags 0 / 1 are colours; OUT = did not play; SIX is our original pixel fan character; the 6 = Toronto (6)",
    "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/28/schedule"
   }
  ]

@@ -1,0 +1,160 @@
+{
+ "team": "warriors",
+ "name": "gn1207",
+ "pace": "wolves",
+ "record": "12-10",
+ "caption": "W 120-119 at PELICANS 🎮🏀 Final: we beat the Pelicans by 1. Down to the wire.\n\n• Steph: 47 points, 2 rebounds, 3 assists\n• Their best: Williamson, 29 points\n• We're 12-10. Next: vs the Nuggets, Thursday\n\nOur take: Steph with 47. Put some respect on his name.\n\nIs Steph top 10 in the league right now? 👇\n\nGame Night #1",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "W BY 1",
+   "rows": [
+    {
+     "logo": "l:GSW",
+     "name": "WARRIORS",
+     "sub": "12-10",
+     "val": "120",
+     "w": 1
+    },
+    {
+     "logo": "l:NO",
+     "name": "PELICANS",
+     "sub": "7-17",
+     "val": "119",
+     "w": 0
+    }
+   ],
+   "vo": "Final: we beat the Pelicans by one. Down to the wire. Steph had forty-seven.",
+   "dlg": "W 120-119 AT PELICANS.|STEPH: 47 POINTS."
+  },
+  {
+   "kind": "fire",
+   "head": "THE MOMENT",
+   "key": "p:4397886@GSW",
+   "name": "BASSEY",
+   "badge": "Q4 30.1s",
+   "lines": [
+    [
+     "14",
+     "POINTS"
+    ]
+   ],
+   "vo": "Bassey put us ahead for good with thirty point one left in the fourth.",
+   "dlg": "BASSEY PUTS US AHEAD|FOR GOOD, 30.1 LEFT."
+  },
+  {
+   "kind": "fire",
+   "head": "STEPH'S NIGHT",
+   "key": "p:3975@GSW",
+   "name": "STEPH",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "47",
+     "POINTS"
+    ],
+    [
+     "2 / 3",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Steph: forty-seven points, two rebounds, three assists.",
+   "dlg": "STEPH: 47 POINTS,|2 REBOUNDS, 3 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:NO",
+     "name": "WILLIAMSON",
+     "sub": "9 REB / 3 AST",
+     "val": "29",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Williamson, with twenty-nine points.",
+   "dlg": "THEIR BEST: WILLIAMSON,|29 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:GSW",
+   "rec": "12-10",
+   "ntxt": "NEXT:",
+   "nday": "NUGGETS",
+   "vo": "That puts us at twelve and ten. Next: the Nuggets, Thursday.",
+   "dlg": "WE'RE 12-10.|NEXT: VS NUGGETS THU."
+  },
+  {
+   "kind": "fire",
+   "head": "OUR TAKE",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "THE TAKE",
+   "lines": [
+    [
+     "47",
+     "STEPH"
+    ]
+   ],
+   "vo": "Steph with forty-seven. Put some respect on his name. Is Steph top ten in the league right now? Comment below.",
+   "dlg": "STEPH WITH 47. PUT SOME RESPECT ON HIS NAME."
+  }
+ ],
+ "event": "401937106",
+ "take": "star_w",
+ "hashtags": "#NBA #Warriors #DubNation #Basketball",
+ "facts": [
+  {
+   "game": "401937106",
+   "score": "120-119"
+  },
+  {
+   "game": "401937106",
+   "player": "3975",
+   "stat": "PTS",
+   "value": 47
+  },
+  {
+   "game": "401937106",
+   "player": "3975",
+   "stat": "REB",
+   "value": 2
+  },
+  {
+   "game": "401937106",
+   "player": "3975",
+   "stat": "AST",
+   "value": 3
+  },
+  {
+   "game": "401937106",
+   "player": "4395628",
+   "stat": "PTS",
+   "value": 29
+  },
+  {
+   "game": "401937106",
+   "player": "4395628",
+   "stat": "REB",
+   "value": 9
+  },
+  {
+   "game": "401937106",
+   "player": "4395628",
+   "stat": "AST",
+   "value": 3
+  },
+  {
+   "game": "401937106",
+   "player": "4397886",
+   "stat": "PTS",
+   "value": 14
+  },
+  {
+   "claim": "ESPN final 401937106: Warriors 120, Pelicans 119 (win by 1); our record after: 12-10; Pelicans record after: 7-17; free throws attempted Warriors 37, Pelicans 31; our turnovers 14; our threes made 14; next game: Denver Nuggets Thu Dec 10 (home); streak: 1 straight wins (W1); decisive play: Charles Bassey makes layup (Stephen Curry assists) (Q4 30.1s); Game Night episode #1; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 47 STEPH",
+   "source": "https://www.espn.com/nba/game/_/gameId/401937106"
+  }
+ ]
+}

@@ -14,7 +14,7 @@ const ft=C.fillText;C.fillText=function(s,x,y){if(this!==g)return ft.apply(this,
 """
 out = []
 with sync_playwright() as p:
-    b = p.chromium.launch(executable_path=os.path.expanduser('~/Library/Caches/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-mac-arm64/chrome-headless-shell'))
+    b = p.chromium.launch(executable_path=__import__('shell_path').headless_shell())
     for f in sys.argv[1:]:
         d = json.load(open(f)); pg = b.new_page(viewport={'width': 540, 'height': 960}); pg.goto('file://' + os.path.abspath('gen/reel_t.html')); pg.evaluate('d=>setData(d)', d); pg.evaluate(HOOK)
         print('==', os.path.basename(f))

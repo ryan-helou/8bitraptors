@@ -10,7 +10,7 @@ data = json.loads(pathlib.Path(base + ".data.json").read_text()); tl = json.load
 data.setdefault("spans", tl["spans"]); data.setdefault("total", tl["total"]); data.setdefault("handle", "8bit" + pathlib.Path(base).name.split("_")[0])
 issues = []
 with sync_playwright() as p:
-    b = p.chromium.launch(executable_path=os.path.expanduser("~/Library/Caches/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-mac-arm64/chrome-headless-shell"))
+    b = p.chromium.launch(executable_path=__import__('shell_path').headless_shell())
     pg = b.new_page(viewport={"width": 540, "height": 960}); pg.goto("file://" + os.environ.get("QA_TEMPLATE", str(ROOT / "gen/reel_t.html"))); pg.evaluate("d=>setData(d)", data)
     t = 0.0
     while t < data["total"]:

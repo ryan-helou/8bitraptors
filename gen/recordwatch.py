@@ -71,7 +71,7 @@ def build(today=None):
     beats.append({"kind": "fire", "head": "SIX'S TAKE", "key": f"m:{mood}", "name": "SIX", "badge": "FROM THE 6", "lines": [[f"{ppg:.1f}", "NOW"]],
                   "vo": take.replace("60", "sixty"), "dlg": take.upper().replace(". ", ".|", 1)})
     beats.append({"kind": "next", "head": "THE RECORD", "logo": "l:TOR", "rec": f"{ppg:.1f}", "ntxt": "TO BEAT", "nday": f"{RECORD}",
-                  "vo": "Does Scottie break it? Comment below. That's the take from the 6.", "dlg": "DOES SCOTTIE BREAK IT?|COMMENT BELOW."})
+                  "vo": "So, will Scottie break it? Comment below. That's the take from the 6.", "dlg": "WILL SCOTTIE BREAK IT?|COMMENT BELOW."})
     facts += [{"player": "6450", "season": "2018-19", "stat": "PTS", "value": 26.6}, {"player": "3978", "season": "2016-17", "stat": "PTS", "value": 27.3},
               {"claim": f"Toronto Raptors record: highest points per game in a season, 27.6, Vince Carter (2000-01); Record Watch episode {n} (#{n}, week {n}); "
                         f"gap {gap}; Scottie ranks {[c[0] for c in chase].index('SCOTTIE BARNES') + 1} of these 4 (No. 1-4); 60 games is roughly what's left of 82",

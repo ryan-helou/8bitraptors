@@ -1,0 +1,154 @@
+{
+ "team": "raptors",
+ "name": "gn1207",
+ "pace": "wolves",
+ "record": "9-13",
+ "caption": "W 117-111 vs HORNETS 🎮🏀 Final: we beat the Hornets by 6.\n\n• Scottie: 54 points, 7 rebounds, 7 assists\n• Their best: Reid, 24 points\n• We're 9-13. Next: at the Bucks, Thursday\n\nSIX’s take: Scottie with 54. Put some respect on his name.\n\nIs Scottie top 10 in the league right now? 👇\n\nGame Night #1",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "W BY 6",
+   "rows": [
+    {
+     "logo": "l:TOR",
+     "name": "RAPTORS",
+     "sub": "9-13",
+     "val": "117",
+     "w": 1
+    },
+    {
+     "logo": "l:CHA",
+     "name": "HORNETS",
+     "sub": "5-16",
+     "val": "111",
+     "w": 0
+    }
+   ],
+   "vo": "Final: we beat the Hornets by six. Scottie had fifty-four.",
+   "dlg": "W 117-111 VS HORNETS.|SCOTTIE: 54 POINTS."
+  },
+  {
+   "kind": "fire",
+   "head": "THE RUN",
+   "key": "l:TOR",
+   "name": "US",
+   "badge": "Q1",
+   "lines": [
+    [
+     "13-0",
+     "RUN"
+    ]
+   ],
+   "vo": "The difference: a thirteen-oh run by us in the first quarter.",
+   "dlg": "THE DIFFERENCE: A 13-0|RUN BY US."
+  },
+  {
+   "kind": "fire",
+   "head": "SCOTTIE'S NIGHT",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "54",
+     "POINTS"
+    ],
+    [
+     "7 / 7",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Scottie: fifty-four points, seven rebounds, seven assists.",
+   "dlg": "SCOTTIE: 54 POINTS,|7 REBOUNDS, 7 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:CHA",
+     "name": "REID",
+     "sub": "14 REB / 1 AST",
+     "val": "24",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Reid, with twenty-four points.",
+   "dlg": "THEIR BEST: REID,|24 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:TOR",
+   "rec": "9-13",
+   "ntxt": "NEXT:",
+   "nday": "BUCKS",
+   "vo": "That puts us at nine and thirteen. Next: the Bucks, Thursday.",
+   "dlg": "WE'RE 9-13.|NEXT: AT BUCKS THU."
+  },
+  {
+   "kind": "fire",
+   "head": "SIX'S TAKE",
+   "key": "m:six_hype",
+   "name": "SIX",
+   "badge": "FROM THE 6",
+   "lines": [
+    [
+     "54",
+     "SCOTTIE"
+    ]
+   ],
+   "vo": "Scottie with fifty-four. Put some respect on his name. Is Scottie top ten in the league right now? Comment below. That's the take from the six.",
+   "dlg": "SCOTTIE WITH 54. PUT SOME RESPECT ON HIS NAME."
+  }
+ ],
+ "event": "401937104",
+ "take": "star_w",
+ "hashtags": "#NBA #Raptors #WeTheNorth #Basketball",
+ "facts": [
+  {
+   "game": "401937104",
+   "score": "117-111"
+  },
+  {
+   "game": "401937104",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 54
+  },
+  {
+   "game": "401937104",
+   "player": "4433134",
+   "stat": "REB",
+   "value": 7
+  },
+  {
+   "game": "401937104",
+   "player": "4433134",
+   "stat": "AST",
+   "value": 7
+  },
+  {
+   "game": "401937104",
+   "player": "4396971",
+   "stat": "PTS",
+   "value": 24
+  },
+  {
+   "game": "401937104",
+   "player": "4396971",
+   "stat": "REB",
+   "value": 14
+  },
+  {
+   "game": "401937104",
+   "player": "4396971",
+   "stat": "AST",
+   "value": 1
+  },
+  {
+   "claim": "ESPN final 401937104: Raptors 117, Hornets 111 (win by 6); our record after: 9-13; Hornets record after: 5-16; free throws attempted Raptors 27, Hornets 38; our turnovers 18; our threes made 7; next game: Milwaukee Bucks Thu Dec 10 (away); streak: 1 straight wins (W1); biggest run: 13-0 (13, 0) by us in Q1 (Q1 4:08), from \"Scottie Barnes makes alley oop dunk (Collin Murray-Boyles assists)\" to \"Scottie Barnes makes 15-foot jumper (Jamison Battle assists)\"; Game Night episode #1; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 54 SCOTTIE",
+   "source": "https://www.espn.com/nba/game/_/gameId/401937104"
+  }
+ ]
+}
