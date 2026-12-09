@@ -3,7 +3,7 @@
  "name": "gn1207",
  "pace": "wolves",
  "record": "12-10",
- "caption": "W 120-119 at PELICANS 🎮🏀 Final: we beat the Pelicans by 1. Down to the wire.\n\n• Steph: 47 points, 2 rebounds, 3 assists\n• Their best: Williamson, 29 points\n• We're 12-10. Next: vs the Nuggets, Thursday\n\nOur take: Steph with 47. Put some respect on his name.\n\nIs Steph top 10 in the league right now? 👇\n\nGame Night #1",
+ "caption": "W 120-119 at PELICANS \ud83c\udfae\ud83c\udfc0 Final: we beat the Pelicans by 1. Down to the wire.\n\n\u2022 Steph: 47 points, and the assist on Bassey's go-ahead basket, 2 rebounds, 3 assists\n\u2022 Their best: Williamson, 29 points\n\u2022 We're 12-10. Next: vs the Nuggets, Thursday\n\nOur take: back from 9 games out with 47, and he set up the go-ahead basket.\n\nIs Steph top 10 in the league right now? \ud83d\udc47\n\nGame Night #1",
  "beats": [
   {
    "kind": "hot",
@@ -24,8 +24,8 @@
      "w": 0
     }
    ],
-   "vo": "Final: we beat the Pelicans by one. Down to the wire. Steph had forty-seven.",
-   "dlg": "W 120-119 AT PELICANS.|STEPH: 47 POINTS."
+   "vo": "Steph came back from nine games out and dropped forty-seven. We win, one twenty to one nineteen.",
+   "dlg": "STEPH'S BACK: 47 AFTER 9 OUT.|W 120-119 AT PELICANS."
   },
   {
    "kind": "fire",
@@ -35,12 +35,12 @@
    "badge": "Q4 30.1s",
    "lines": [
     [
-     "14",
-     "POINTS"
+     "30.1",
+     "LEFT"
     ]
    ],
-   "vo": "Bassey put us ahead for good with thirty point one left in the fourth.",
-   "dlg": "BASSEY PUTS US AHEAD|FOR GOOD, 30.1 LEFT."
+   "vo": "Steph found Bassey for the layup with thirty point one left. That put us ahead for good.",
+   "dlg": "STEPH FINDS BASSEY.|30.1 LEFT. AHEAD FOR GOOD."
   },
   {
    "kind": "fire",
@@ -98,8 +98,8 @@
      "STEPH"
     ]
    ],
-   "vo": "Steph with forty-seven. Put some respect on his name. Is Steph top ten in the league right now? Comment below.",
-   "dlg": "STEPH WITH 47. PUT SOME RESPECT ON HIS NAME."
+   "vo": "Nine games out with a torn oblique. Back with forty-seven, and he set up the go-ahead basket. Is Steph still top ten? Comment below.",
+   "dlg": "BACK FROM 9 OUT: 47.|HE SET UP THE GO-AHEAD."
   }
  ],
  "event": "401937106",
@@ -153,7 +153,7 @@
    "value": 14
   },
   {
-   "claim": "ESPN final 401937106: Warriors 120, Pelicans 119 (win by 1); our record after: 12-10; Pelicans record after: 7-17; free throws attempted Warriors 37, Pelicans 31; our turnovers 14; our threes made 14; next game: Denver Nuggets Thu Dec 10 (home); streak: 1 straight wins (W1); decisive play: Charles Bassey makes layup (Stephen Curry assists) (Q4 30.1s); Game Night episode #1; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 47 STEPH",
+   "claim": "ESPN final 401937106: Warriors 120, Pelicans 119 (win by 1); our record after: 12-10; Pelicans record after: 7-17; free throws attempted Warriors 37, Pelicans 31; our turnovers 14; our threes made 14; next game: Denver Nuggets Thu Dec 10 (home); streak: 1 straight wins (W1); decisive play: Charles Bassey makes layup (Stephen Curry assists) (Q4 30.1s); Game Night episode #1; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 47 STEPH; Curry returned from a 9-game absence (torn right oblique)",
    "source": "https://www.espn.com/nba/game/_/gameId/401937106"
   }
  ]

@@ -3,7 +3,7 @@
 6 h and has no game-night reel yet: generate the spec (gen/gamenight.py), build it, and queue it ONLY if the fact check
 prints "facts OK" and QA shows 0 text issues. Otherwise it alerts (data/logs/alerts.log) and leaves the reel for a human or
 the next scheduled run.
-Posting: 15 min from now if that's before 22:30 Toronto, otherwise 09:30 next morning (still before the next tip-off).
+Posting: 15 min from now if that's before 22:30 Toronto, otherwise 12:00 next day (the queue refuses posts before noon) (still before the next tip-off).
 The format itself was editor-reviewed on 2026-12-04. Each game's reel passes the objective gates (sourced numbers + QA);
 the Tuesday/Friday run spot-checks posted game-night reels.
 usage: python3 bin/gamenight_watch.py [--dry] [raptors|warriors]"""
@@ -29,7 +29,7 @@ def say(msg, alert=False):
 def slot(acc):
     q = json.loads(qf.read_text()); taken = [dt.datetime.fromisoformat(j["due_et"]) for j in q if j["account"] == acc and j["state"] in ("queued", "bs_scheduled", "posted", "running")]
     t = now + dt.timedelta(minutes=15)
-    if t.hour * 60 + t.minute > 22 * 60 + 30 or t.hour < 9: t = (now + dt.timedelta(days=1 if now.hour >= 9 else 0)).replace(hour=9, minute=30, second=0, microsecond=0)
+    if t.hour * 60 + t.minute > 22 * 60 + 30 or t.hour < 9: t = (now + dt.timedelta(days=1 if now.hour >= 9 else 0)).replace(hour=12, minute=0, second=0, microsecond=0)
     while any(abs((t - x).total_seconds()) < 90 * 60 for x in taken): t += dt.timedelta(minutes=30)
     return t
 

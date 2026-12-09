@@ -1,0 +1,177 @@
+{
+ "team": "warriors",
+ "name": "news_curry47",
+ "template": "fmt_news_drop.html",
+ "pace": "wolves",
+ "record": "12-10",
+ "caption": "THE DROP: Steph is back and he dropped 47 \ud83d\udd25\n\n\ud83d\udcf0 After 9 games out with a torn oblique, Steph scored 47 in 31 minutes. We beat the Pelicans 120-119\n\ud83c\udfaf 14-for-21, 9-for-12 from three, 10-for-11 at the line\n\u23f1\ufe0f He checked back in with 5:01 left and we trailed 112-105\n\ud83d\udcc8 Season now: 29.5 PPG, 49.1% from three, 85 of 87 at the line\n\ud83d\uded1 We snapped a six-game road losing streak. We went 3-6 without him\n\nThe take: protect him. He has missed 11 games and can miss only 6 more for awards. Agree? \ud83d\udc47\n\n#Warriors #DubNation #StephCurry #NBA",
+ "beats": [
+  {
+   "kind": "nd_title",
+   "slots": [
+    {
+     "txt": "47",
+     "lab": "POINTS"
+    },
+    {
+     "txt": "9-12",
+     "lab": "FROM 3"
+    },
+    {
+     "txt": "31",
+     "lab": "MINUTES"
+    }
+   ],
+   "sel": {
+    "slots": [
+     99,
+     99,
+     99
+    ],
+    "cps": 55
+   },
+   "vo": "Steph is back, and he just dropped 47 in 31 minutes.",
+   "dlg": "STEPH IS BACK. 47 POINTS|IN JUST 31 MINUTES.",
+   "top": "STEPH IS BACK: 47",
+   "sub": "IN JUST 31 MINUTES",
+   "pal": {
+    "accent": "#ffc72c",
+    "sky": "#0f2a5e",
+    "panel": "#1d428a"
+   }
+  },
+  {
+   "kind": "nd_title",
+   "slots": [
+    {
+     "txt": "14-21",
+     "lab": "FG"
+    },
+    {
+     "txt": "9-12",
+     "lab": "3PT"
+    },
+    {
+     "txt": "10-11",
+     "lab": "FT"
+    }
+   ],
+   "sel": {
+    "slots": [
+     0.2,
+     1.6,
+     3.0
+    ],
+    "cps": 55
+   },
+   "vo": "Nine games out with a torn oblique. Back, and fourteen of twenty one, nine of twelve from three, ten of eleven at the line.",
+   "dlg": "9 GAMES OUT. BACK AT 14-21,|9-12 FROM 3, 10-11 AT THE LINE.",
+   "top": "STEPH IS BACK: 47",
+   "sub": "IN JUST 31 MINUTES",
+   "wipeOut": true
+  },
+  {
+   "kind": "nd_catch",
+   "sign": "4TH QUARTER",
+   "chipL": "DOWN 112-105",
+   "chipR": "5:01 LEFT",
+   "sel": {
+    "chipL": 0.4,
+    "chipR": 1.4,
+    "cps": 55
+   },
+   "vo": "He checked back in with five oh one left, and we were down seven.",
+   "dlg": "HE CHECKED BACK IN WITH|5:01 LEFT. DOWN 112-105.",
+   "wipeIn": true
+  },
+  {
+   "kind": "nd_item",
+   "tag": "THE SEASON",
+   "key": "p:3975",
+   "bg": "#1d428a",
+   "calls": [
+    {
+     "txt": "29.5 PPG",
+     "pt": "chest"
+    },
+    {
+     "txt": "49.1% 3PT",
+     "pt": "word"
+    },
+    {
+     "txt": "85 OF 87 FT",
+     "pt": "side"
+    }
+   ],
+   "sel": {
+    "calls": [
+     0.6,
+     2.2,
+     3.8
+    ],
+    "cps": 55
+   },
+   "vo": "That puts him at twenty nine and a half a night, forty nine percent from three, and eighty five of eighty seven at the line.",
+   "dlg": "29.5 A NIGHT. 49.1% FROM 3.|85 OF 87 AT THE LINE.",
+   "fadeOut": true
+  },
+  {
+   "kind": "nd_catch",
+   "sign": "FINAL",
+   "chipL": "120-119",
+   "chipR": "SNAPS 6 ROAD LOSSES",
+   "sel": {
+    "chipL": 0.4,
+    "chipR": 1.4,
+    "cps": 55
+   },
+   "vo": "We won one twenty to one nineteen, and snapped a six game road losing streak.",
+   "dlg": "WE WON 120-119 AND SNAPPED|A SIX-GAME ROAD LOSING STREAK.",
+   "fadeIn": true
+  },
+  {
+   "kind": "nd_catch",
+   "sign": "THE TAKE",
+   "chipL": "3-6 WITHOUT HIM",
+   "chipR": "PROTECT HIM",
+   "sel": {
+    "chipL": 0.4,
+    "chipR": 1.4,
+    "cps": 55
+   },
+   "vo": "We went three and six without him. My take: protect him. He's missed eleven games, and can miss only six more for awards. Agree?",
+   "dlg": "3-6 WITHOUT HIM. THE TAKE:|PROTECT HIM. AGREE?",
+   "fadeOut": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "ESPN (Dec 7 2026): Curry returned from a nine-game absence (torn oblique, Nov 11) and scored 47 points in 31 minutes; Warriors beat the Pelicans 120-119.",
+   "source": "https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans"
+  },
+  {
+   "claim": "ESPN: Curry shot 14 of 21 overall, 9 of 12 on 3s and 10 of 11 on free throws.",
+   "source": "https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans"
+  },
+  {
+   "claim": "ESPN: Curry returned with 5:01 left and the Warriors trailing 112-105. This was the 4th quarter.",
+   "source": "https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans"
+  },
+  {
+   "claim": "ESPN: season averages now 29.5 points, 49.1% on 3s, and 85 of 87 free throws.",
+   "source": "https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans"
+  },
+  {
+   "claim": "ESPN: win snapped a six-game road losing streak; Warriors lost six of nine without Curry (3-6) and slumped to 11-10 before; now 12-10.",
+   "source": "https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans"
+  },
+  {
+   "claim": "ESPN: Curry has already missed 11 games and can miss only six more games to qualify for awards.",
+   "source": "https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans"
+  },
+  {
+   "claim": "ESPN box score: Curry 31 minutes, 47 points, Warriors 12-10.",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937106"
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "team": "raptors",
+ "name": "news_barnes54",
+ "template": "fmt_news_drop.html",
+ "pace": "wolves",
+ "record": "9-13",
+ "caption": "THE DROP: Scottie had 54 and missed the record by one free throw \ud83e\udd96\n\n\ud83d\udcf0 54 points ties Fred VanVleet's franchise record from 2021. We beat the Hornets 117-111\n\ud83c\udfc0 23 field goals (23-for-38) and 34 points in the paint are both Raptors records\n\u23f1\ufe0f 2.3 seconds left, at the line for the record: he made one, missed one\n\ud83e\ude79 He did it with Kawhi out since the first two games and RJ Barrett out 8 straight\n\ud83d\udcc9 We're 9-13\n\nThe take: Scottie is a top five two-way player right now. Agree? \ud83d\udc47\n\nThat's the take from the 6.\n\n#Raptors #WeTheNorth #ScottieBarnes #NBA",
+ "beats": [
+  {
+   "kind": "nd_title",
+   "slots": [
+    {
+     "txt": "54",
+     "lab": "POINTS"
+    },
+    {
+     "txt": "23",
+     "lab": "FG MADE"
+    },
+    {
+     "txt": "1",
+     "lab": "FT SHORT"
+    }
+   ],
+   "sel": {
+    "slots": [
+     99,
+     99,
+     99
+    ],
+    "cps": 55
+   },
+   "vo": "Scottie dropped 54 and missed the franchise record by one free throw.",
+   "dlg": "SCOTTIE DROPPED 54.|ONE FREE THROW SHORT OF THE RECORD.",
+   "top": "SCOTTIE: 54",
+   "sub": "ONE FT FROM THE RECORD",
+   "pal": {
+    "accent": "#ce1141",
+    "sky": "#2a0a14",
+    "panel": "#4a0f22"
+   }
+  },
+  {
+   "kind": "nd_title",
+   "slots": [
+    {
+     "txt": "54",
+     "lab": "POINTS"
+    },
+    {
+     "txt": "23",
+     "lab": "FG MADE"
+    },
+    {
+     "txt": "34",
+     "lab": "IN THE PAINT"
+    }
+   ],
+   "sel": {
+    "slots": [
+     0.2,
+     1.6,
+     3.0
+    ],
+    "cps": 55
+   },
+   "vo": "Fifty four points. Twenty three field goals, and thirty four in the paint. Those last two are Raptors records.",
+   "dlg": "54 POINTS. 23 FIELD GOALS AND|34 IN THE PAINT: BOTH RECORDS.",
+   "top": "SCOTTIE: 54",
+   "sub": "ONE FT FROM THE RECORD",
+   "wipeOut": true
+  },
+  {
+   "kind": "nd_catch",
+   "sign": "TIES THE MARK",
+   "chipL": "54 TIED",
+   "chipR": "VANVLEET 2021",
+   "sel": {
+    "chipL": 0.4,
+    "chipR": 1.4,
+    "cps": 55
+   },
+   "vo": "That ties Fred VanVleet's franchise mark from 2021.",
+   "dlg": "THAT TIES FRED VANVLEET'S|FRANCHISE MARK FROM 2021.",
+   "wipeIn": true
+  },
+  {
+   "kind": "nd_item",
+   "tag": "THE MISS",
+   "key": "p:4433134",
+   "bg": "#4a0f22",
+   "calls": [
+    {
+     "txt": "2.3 SEC LEFT",
+     "pt": "chest"
+    },
+    {
+     "txt": "MADE ONE FT",
+     "pt": "word"
+    },
+    {
+     "txt": "MISSED ONE",
+     "pt": "side"
+    }
+   ],
+   "sel": {
+    "calls": [
+     0.6,
+     2.2,
+     3.8
+    ],
+    "cps": 55
+   },
+   "vo": "Two point three seconds left, at the line for the record. He made one and missed one.",
+   "dlg": "2.3 SECONDS LEFT, AT THE LINE|FOR THE RECORD. MADE 1, MISSED 1.",
+   "fadeOut": true
+  },
+  {
+   "kind": "nd_catch",
+   "sign": "AND WITHOUT",
+   "chipL": "KAWHI OUT",
+   "chipR": "RJ OUT 8 STRAIGHT",
+   "sel": {
+    "chipL": 0.4,
+    "chipR": 1.4,
+    "cps": 55
+   },
+   "vo": "And he did it with Kawhi out since game two, and R J out eight straight.",
+   "dlg": "KAWHI OUT SINCE GAME 2.|RJ OUT 8 STRAIGHT.",
+   "fadeIn": true
+  },
+  {
+   "kind": "nd_catch",
+   "sign": "THE TAKE",
+   "chipL": "TOP 5 TWO-WAY",
+   "chipR": "DO WE AGREE?",
+   "sel": {
+    "chipL": 0.4,
+    "chipR": 1.4,
+    "cps": 55
+   },
+   "vo": "Still just nine and thirteen. My take: Scottie is a top five two way player right now. Do we agree? That's the take from the six.",
+   "dlg": "WE'RE 9-13. THE TAKE: TOP 5|TWO-WAY PLAYER. AGREE?",
+   "fadeOut": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "ESPN (AP, Dec 7 2026): Scottie Barnes scored 54 points, tying Fred VanVleet's Raptors franchise record (set in 2021); Raptors beat Charlotte 117-111.",
+   "source": "https://www.espn.com/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win"
+  },
+  {
+   "claim": "ESPN: Barnes set Raptors records with 23 field goals and 34 points in the paint; he went 7-for-10 at the line.",
+   "source": "https://www.espn.com/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win"
+  },
+  {
+   "claim": "ESPN: with 2.3 seconds left he made the first free throw and missed the second, settling at 54.",
+   "source": "https://www.espn.com/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win"
+  },
+  {
+   "claim": "ESPN: Kawhi Leonard has been out since the first two games of the season; RJ Barrett (right hamstring) out the past eight games.",
+   "source": "https://www.espn.com/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win"
+  },
+  {
+   "claim": "ESPN box score: Barnes 23-of-38 FG, 54 points; Raptors record now 9-13.",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937104"
+  },
+  {
+   "claim": "ESPN: a 55th point would have broken the 54-point record alone; with 2.3 seconds left (2.3 sec) he made 1 free throw and missed 1 (the second), so he was 1 free throw short, settling at 54. Barnes is a 2-time All-Star; Kawhi Leonard out since the first 2 games, RJ Barrett out the past 8 games (8 straight).",
+   "source": "https://www.espn.com/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win"
+  },
+  {
+   "claim": "ESPN: teammate Jamal Shead said of Barnes: 'If he's not the best two-way player in the league, he's up there.' (Our take that he is a top 5 two-way player is opinion, not a stat.) Franchise-record chase is 55 (the 5).",
+   "source": "https://www.espn.com/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win"
+  },
+  {
+   "claim": "Raptors are 9-13 (6-point win, 117-111; 'the 6' is Toronto nickname).",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937104"
+  }
+ ]
+}

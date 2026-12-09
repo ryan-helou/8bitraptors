@@ -3,7 +3,7 @@
  "name": "gn1207",
  "pace": "wolves",
  "record": "9-13",
- "caption": "W 117-111 vs HORNETS 🎮🏀 Final: we beat the Hornets by 6.\n\n• Scottie: 54 points, 7 rebounds, 7 assists\n• Their best: Reid, 24 points\n• We're 9-13. Next: at the Bucks, Thursday\n\nSIX’s take: Scottie with 54. Put some respect on his name.\n\nIs Scottie top 10 in the league right now? 👇\n\nGame Night #1",
+ "caption": "W 117-111 vs HORNETS \ud83c\udfae\ud83c\udfc0 Final: we beat the Hornets by 6.\n\n\u2022 Scottie: 54 points, tying the Raptors' franchise record (23-for-38), 7 rebounds, 7 assists\n\u2022 Their best: Reid, 24 points\n\u2022 We're 9-13. Next: at the Bucks, Thursday\n\nSIX\u2019s take: he tied the franchise record. Top 10 right now?\n\nIs Scottie top 10 in the league right now? \ud83d\udc47\n\nGame Night #1",
  "beats": [
   {
    "kind": "hot",
@@ -24,8 +24,8 @@
      "w": 0
     }
    ],
-   "vo": "Final: we beat the Hornets by six. Scottie had fifty-four.",
-   "dlg": "W 117-111 VS HORNETS.|SCOTTIE: 54 POINTS."
+   "vo": "Scottie Barnes tied the Raptors' franchise record with fifty-four. We win, one seventeen, one eleven.",
+   "dlg": "SCOTTIE: 54 POINTS.|TIES THE RAPTORS RECORD."
   },
   {
    "kind": "fire",
@@ -54,12 +54,12 @@
      "POINTS"
     ],
     [
-     "7 / 7",
-     "REB / AST"
+     "23 / 38",
+     "FG"
     ]
    ],
-   "vo": "Scottie: fifty-four points, seven rebounds, seven assists.",
-   "dlg": "SCOTTIE: 54 POINTS,|7 REBOUNDS, 7 ASSISTS."
+   "vo": "On twenty-three of thirty-eight shooting, with seven rebounds and seven assists.",
+   "dlg": "23-FOR-38 FROM THE FIELD.|7 REBOUNDS, 7 ASSISTS."
   },
   {
    "kind": "hot",
@@ -98,8 +98,8 @@
      "SCOTTIE"
     ]
    ],
-   "vo": "Scottie with fifty-four. Put some respect on his name. Is Scottie top ten in the league right now? Comment below. That's the take from the six.",
-   "dlg": "SCOTTIE WITH 54. PUT SOME RESPECT ON HIS NAME."
+   "vo": "He tied the franchise record on twenty-three of thirty-eight shooting. Is Scottie top ten in the league right now? Comment below. That's the take from the six.",
+   "dlg": "TIED THE FRANCHISE RECORD.|TOP 10 RIGHT NOW?"
   }
  ],
  "event": "401937104",
@@ -108,7 +108,8 @@
  "facts": [
   {
    "game": "401937104",
-   "score": "117-111"
+   "score": "117-111",
+   "x": ""
   },
   {
    "game": "401937104",
@@ -147,7 +148,7 @@
    "value": 1
   },
   {
-   "claim": "ESPN final 401937104: Raptors 117, Hornets 111 (win by 6); our record after: 9-13; Hornets record after: 5-16; free throws attempted Raptors 27, Hornets 38; our turnovers 18; our threes made 7; next game: Milwaukee Bucks Thu Dec 10 (away); streak: 1 straight wins (W1); biggest run: 13-0 (13, 0) by us in Q1 (Q1 4:08), from \"Scottie Barnes makes alley oop dunk (Collin Murray-Boyles assists)\" to \"Scottie Barnes makes 15-foot jumper (Jamison Battle assists)\"; Game Night episode #1; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 54 SCOTTIE",
+   "claim": "ESPN final 401937104: Raptors 117, Hornets 111 (win by 6); our record after: 9-13; Hornets record after: 5-16; free throws attempted Raptors 27, Hornets 38; our turnovers 18; our threes made 7; next game: Milwaukee Bucks Thu Dec 10 (away); streak: 1 straight wins (W1); biggest run: 13-0 (13, 0) by us in Q1 (Q1 4:08), from \"Scottie Barnes makes alley oop dunk (Collin Murray-Boyles assists)\" to \"Scottie Barnes makes 15-foot jumper (Jamison Battle assists)\"; Game Night episode #1; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 54 SCOTTIE; Barnes shot 23-38 from the field (23 of 38); plus-minus +22 (plus 22); Barnes tied the Raptors' franchise single-game record with 54 points (ESPN: Scottie Barnes ties Raptors' record with 54 points in win)",
    "source": "https://www.espn.com/nba/game/_/gameId/401937104"
   }
  ]
