@@ -1,0 +1,139 @@
+{
+ "team": "raptors",
+ "name": "gn1210",
+ "pace": "wolves",
+ "record": "10-13",
+ "caption": "W 130-119 at BUCKS 🎮🏀 Final: we beat the Bucks by 11.\n\n• Scottie: 27 points, 6 rebounds, 11 assists\n• Their best: Herro, 25 points\n• We're 10-13. Next: at the Thunder, Sunday\n\nSIX’s take: A win's a win. But the Bucks are 5-20. Let's not get carried away.\n\nStatement win or nothing win? 👇\n\nGame Night #1",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "W BY 11",
+   "rows": [
+    {
+     "logo": "l:TOR",
+     "name": "RAPTORS",
+     "sub": "10-13",
+     "val": "130",
+     "w": 1
+    },
+    {
+     "logo": "l:MIL",
+     "name": "BUCKS",
+     "sub": "5-20",
+     "val": "119",
+     "w": 0
+    }
+   ],
+   "vo": "Final: we beat the Bucks by eleven.",
+   "dlg": "W 130-119 AT BUCKS.|THE BUCKS ARE 5-20."
+  },
+  {
+   "kind": "fire",
+   "head": "SCOTTIE'S NIGHT",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "27",
+     "POINTS"
+    ],
+    [
+     "6 / 11",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Scottie: twenty-seven points, six rebounds, eleven assists.",
+   "dlg": "SCOTTIE: 27 POINTS,|6 REBOUNDS, 11 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:MIL",
+     "name": "HERRO",
+     "sub": "5 REB / 7 AST",
+     "val": "25",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Herro, with twenty-five points.",
+   "dlg": "THEIR BEST: HERRO,|25 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:TOR",
+   "rec": "10-13",
+   "ntxt": "NEXT:",
+   "nday": "THUNDER",
+   "vo": "That puts us at ten and thirteen, two straight wins. Next: the Thunder, Sunday.",
+   "dlg": "WE'RE 10-13. 2 STRAIGHT WINS.|NEXT: AT THUNDER SUN."
+  },
+  {
+   "kind": "fire",
+   "head": "SIX'S TAKE",
+   "key": "m:six",
+   "name": "SIX",
+   "badge": "FROM THE 6",
+   "lines": [
+    [
+     "5-20",
+     "BUCKS"
+    ]
+   ],
+   "vo": "A win's a win. But the Bucks are five and twenty. Let's not get carried away. Statement win or nothing win? Comment below. That's the take from the six.",
+   "dlg": "A WIN'S A WIN. BUT THE BUCKS ARE 5-20. LET'S NOT GET CARRIED AWAY."
+  }
+ ],
+ "event": "401937112",
+ "take": "bad_w",
+ "hashtags": "#NBA #Raptors #WeTheNorth #Basketball",
+ "facts": [
+  {
+   "game": "401937112",
+   "score": "130-119"
+  },
+  {
+   "game": "401937112",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 27
+  },
+  {
+   "game": "401937112",
+   "player": "4433134",
+   "stat": "REB",
+   "value": 6
+  },
+  {
+   "game": "401937112",
+   "player": "4433134",
+   "stat": "AST",
+   "value": 11
+  },
+  {
+   "game": "401937112",
+   "player": "4395725",
+   "stat": "PTS",
+   "value": 25
+  },
+  {
+   "game": "401937112",
+   "player": "4395725",
+   "stat": "REB",
+   "value": 5
+  },
+  {
+   "game": "401937112",
+   "player": "4395725",
+   "stat": "AST",
+   "value": 7
+  },
+  {
+   "claim": "ESPN final 401937112: Raptors 130, Bucks 119 (win by 11); our record after: 10-13; Bucks record after: 5-20; free throws attempted Raptors 24, Bucks 34; our turnovers 7; our threes made 16; next game: Oklahoma City Thunder Sun Dec 13 (away); streak: 2 straight wins (W2); Game Night episode #1; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 5-20 BUCKS",
+   "source": "https://www.espn.com/nba/game/_/gameId/401937112"
+  }
+ ]
+}

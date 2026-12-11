@@ -1,0 +1,154 @@
+{
+ "team": "warriors",
+ "name": "gn1210",
+ "pace": "wolves",
+ "record": "13-10",
+ "caption": "W 142-117 vs NUGGETS 🎮🏀 Final: we beat the Nuggets by 25. Not close.\n\n• Yaxel: 25 points, 9 rebounds, 8 assists\n• Their best: Jokic, 18 points\n• We're 13-10. Next: at the Cavaliers, Saturday\n\nOur take: 21 threes. That's the new us.\n\nWho's our best shooter? 👇\n\nGame Night #1",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "W BY 25",
+   "rows": [
+    {
+     "logo": "l:GSW",
+     "name": "WARRIORS",
+     "sub": "13-10",
+     "val": "142",
+     "w": 1
+    },
+    {
+     "logo": "l:DEN",
+     "name": "NUGGETS",
+     "sub": "12-10",
+     "val": "117",
+     "w": 0
+    }
+   ],
+   "vo": "Final: we beat the Nuggets by twenty-five. Not close. twenty-one threes.",
+   "dlg": "W 142-117 VS NUGGETS.|21 THREES."
+  },
+  {
+   "kind": "fire",
+   "head": "THE RUN",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "Q4",
+   "lines": [
+    [
+     "14-0",
+     "RUN"
+    ]
+   ],
+   "vo": "The difference: a fourteen-oh run by us in the fourth.",
+   "dlg": "THE DIFFERENCE: A 14-0|RUN BY US."
+  },
+  {
+   "kind": "fire",
+   "head": "YAXEL'S NIGHT",
+   "key": "p:5175737@GSW",
+   "name": "YAXEL",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "25",
+     "POINTS"
+    ],
+    [
+     "9 / 8",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Yaxel: twenty-five points, nine rebounds, eight assists.",
+   "dlg": "YAXEL: 25 POINTS,|9 REBOUNDS, 8 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:DEN",
+     "name": "JOKIC",
+     "sub": "4 REB / 7 AST",
+     "val": "18",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Jokic, with eighteen points.",
+   "dlg": "THEIR BEST: JOKIC,|18 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:GSW",
+   "rec": "13-10",
+   "ntxt": "NEXT:",
+   "nday": "CAVALIERS",
+   "vo": "That puts us at thirteen and ten, two straight wins. Next: the Cavaliers, Saturday.",
+   "dlg": "WE'RE 13-10. 2 STRAIGHT WINS.|NEXT: AT CAVALIERS SAT."
+  },
+  {
+   "kind": "fire",
+   "head": "OUR TAKE",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "THE TAKE",
+   "lines": [
+    [
+     "21",
+     "THREES"
+    ]
+   ],
+   "vo": "twenty-one threes. That's the new us. Who's our best shooter? Comment below.",
+   "dlg": "21 THREES. THAT'S THE NEW US.|WHO'S OUR BEST SHOOTER?"
+  }
+ ],
+ "event": "401937114",
+ "take": "threes",
+ "hashtags": "#NBA #Warriors #DubNation #Basketball",
+ "facts": [
+  {
+   "game": "401937114",
+   "score": "142-117"
+  },
+  {
+   "game": "401937114",
+   "player": "5175737",
+   "stat": "PTS",
+   "value": 25
+  },
+  {
+   "game": "401937114",
+   "player": "5175737",
+   "stat": "REB",
+   "value": 9
+  },
+  {
+   "game": "401937114",
+   "player": "5175737",
+   "stat": "AST",
+   "value": 8
+  },
+  {
+   "game": "401937114",
+   "player": "3112335",
+   "stat": "PTS",
+   "value": 18
+  },
+  {
+   "game": "401937114",
+   "player": "3112335",
+   "stat": "REB",
+   "value": 4
+  },
+  {
+   "game": "401937114",
+   "player": "3112335",
+   "stat": "AST",
+   "value": 7
+  },
+  {
+   "claim": "ESPN final 401937114: Warriors 142, Nuggets 117 (win by 25); our record after: 13-10; Nuggets record after: 12-10; free throws attempted Warriors 15, Nuggets 29; our turnovers 17; our threes made 21; next game: Cleveland Cavaliers Sat Dec 12 (away); streak: 2 straight wins (W2); biggest run: 14-0 (14, 0) by us in Q4 (Q4 5:08), from \"Al Horford makes 23-foot three point jumper (Gui Santos assists)\" to \"Al Horford makes 26-foot three point jumper (Brandon Williams assists)\"; Game Night episode #1; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 21 THREES",
+   "source": "https://www.espn.com/nba/game/_/gameId/401937114"
+  }
+ ]
+}
