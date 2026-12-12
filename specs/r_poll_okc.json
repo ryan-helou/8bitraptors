@@ -1,0 +1,135 @@
+{
+ "team": "raptors",
+ "name": "poll_okc",
+ "l1": "10-13 AT OKC. WHO CARRIES US?",
+ "q": "WHO BEATS OKC SUNDAY?",
+ "boxA": "SUNDAY AT OKC",
+ "boxB": "THIS SEASON",
+ "rest": "",
+ "caption": "WHO BEATS OKC SUNDAY? \ud83c\udfae\ud83c\udfc0 We're 10-13 and Sunday we're at the Thunder (12-12). One of these three has to carry us.\n\n1\ufe0f\u20e3 Scottie Barnes: 29.0 points a game\n2\ufe0f\u20e3 RJ Barrett: 20.9 points a game, our second scorer\n3\ufe0f\u20e3 Immanuel Quickley: 7.4 assists a game, and he shoots 34.7% from three\n\nWho wins it Sunday? Comment 1, 2 or 3 \ud83d\udc47",
+ "cands": [
+  {
+   "id": "4433134",
+   "name": "SCOTTIE",
+   "full": "SCOTTIE BARNES",
+   "jersey": "4",
+   "type": "STAR",
+   "season": "2026-27",
+   "stats": [
+    [
+     "29.0",
+     "PPG"
+    ],
+    [
+     "6.6",
+     "RPG"
+    ],
+    [
+     "5.6",
+     "APG"
+    ]
+   ],
+   "team": "TOR"
+  },
+  {
+   "id": "4395625",
+   "name": "RJ",
+   "full": "RJ BARRETT",
+   "jersey": "9",
+   "type": "WING",
+   "season": "2026-27",
+   "stats": [
+    [
+     "20.9",
+     "PPG"
+    ],
+    [
+     "6.4",
+     "RPG"
+    ],
+    [
+     "4.3",
+     "APG"
+    ]
+   ],
+   "team": "TOR"
+  },
+  {
+   "id": "4395724",
+   "name": "IQ",
+   "full": "IMMANUEL QUICKLEY",
+   "jersey": "5",
+   "type": "PLAYMAKER",
+   "season": "2026-27",
+   "stats": [
+    [
+     "7.4",
+     "APG"
+    ],
+    [
+     "17.2",
+     "PPG"
+    ],
+    [
+     "34.7",
+     "3P%"
+    ]
+   ],
+   "team": "TOR"
+  }
+ ],
+ "facts": [
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 29.0
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "REB",
+   "value": 6.6
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "AST",
+   "value": 5.6
+  },
+  {
+   "player": "4395625",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 20.9
+  },
+  {
+   "player": "4395625",
+   "season": "2026-27",
+   "stat": "REB",
+   "value": 6.4
+  },
+  {
+   "player": "4395625",
+   "season": "2026-27",
+   "stat": "AST",
+   "value": 4.3
+  },
+  {
+   "player": "4395724",
+   "season": "2026-27",
+   "stat": "AST",
+   "value": 7.4
+  },
+  {
+   "player": "4395724",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 17.2
+  },
+  {
+   "claim": "Thunder 12-12 (ESPN team record); Raptors 10-13; Raptors at Thunder Sun Dec 13; jerseys Barnes #4, Barrett #9, Quickley #5; Quickley 34.7 3P%; 1, 2 or 3 poll options",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4395724/stats"
+  }
+ ]
+}

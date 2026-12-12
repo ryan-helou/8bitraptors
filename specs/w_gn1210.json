@@ -3,11 +3,11 @@
  "name": "gn1210",
  "pace": "wolves",
  "record": "13-10",
- "caption": "W 142-117 vs NUGGETS 🎮🏀 Final: we beat the Nuggets by 25. Not close.\n\n• Yaxel: 25 points, 9 rebounds, 8 assists\n• Their best: Jokic, 18 points\n• We're 13-10. Next: at the Cavaliers, Saturday\n\nOur take: 21 threes. That's the new us.\n\nWho's our best shooter? 👇\n\nGame Night #1",
+ "caption": "W 142-117 vs NUGGETS \ud83c\udfae\ud83c\udfc0 Final: we beat the Nuggets by 25. Not close.\n\n\u2022 Yaxel: 25 points, 9 rebounds, 8 assists\n\u2022 Their best: Jokic, 18 points\n\u2022 We're 13-10. Next: at the Cavaliers, Saturday\n\n\u2022 Curry: 23 points, 6 threes\n\nOur take: 21 threes, and Yaxel scored 25 with none.\n\nBest shooter: Curry, Podz or Horford? \ud83d\udc47\n\nGame Night #1",
  "beats": [
   {
    "kind": "hot",
-   "head": "W BY 25",
+   "head": "21 THREES. W BY 25",
    "rows": [
     {
      "logo": "l:GSW",
@@ -24,8 +24,8 @@
      "w": 0
     }
    ],
-   "vo": "Final: we beat the Nuggets by twenty-five. Not close. twenty-one threes.",
-   "dlg": "W 142-117 VS NUGGETS.|21 THREES."
+   "vo": "Final: we beat the Nuggets by twenty-five. Twenty-one threes.",
+   "dlg": "W 142-117 VS NUGGETS.|21 THREES. 14-0 Q4 RUN."
   },
   {
    "kind": "fire",
@@ -39,8 +39,8 @@
      "RUN"
     ]
    ],
-   "vo": "The difference: a fourteen-oh run by us in the fourth.",
-   "dlg": "THE DIFFERENCE: A 14-0|RUN BY US."
+   "vo": "A fourteen-oh run in the fourth made it twenty-five.",
+   "dlg": "A 14-0 Q4 RUN|MADE IT 25."
   },
   {
    "kind": "fire",
@@ -60,6 +60,25 @@
    ],
    "vo": "Yaxel: twenty-five points, nine rebounds, eight assists.",
    "dlg": "YAXEL: 25 POINTS,|9 REBOUNDS, 8 ASSISTS."
+  },
+  {
+   "kind": "fire",
+   "head": "CURRY'S NIGHT",
+   "key": "p:3975@GSW",
+   "name": "CURRY",
+   "badge": "SIX THREES",
+   "lines": [
+    [
+     "23",
+     "POINTS"
+    ],
+    [
+     "6",
+     "THREES"
+    ]
+   ],
+   "vo": "Curry: twenty-three points, six threes.",
+   "dlg": "CURRY: 23 POINTS,|6 THREES."
   },
   {
    "kind": "hot",
@@ -98,14 +117,20 @@
      "THREES"
     ]
    ],
-   "vo": "twenty-one threes. That's the new us. Who's our best shooter? Comment below.",
-   "dlg": "21 THREES. THAT'S THE NEW US.|WHO'S OUR BEST SHOOTER?"
+   "vo": "Twenty-one threes, and Yaxel scored twenty-five with none. Who's our best shooter: Curry, Podz, or Horford? Comment below.",
+   "dlg": "21 THREES. YAXEL HAD 25 WITH NONE.|BEST SHOOTER: CURRY, PODZ OR HORFORD?"
   }
  ],
  "event": "401937114",
  "take": "threes",
  "hashtags": "#NBA #Warriors #DubNation #Basketball",
  "facts": [
+  {
+   "game": "401937114",
+   "player": "3975",
+   "stat": "PTS",
+   "value": 23
+  },
   {
    "game": "401937114",
    "score": "142-117"
@@ -149,6 +174,10 @@
   {
    "claim": "ESPN final 401937114: Warriors 142, Nuggets 117 (win by 25); our record after: 13-10; Nuggets record after: 12-10; free throws attempted Warriors 15, Nuggets 29; our turnovers 17; our threes made 21; next game: Cleveland Cavaliers Sat Dec 12 (away); streak: 2 straight wins (W2); biggest run: 14-0 (14, 0) by us in Q4 (Q4 5:08), from \"Al Horford makes 23-foot three point jumper (Gui Santos assists)\" to \"Al Horford makes 26-foot three point jumper (Brandon Williams assists)\"; Game Night episode #1; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 21 THREES",
    "source": "https://www.espn.com/nba/game/_/gameId/401937114"
+  },
+  {
+   "claim": "ESPN box 401937114: Curry 23 points, 3PT 6-12; Yaxel 25 points, 3PT 0-2; Horford 3PT 4-6; Podziemski 23 points 3-3 from three; 21 threes made; 6 threes; 23; 25; 0",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937114"
   }
  ]
 }

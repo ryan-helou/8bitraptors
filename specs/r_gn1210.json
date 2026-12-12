@@ -3,11 +3,11 @@
  "name": "gn1210",
  "pace": "wolves",
  "record": "10-13",
- "caption": "W 130-119 at BUCKS 🎮🏀 Final: we beat the Bucks by 11.\n\n• Scottie: 27 points, 6 rebounds, 11 assists\n• Their best: Herro, 25 points\n• We're 10-13. Next: at the Thunder, Sunday\n\nSIX’s take: A win's a win. But the Bucks are 5-20. Let's not get carried away.\n\nStatement win or nothing win? 👇\n\nGame Night #1",
+ "caption": "W 130-119 at BUCKS \ud83c\udfae\ud83c\udfc0 Final: we beat the Bucks by 11.\n\n\u2022 Scottie: 27 points, 6 rebounds, 11 assists\n\u2022 Their best: Herro, 25 points\n\u2022 We're 10-13. Next: at the Thunder, Sunday\n\nSIX\u2019s take: A win's a win. But the Bucks are 5-20. Let's not get carried away.\n\nStatement win or nothing win? \ud83d\udc47\n\nGame Night #1",
  "beats": [
   {
    "kind": "hot",
-   "head": "W BY 11",
+   "head": "BUCKS ARE 5-20",
    "rows": [
     {
      "logo": "l:TOR",
@@ -24,8 +24,8 @@
      "w": 0
     }
    ],
-   "vo": "Final: we beat the Bucks by eleven.",
-   "dlg": "W 130-119 AT BUCKS.|THE BUCKS ARE 5-20."
+   "vo": "Final: we beat the Bucks by eleven. The Bucks are five and twenty. Statement win, or nothing win?",
+   "dlg": "W 130-119 AT BUCKS.|STATEMENT WIN OR NOTHING WIN?"
   },
   {
    "kind": "fire",
