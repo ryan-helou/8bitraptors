@@ -1,0 +1,154 @@
+{
+ "team": "warriors",
+ "name": "gn1212",
+ "pace": "wolves",
+ "record": "14-10",
+ "caption": "W 116-106 at CAVALIERS 🎮🏀 Final: we beat the Cavaliers by 10.\n\n• Yaxel: 27 points, 7 rebounds, 9 assists\n• Their best: Mitchell, 38 points\n• We're 14-10. Next: at the Grizzlies, Monday\n\nOur take: 3 straight. Don't wake me up.\n\nHow long does this run go? 👇\n\nGame Night #1",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "W BY 10",
+   "rows": [
+    {
+     "logo": "l:GSW",
+     "name": "WARRIORS",
+     "sub": "14-10",
+     "val": "116",
+     "w": 1
+    },
+    {
+     "logo": "l:CLE",
+     "name": "CAVALIERS",
+     "sub": "10-15",
+     "val": "106",
+     "w": 0
+    }
+   ],
+   "vo": "Final: we beat the Cavaliers by ten.",
+   "dlg": "W 116-106 AT CAVALIERS.|3 STRAIGHT WINS."
+  },
+  {
+   "kind": "fire",
+   "head": "THE RUN",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "Q2",
+   "lines": [
+    [
+     "10-0",
+     "RUN"
+    ]
+   ],
+   "vo": "The difference: a ten-oh run by us in the second quarter.",
+   "dlg": "THE DIFFERENCE: A 10-0|RUN BY US."
+  },
+  {
+   "kind": "fire",
+   "head": "YAXEL'S NIGHT",
+   "key": "p:5175737@GSW",
+   "name": "YAXEL",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "27",
+     "POINTS"
+    ],
+    [
+     "7 / 9",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Yaxel: twenty-seven points, seven rebounds, nine assists.",
+   "dlg": "YAXEL: 27 POINTS,|7 REBOUNDS, 9 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:CLE",
+     "name": "MITCHELL",
+     "sub": "4 REB / 4 AST",
+     "val": "38",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Mitchell, with thirty-eight points.",
+   "dlg": "THEIR BEST: MITCHELL,|38 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:GSW",
+   "rec": "14-10",
+   "ntxt": "NEXT:",
+   "nday": "GRIZZLIES",
+   "vo": "That puts us at fourteen and ten, three straight wins. Next: the Grizzlies, Monday.",
+   "dlg": "WE'RE 14-10. 3 STRAIGHT WINS.|NEXT: AT GRIZZLIES MON."
+  },
+  {
+   "kind": "fire",
+   "head": "OUR TAKE",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "THE TAKE",
+   "lines": [
+    [
+     "W3",
+     "STREAK"
+    ]
+   ],
+   "vo": "three straight. Don't wake me up. How long does this run go? Comment below.",
+   "dlg": "3 STRAIGHT. DON'T WAKE ME UP.|HOW LONG DOES THIS RUN GO?"
+  }
+ ],
+ "event": "401910093",
+ "take": "streak_w",
+ "hashtags": "#NBA #Warriors #DubNation #Basketball",
+ "facts": [
+  {
+   "game": "401910093",
+   "score": "116-106"
+  },
+  {
+   "game": "401910093",
+   "player": "5175737",
+   "stat": "PTS",
+   "value": 27
+  },
+  {
+   "game": "401910093",
+   "player": "5175737",
+   "stat": "REB",
+   "value": 7
+  },
+  {
+   "game": "401910093",
+   "player": "5175737",
+   "stat": "AST",
+   "value": 9
+  },
+  {
+   "game": "401910093",
+   "player": "3908809",
+   "stat": "PTS",
+   "value": 38
+  },
+  {
+   "game": "401910093",
+   "player": "3908809",
+   "stat": "REB",
+   "value": 4
+  },
+  {
+   "game": "401910093",
+   "player": "3908809",
+   "stat": "AST",
+   "value": 4
+  },
+  {
+   "claim": "ESPN final 401910093: Warriors 116, Cavaliers 106 (win by 10); our record after: 14-10; Cavaliers record after: 10-15; free throws attempted Warriors 26, Cavaliers 22; our turnovers 20; our threes made 15; next game: Memphis Grizzlies Mon Dec 14 (away); streak: 3 straight wins (W3); biggest run: 10-0 (10, 0) by us in Q2 (Q2 7:39), from \"Brandin Podziemski makes 6-foot driving floating jump shot\" to \"Brandin Podziemski makes 23-foot running jump shot (Yaxel Lendeborg assists)\"; Game Night episode #1; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat W3 STREAK",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910093"
+  }
+ ]
+}
