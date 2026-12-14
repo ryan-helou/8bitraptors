@@ -1,0 +1,154 @@
+{
+ "team": "raptors",
+ "name": "gn1213",
+ "pace": "wolves",
+ "record": "10-14",
+ "caption": "L 110-116 at THUNDER 🎮🏀 Final: the Thunder beat us by 6.\n\n• Scottie: 24 points, 14 rebounds, 6 assists\n• Their best: Gilgeous-Alexander, 32 points\n• We're 10-14. Next: at the Hornets, Monday\n\nSIX’s take: One bad night. Next game we go again.\n\nWhat needs to change? 👇\n\nGame Night #2",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "L BY 6",
+   "rows": [
+    {
+     "logo": "l:TOR",
+     "name": "RAPTORS",
+     "sub": "10-14",
+     "val": "110",
+     "w": 0
+    },
+    {
+     "logo": "l:OKC",
+     "name": "THUNDER",
+     "sub": "13-12",
+     "val": "116",
+     "w": 1
+    }
+   ],
+   "vo": "Final: the Thunder beat us by six.",
+   "dlg": "L 110-116 AT THUNDER.|WE'RE 10-14."
+  },
+  {
+   "kind": "fire",
+   "head": "SO CLOSE",
+   "key": "l:TOR",
+   "name": "US",
+   "badge": "Q4 1:53",
+   "lines": [
+    [
+     "-5",
+     "1:53 LEFT"
+    ]
+   ],
+   "vo": "And we got within five with one fifty-three left. Couldn't finish it.",
+   "dlg": "WE GOT WITHIN 5,|1:53 LEFT. COULDN'T FINISH."
+  },
+  {
+   "kind": "fire",
+   "head": "SCOTTIE'S NIGHT",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "24",
+     "POINTS"
+    ],
+    [
+     "14 / 6",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Scottie: twenty-four points, fourteen rebounds, six assists.",
+   "dlg": "SCOTTIE: 24 POINTS,|14 REBOUNDS, 6 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:OKC",
+     "name": "GILGEOUS-ALEXANDER",
+     "sub": "1 REB / 4 AST",
+     "val": "32",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Gilgeous-Alexander, with thirty-two points.",
+   "dlg": "THEIR BEST: GILGEOUS-ALEXANDER,|32 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:TOR",
+   "rec": "10-14",
+   "ntxt": "NEXT:",
+   "nday": "HORNETS",
+   "vo": "That puts us at ten and fourteen. Next: the Hornets, Monday.",
+   "dlg": "WE'RE 10-14.|NEXT: AT HORNETS MON."
+  },
+  {
+   "kind": "fire",
+   "head": "SIX'S TAKE",
+   "key": "m:six",
+   "name": "SIX",
+   "badge": "FROM THE 6",
+   "lines": [
+    [
+     "10-14",
+     "RECORD"
+    ]
+   ],
+   "vo": "One bad night. Next game we go again. What needs to change? Comment below. That's the take from the six.",
+   "dlg": "ONE BAD NIGHT. NEXT GAME WE GO AGAIN.|WHAT NEEDS TO CHANGE?"
+  }
+ ],
+ "event": "401910099",
+ "take": "l",
+ "hashtags": "#NBA #Raptors #WeTheNorth #Basketball",
+ "facts": [
+  {
+   "game": "401910099",
+   "score": "116-110"
+  },
+  {
+   "game": "401910099",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 24
+  },
+  {
+   "game": "401910099",
+   "player": "4433134",
+   "stat": "REB",
+   "value": 14
+  },
+  {
+   "game": "401910099",
+   "player": "4433134",
+   "stat": "AST",
+   "value": 6
+  },
+  {
+   "game": "401910099",
+   "player": "4278073",
+   "stat": "PTS",
+   "value": 32
+  },
+  {
+   "game": "401910099",
+   "player": "4278073",
+   "stat": "REB",
+   "value": 1
+  },
+  {
+   "game": "401910099",
+   "player": "4278073",
+   "stat": "AST",
+   "value": 4
+  },
+  {
+   "claim": "ESPN final 401910099: Raptors 110, Thunder 116 (loss by 6); our record after: 10-14; Thunder record after: 13-12; free throws attempted Raptors 31, Thunder 39; our turnovers 12; our threes made 9; next game: Charlotte Hornets Mon Dec 14 (away); streak: 1 straight losses (L1); closest late: Aday Mara makes free throw 1 of 2 (Q4 1:53), down 5; Game Night episode #2; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 10-14 RECORD",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910099"
+  }
+ ]
+}
