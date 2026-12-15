@@ -1,0 +1,154 @@
+{
+ "team": "warriors",
+ "name": "gn1214",
+ "pace": "wolves",
+ "record": "14-11",
+ "caption": "L 129-135 at GRIZZLIES 🎮🏀 Final: the Grizzlies beat us by 6.\n\n• Steph: 40 points, 4 rebounds, 3 assists\n• Their best: Coward, 44 points\n• We're 14-11. Next: at the Pacers, Wednesday\n\nOur take: Steph drops 40 and we still lose? Somebody help the man.\n\nWho's Steph's sidekick? 👇\n\nGame Night #2",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "L BY 6",
+   "rows": [
+    {
+     "logo": "l:GSW",
+     "name": "WARRIORS",
+     "sub": "14-11",
+     "val": "129",
+     "w": 0
+    },
+    {
+     "logo": "l:MEM",
+     "name": "GRIZZLIES",
+     "sub": "18-9",
+     "val": "135",
+     "w": 1
+    }
+   ],
+   "vo": "Final: the Grizzlies beat us by six. Steph had forty.",
+   "dlg": "L 129-135 AT GRIZZLIES.|STEPH: 40 POINTS."
+  },
+  {
+   "kind": "fire",
+   "head": "SO CLOSE",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "Q4 9.0s",
+   "lines": [
+    [
+     "-4",
+     "9.0 LEFT"
+    ]
+   ],
+   "vo": "And we got within four with nine point zero left. Couldn't finish it.",
+   "dlg": "WE GOT WITHIN 4,|9.0 LEFT. COULDN'T FINISH."
+  },
+  {
+   "kind": "fire",
+   "head": "STEPH'S NIGHT",
+   "key": "p:3975@GSW",
+   "name": "STEPH",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "40",
+     "POINTS"
+    ],
+    [
+     "4 / 3",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Steph: forty points, four rebounds, three assists.",
+   "dlg": "STEPH: 40 POINTS,|4 REBOUNDS, 3 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:MEM",
+     "name": "COWARD",
+     "sub": "6 REB / 6 AST",
+     "val": "44",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Coward, with forty-four points.",
+   "dlg": "THEIR BEST: COWARD,|44 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:GSW",
+   "rec": "14-11",
+   "ntxt": "NEXT:",
+   "nday": "PACERS",
+   "vo": "That puts us at fourteen and eleven. Next: the Pacers, Wednesday.",
+   "dlg": "WE'RE 14-11.|NEXT: AT PACERS WED."
+  },
+  {
+   "kind": "fire",
+   "head": "OUR TAKE",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "THE TAKE",
+   "lines": [
+    [
+     "40",
+     "STEPH"
+    ]
+   ],
+   "vo": "Steph drops forty and we still lose? Somebody help the man. Who's Steph's sidekick? Comment below.",
+   "dlg": "STEPH DROPS 40 AND WE STILL LOSE? SOMEBODY HELP THE MAN."
+  }
+ ],
+ "event": "401910110",
+ "take": "star_l",
+ "hashtags": "#NBA #Warriors #DubNation #Basketball",
+ "facts": [
+  {
+   "game": "401910110",
+   "score": "135-129"
+  },
+  {
+   "game": "401910110",
+   "player": "3975",
+   "stat": "PTS",
+   "value": 40
+  },
+  {
+   "game": "401910110",
+   "player": "3975",
+   "stat": "REB",
+   "value": 4
+  },
+  {
+   "game": "401910110",
+   "player": "3975",
+   "stat": "AST",
+   "value": 3
+  },
+  {
+   "game": "401910110",
+   "player": "4903027",
+   "stat": "PTS",
+   "value": 44
+  },
+  {
+   "game": "401910110",
+   "player": "4903027",
+   "stat": "REB",
+   "value": 6
+  },
+  {
+   "game": "401910110",
+   "player": "4903027",
+   "stat": "AST",
+   "value": 6
+  },
+  {
+   "claim": "ESPN final 401910110: Warriors 129, Grizzlies 135 (loss by 6); our record after: 14-11; Grizzlies record after: 18-9; free throws attempted Warriors 26, Grizzlies 31; our turnovers 17; our threes made 21; next game: Indiana Pacers Wed Dec 16 (away); streak: 1 straight losses (L1); closest late: De'Anthony Melton makes 25-foot running pullup jump shot (Q4 9.0s), down 4; Game Night episode #2; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 40 STEPH",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910110"
+  }
+ ]
+}

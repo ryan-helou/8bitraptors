@@ -1,0 +1,139 @@
+{
+ "team": "raptors",
+ "name": "gn1214",
+ "pace": "wolves",
+ "record": "10-15",
+ "caption": "L 99-110 at HORNETS 🎮🏀 Final: the Hornets beat us by 11.\n\n• Scottie: 29 points, 6 rebounds, 6 assists\n• Their best: Miller, 23 points\n• We're 10-15. Next: vs the Spurs, Wednesday\n\nSIX’s take: One bad night. Next game we go again.\n\nWhat needs to change? 👇\n\nGame Night #3",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "L BY 11",
+   "rows": [
+    {
+     "logo": "l:TOR",
+     "name": "RAPTORS",
+     "sub": "10-15",
+     "val": "99",
+     "w": 0
+    },
+    {
+     "logo": "l:CHA",
+     "name": "HORNETS",
+     "sub": "7-17",
+     "val": "110",
+     "w": 1
+    }
+   ],
+   "vo": "Final: the Hornets beat us by eleven.",
+   "dlg": "L 99-110 AT HORNETS.|WE'RE 10-15."
+  },
+  {
+   "kind": "fire",
+   "head": "SCOTTIE'S NIGHT",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "29",
+     "POINTS"
+    ],
+    [
+     "6 / 6",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Scottie: twenty-nine points, six rebounds, six assists.",
+   "dlg": "SCOTTIE: 29 POINTS,|6 REBOUNDS, 6 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:CHA",
+     "name": "MILLER",
+     "sub": "4 REB / 4 AST",
+     "val": "23",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Miller, with twenty-three points.",
+   "dlg": "THEIR BEST: MILLER,|23 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:TOR",
+   "rec": "10-15",
+   "ntxt": "NEXT:",
+   "nday": "SPURS",
+   "vo": "That puts us at ten and fifteen, two straight losses. Next: the Spurs, Wednesday.",
+   "dlg": "WE'RE 10-15. 2 STRAIGHT LOSSES.|NEXT: VS SPURS WED."
+  },
+  {
+   "kind": "fire",
+   "head": "SIX'S TAKE",
+   "key": "m:six",
+   "name": "SIX",
+   "badge": "FROM THE 6",
+   "lines": [
+    [
+     "10-15",
+     "RECORD"
+    ]
+   ],
+   "vo": "One bad night. Next game we go again. What needs to change? Comment below. That's the take from the six.",
+   "dlg": "ONE BAD NIGHT. NEXT GAME WE GO AGAIN.|WHAT NEEDS TO CHANGE?"
+  }
+ ],
+ "event": "401910104",
+ "take": "l",
+ "hashtags": "#NBA #Raptors #WeTheNorth #Basketball",
+ "facts": [
+  {
+   "game": "401910104",
+   "score": "110-99"
+  },
+  {
+   "game": "401910104",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 29
+  },
+  {
+   "game": "401910104",
+   "player": "4433134",
+   "stat": "REB",
+   "value": 6
+  },
+  {
+   "game": "401910104",
+   "player": "4433134",
+   "stat": "AST",
+   "value": 6
+  },
+  {
+   "game": "401910104",
+   "player": "4433287",
+   "stat": "PTS",
+   "value": 23
+  },
+  {
+   "game": "401910104",
+   "player": "4433287",
+   "stat": "REB",
+   "value": 4
+  },
+  {
+   "game": "401910104",
+   "player": "4433287",
+   "stat": "AST",
+   "value": 4
+  },
+  {
+   "claim": "ESPN final 401910104: Raptors 99, Hornets 110 (loss by 11); our record after: 10-15; Hornets record after: 7-17; free throws attempted Raptors 37, Hornets 20; our turnovers 11; our threes made 8; next game: San Antonio Spurs Wed Dec 16 (home); streak: 2 straight losses (L2); Game Night episode #3; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 10-15 RECORD",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910104"
+  }
+ ]
+}
