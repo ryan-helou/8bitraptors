@@ -1,0 +1,150 @@
+{
+ "team": "raptors",
+ "name": "pre1216",
+ "pace": "wolves",
+ "record": "10-15",
+ "caption": "WEMBY: 32.2. SCOTTIE: 28.7. TONIGHT \ud83c\udfae\ud83c\udfc0 The Spurs are 21-5. We're 10-15.\n\n\u2022 Wemby: 32.2 PPG, 12.4 RPG, 3.7 blocks\n\u2022 Scottie: 28.7 PPG, 5.7 APG\n\u2022 Last time in San Antonio: we lost 120-109\n\nSIX's take: Scottie needs 30 to steal this one. Does he get there? \ud83d\udc47",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "21-5 VS 10-15",
+   "key": "p:5104157@SA",
+   "name": "WEMBY",
+   "badge": "21-5 SPURS",
+   "lines": [
+    [
+     "32.2",
+     "PPG"
+    ],
+    [
+     "12.4",
+     "REB"
+    ]
+   ],
+   "vo": "The Spurs are twenty-one and five. We are ten and fifteen. Their big man scores thirty-two point two a night. Tonight, in Toronto.",
+   "dlg": "SPURS 21-5. US 10-15.|HIS 32.2 A NIGHT. TONIGHT."
+  },
+  {
+   "kind": "hot",
+   "head": "WEMBY VS SCOTTIE",
+   "rows": [
+    {
+     "logo": "l:SA",
+     "name": "WEMBY",
+     "sub": "PTS A GAME",
+     "val": "32.2",
+     "w": 1
+    },
+    {
+     "logo": "l:TOR",
+     "name": "SCOTTIE",
+     "sub": "PTS A GAME",
+     "val": "28.7",
+     "w": 0
+    }
+   ],
+   "vo": "That big man also blocks three point seven shots a game. Scottie scores twenty-eight point seven.",
+   "dlg": "WEMBY: 32.2 AND 3.7 BLOCKS.|SCOTTIE: 28.7 PER GAME."
+  },
+  {
+   "kind": "hot",
+   "head": "LAST TIME IN SA",
+   "rows": [
+    {
+     "logo": "l:SA",
+     "name": "SPURS",
+     "sub": "21-5",
+     "val": "120",
+     "w": 1
+    },
+    {
+     "logo": "l:TOR",
+     "name": "RAPTORS",
+     "sub": "10-15",
+     "val": "109",
+     "w": 0
+    }
+   ],
+   "vo": "Last time in San Antonio, we lost one twenty to one oh nine. The Spurs are twenty-one and five.",
+   "dlg": "LAST TIME IN SA: L 109-120.|SPURS ARE 21-5."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:TOR",
+   "rec": "10-15",
+   "ntxt": "TONIGHT:",
+   "nday": "SPURS",
+   "vo": "We're ten and fifteen. Tonight: the Spurs.",
+   "dlg": "WE'RE 10-15.|TONIGHT: VS SPURS."
+  },
+  {
+   "kind": "fire",
+   "head": "SIX'S TAKE",
+   "key": "m:six",
+   "name": "SIX",
+   "badge": "FROM THE 6",
+   "lines": [
+    [
+     "30",
+     "SCOTTIE NEEDS"
+    ]
+   ],
+   "vo": "So, does Scottie hit thirty tonight? Comment below. That's the take from the six.",
+   "dlg": "DOES SCOTTIE HIT 30 TONIGHT?|COMMENT BELOW."
+  }
+ ],
+ "hashtags": "#NBA #Raptors #WeTheNorth #Wemby",
+ "facts": [
+  {
+   "player": "5104157",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 32.2
+  },
+  {
+   "player": "5104157",
+   "season": "2026-27",
+   "stat": "REB",
+   "value": 12.4
+  },
+  {
+   "player": "5104157",
+   "season": "2026-27",
+   "stat": "BLK",
+   "value": 3.7
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 28.7
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "AST",
+   "value": 5.7
+  },
+  {
+   "game": "401910088",
+   "score": "120-109"
+  },
+  {
+   "claim": "Spurs 21-5, Raptors 10-15 as of Dec 15 2026",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/24"
+  },
+  {
+   "claim": "Spurs at Raptors Wednesday Dec 16 2026, 7:30 PM ET tip-off",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/28/schedule"
+  },
+  {
+   "claim": "30 is SIX's opinion threshold, not a stat; row flags 0/1 are colours only",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/28/schedule"
+  },
+  {
+   "claim": "SIX is our original pixel fan character; the 6 = Toronto (6)",
+   "source": "https://en.wikipedia.org/wiki/Toronto"
+  }
+ ]
+}

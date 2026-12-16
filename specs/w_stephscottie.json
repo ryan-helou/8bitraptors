@@ -1,0 +1,169 @@
+{
+ "team": "warriors",
+ "name": "stephscottie",
+ "pace": "wolves",
+ "record": "14-11",
+ "caption": "STEPH VS SCOTTIE: Friday they meet in Toronto \ud83c\udfae\ud83c\udfc0\n\n\u2022 Steph: 29.4 PPG, 48.9% from three, 14 games\n\u2022 Scottie: 28.7 PPG, 28.6% from three, 19 games\n\u2022 Warriors 14-11, Raptors 10-15\n\nOur take: Steph, and it's not close: 48.9% from three against 28.6%. Disagree? \ud83d\udc47",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "STEPH VS SCOTTIE",
+   "key": "p:3975@GSW",
+   "name": "STEPH",
+   "badge": "FROM THREE",
+   "lines": [
+    [
+     "48.9%",
+     "STEPH"
+    ],
+    [
+     "28.6%",
+     "SCOTTIE"
+    ]
+   ],
+   "vo": "Stef shoots forty-nine percent from three. Scotty shoots twenty-eight point six. They meet Friday in Toronto.",
+   "dlg": "48.9% VS 28.6% FROM 3.|THEY MEET FRIDAY."
+  },
+  {
+   "kind": "hot",
+   "head": "STEPH VS SCOTTIE",
+   "rows": [
+    {
+     "logo": "l:GS",
+     "name": "STEPH",
+     "sub": "PTS A GAME",
+     "val": "29.4",
+     "w": 1
+    },
+    {
+     "logo": "l:TOR",
+     "name": "SCOTTIE",
+     "sub": "PTS A GAME",
+     "val": "28.7",
+     "w": 0
+    }
+   ],
+   "vo": "Look at the scoring. Stef, twenty-nine point four a night. Scotty, twenty-eight point seven.",
+   "dlg": "STEPH 29.4. SCOTTIE 28.7."
+  },
+  {
+   "kind": "fire",
+   "head": "SCOTTIE FROM THREE",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "19 GAMES",
+   "lines": [
+    [
+     "28.6%",
+     "FROM 3"
+    ],
+    [
+     "50.8%",
+     "FG"
+    ]
+   ],
+   "vo": "Stef has played fourteen games. Scotty has played nineteen. And Stef still scores more.",
+   "dlg": "STEPH: 14 GAMES.|SCOTTIE: 19 GAMES."
+  },
+  {
+   "kind": "hot",
+   "head": "THE TEAMS",
+   "rows": [
+    {
+     "logo": "l:GS",
+     "name": "WARRIORS",
+     "sub": "RECORD",
+     "val": "14-11",
+     "w": 1
+    },
+    {
+     "logo": "l:TOR",
+     "name": "RAPTORS",
+     "sub": "RECORD",
+     "val": "10-15",
+     "w": 0
+    }
+   ],
+   "vo": "We are fourteen and eleven. The Raptors are ten and fifteen.",
+   "dlg": "WARRIORS 14-11.|RAPTORS 10-15."
+  },
+  {
+   "kind": "fire",
+   "head": "OUR TAKE",
+   "key": "p:3975@GSW",
+   "name": "STEPH",
+   "badge": "THE PICK",
+   "lines": [
+    [
+     "48.9%",
+     "VS 28.6%"
+    ]
+   ],
+   "vo": "Stef, and it's not close. Forty-nine percent from three, against twenty-eight point six. Disagree? Comment below.",
+   "dlg": "STEPH. IT'S NOT CLOSE.|DISAGREE? COMMENT BELOW."
+  }
+ ],
+ "hashtags": "#Warriors #DubNation #StephCurry #NBA",
+ "facts": [
+  {
+   "player": "3975",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 29.4
+  },
+  {
+   "player": "3975",
+   "season": "2026-27",
+   "stat": "3P%",
+   "value": 48.9
+  },
+  {
+   "player": "3975",
+   "season": "2026-27",
+   "stat": "FG%",
+   "value": 52.3
+  },
+  {
+   "player": "3975",
+   "season": "2026-27",
+   "stat": "GP",
+   "value": 14
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 28.7
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "3P%",
+   "value": 28.6
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "FG%",
+   "value": 50.8
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "GP",
+   "value": 19
+  },
+  {
+   "claim": "Warriors 14-11, Raptors 10-15 as of Dec 15 2026; Warriors at Raptors Friday Dec 18 2026, 7 PM ET",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/9/schedule"
+  },
+  {
+   "claim": "row flags 0/1 are colours only",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/9/schedule"
+  },
+  {
+   "claim": "Steph and Scottie shoot from three (3 = the three-point line, 3-point shooting percentage, 3P%)",
+   "source": "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/3975/stats"
+  }
+ ]
+}
