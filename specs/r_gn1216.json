@@ -1,0 +1,154 @@
+{
+ "team": "raptors",
+ "name": "gn1216",
+ "pace": "wolves",
+ "record": "10-16",
+ "caption": "L 93-106 vs SPURS 🎮🏀 Final: the Spurs beat us by 13. Ugly.\n\n• Poeltl: 24 points, 4 rebounds, 1 assists\n• Their best: Wembanyama, 26 points\n• We're 10-16. Next: vs the Warriors, Friday\n\nSIX’s take: 3 straight losses. Somebody do something.\n\nWhat's the fix? 👇\n\nGame Night #4",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "L BY 13",
+   "rows": [
+    {
+     "logo": "l:TOR",
+     "name": "RAPTORS",
+     "sub": "10-16",
+     "val": "93",
+     "w": 0
+    },
+    {
+     "logo": "l:SA",
+     "name": "SPURS",
+     "sub": "23-5",
+     "val": "106",
+     "w": 1
+    }
+   ],
+   "vo": "Final: the Spurs beat us by thirteen. Ugly.",
+   "dlg": "L 93-106 VS SPURS.|3 STRAIGHT LOSSES."
+  },
+  {
+   "kind": "fire",
+   "head": "THE RUN",
+   "key": "l:SA",
+   "name": "SPURS",
+   "badge": "Q3",
+   "lines": [
+    [
+     "11-0",
+     "RUN"
+    ]
+   ],
+   "vo": "The difference: a eleven-oh run by them in the third quarter.",
+   "dlg": "THE DIFFERENCE: A 11-0|RUN BY THEM."
+  },
+  {
+   "kind": "fire",
+   "head": "POELTL'S NIGHT",
+   "key": "p:3134908@TOR",
+   "name": "POELTL",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "24",
+     "POINTS"
+    ],
+    [
+     "4 / 1",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Poeltl: twenty-four points, four rebounds, one assist.",
+   "dlg": "POELTL: 24 POINTS,|4 REBOUNDS, 1 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:SA",
+     "name": "WEMBANYAMA",
+     "sub": "16 REB / 3 AST",
+     "val": "26",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Wembanyama, with twenty-six points.",
+   "dlg": "THEIR BEST: WEMBANYAMA,|26 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:TOR",
+   "rec": "10-16",
+   "ntxt": "NEXT:",
+   "nday": "WARRIORS",
+   "vo": "That puts us at ten and sixteen, three straight losses. Next: the Warriors, Friday.",
+   "dlg": "WE'RE 10-16. 3 STRAIGHT LOSSES.|NEXT: VS WARRIORS FRI."
+  },
+  {
+   "kind": "fire",
+   "head": "SIX'S TAKE",
+   "key": "m:six_mad",
+   "name": "SIX",
+   "badge": "FROM THE 6",
+   "lines": [
+    [
+     "L3",
+     "STREAK"
+    ]
+   ],
+   "vo": "three straight losses. Somebody do something. What's the fix? Comment below. That's the take from the six.",
+   "dlg": "3 STRAIGHT LOSSES. SOMEBODY DO SOMETHING.|WHAT'S THE FIX?"
+  }
+ ],
+ "event": "401910123",
+ "take": "streak_l",
+ "hashtags": "#NBA #Raptors #WeTheNorth #Basketball",
+ "facts": [
+  {
+   "game": "401910123",
+   "score": "106-93"
+  },
+  {
+   "game": "401910123",
+   "player": "3134908",
+   "stat": "PTS",
+   "value": 24
+  },
+  {
+   "game": "401910123",
+   "player": "3134908",
+   "stat": "REB",
+   "value": 4
+  },
+  {
+   "game": "401910123",
+   "player": "3134908",
+   "stat": "AST",
+   "value": 1
+  },
+  {
+   "game": "401910123",
+   "player": "5104157",
+   "stat": "PTS",
+   "value": 26
+  },
+  {
+   "game": "401910123",
+   "player": "5104157",
+   "stat": "REB",
+   "value": 16
+  },
+  {
+   "game": "401910123",
+   "player": "5104157",
+   "stat": "AST",
+   "value": 3
+  },
+  {
+   "claim": "ESPN final 401910123: Raptors 93, Spurs 106 (loss by 13); our record after: 10-16; Spurs record after: 23-5; free throws attempted Raptors 29, Spurs 15; our turnovers 13; our threes made 7; next game: Golden State Warriors Fri Dec 18 (home); streak: 3 straight losses (L3); biggest run: 11-0 (11, 0) by Spurs in Q3 (Q3 5:47), from \"Tarris Reed Jr. makes 11-foot floating jump shot (Jordan McLaughlin assists)\" to \"Julian Champagnie makes 38-foot three pointer (Stephon Castle assists)\"; Game Night episode #4; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat L3 STREAK",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910123"
+  }
+ ]
+}

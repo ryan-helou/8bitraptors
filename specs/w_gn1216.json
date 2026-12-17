@@ -1,0 +1,154 @@
+{
+ "team": "warriors",
+ "name": "gn1216",
+ "pace": "wolves",
+ "record": "14-12",
+ "caption": "L 106-129 at PACERS 🎮🏀 Final: the Pacers beat us by 23. Ugly.\n\n• Podz: 26 points, 4 rebounds, 4 assists\n• Their best: Oubre, 33 points\n• We're 14-12. Next: at the Raptors, Friday\n\nOur take: Burn the tape. I'm not watching that again.\n\nBounce back next game? 👇\n\nGame Night #3",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "L BY 23",
+   "rows": [
+    {
+     "logo": "l:GSW",
+     "name": "WARRIORS",
+     "sub": "14-12",
+     "val": "106",
+     "w": 0
+    },
+    {
+     "logo": "l:IND",
+     "name": "PACERS",
+     "sub": "11-15",
+     "val": "129",
+     "w": 1
+    }
+   ],
+   "vo": "Final: the Pacers beat us by twenty-three. Ugly.",
+   "dlg": "L 106-129 AT PACERS.|WE'RE 14-12."
+  },
+  {
+   "kind": "fire",
+   "head": "THE RUN",
+   "key": "l:IND",
+   "name": "PACERS",
+   "badge": "Q1",
+   "lines": [
+    [
+     "10-0",
+     "RUN"
+    ]
+   ],
+   "vo": "The difference: a ten-oh run by them in the first quarter.",
+   "dlg": "THE DIFFERENCE: A 10-0|RUN BY THEM."
+  },
+  {
+   "kind": "fire",
+   "head": "PODZ'S NIGHT",
+   "key": "p:4709138@GSW",
+   "name": "PODZ",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "26",
+     "POINTS"
+    ],
+    [
+     "4 / 4",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Podz: twenty-six points, four rebounds, four assists.",
+   "dlg": "PODZ: 26 POINTS,|4 REBOUNDS, 4 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:IND",
+     "name": "OUBRE",
+     "sub": "2 REB / 1 AST",
+     "val": "33",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Oubre, with thirty-three points.",
+   "dlg": "THEIR BEST: OUBRE,|33 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:GSW",
+   "rec": "14-12",
+   "ntxt": "NEXT:",
+   "nday": "RAPTORS",
+   "vo": "That puts us at fourteen and twelve, two straight losses. Next: the Raptors, Friday.",
+   "dlg": "WE'RE 14-12. 2 STRAIGHT LOSSES.|NEXT: AT RAPTORS FRI."
+  },
+  {
+   "kind": "fire",
+   "head": "OUR TAKE",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "THE TAKE",
+   "lines": [
+    [
+     "-23",
+     "MARGIN"
+    ]
+   ],
+   "vo": "Burn the tape. I'm not watching that again. Bounce back next game? Comment below.",
+   "dlg": "BURN THE TAPE. I'M NOT WATCHING THAT AGAIN."
+  }
+ ],
+ "event": "401910120",
+ "take": "blow_l",
+ "hashtags": "#NBA #Warriors #DubNation #Basketball",
+ "facts": [
+  {
+   "game": "401910120",
+   "score": "129-106"
+  },
+  {
+   "game": "401910120",
+   "player": "4709138",
+   "stat": "PTS",
+   "value": 26
+  },
+  {
+   "game": "401910120",
+   "player": "4709138",
+   "stat": "REB",
+   "value": 4
+  },
+  {
+   "game": "401910120",
+   "player": "4709138",
+   "stat": "AST",
+   "value": 4
+  },
+  {
+   "game": "401910120",
+   "player": "3133603",
+   "stat": "PTS",
+   "value": 33
+  },
+  {
+   "game": "401910120",
+   "player": "3133603",
+   "stat": "REB",
+   "value": 2
+  },
+  {
+   "game": "401910120",
+   "player": "3133603",
+   "stat": "AST",
+   "value": 1
+  },
+  {
+   "claim": "ESPN final 401910120: Warriors 106, Pacers 129 (loss by 23); our record after: 14-12; Pacers record after: 11-15; free throws attempted Warriors 29, Pacers 16; our turnovers 16; our threes made 10; next game: Toronto Raptors Fri Dec 18 (away); streak: 2 straight losses (L2); biggest run: 10-0 (10, 0) by Pacers in Q1 (Q1 3:21), from \"Obi Toppin makes 27-foot three point jumper (T.J. McConnell assists)\" to \"Obi Toppin makes 27-foot running jump shot (Andrew Nembhard assists)\"; Game Night episode #3; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat -23 MARGIN",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910120"
+  }
+ ]
+}
