@@ -1,0 +1,160 @@
+{
+ "team": "raptors",
+ "name": "gn1218",
+ "pace": "wolves",
+ "record": "11-16",
+ "caption": "W 115-112 vs WARRIORS 🎮🏀 Final: we beat the Warriors by 3. Down to the wire.\n\n• IQ: 30 points, 1 rebounds, 6 assists\n• Their best: Steph, 19 points\n• We're 11-16. Next: vs the Rockets, Sunday\n\nSIX’s take: Win the close ones and everything changes. Remember this one.\n\nTurning point of the season? 👇\n\nGame Night #4",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "W BY 3",
+   "rows": [
+    {
+     "logo": "l:TOR",
+     "name": "RAPTORS",
+     "sub": "11-16",
+     "val": "115",
+     "w": 1
+    },
+    {
+     "logo": "l:GS",
+     "name": "WARRIORS",
+     "sub": "14-13",
+     "val": "112",
+     "w": 0
+    }
+   ],
+   "vo": "Final: we beat the Warriors by three. Down to the wire.",
+   "dlg": "W 115-112 VS WARRIORS.|WE'RE 11-16."
+  },
+  {
+   "kind": "fire",
+   "head": "THE MOMENT",
+   "key": "p:4395625@TOR",
+   "name": "RJ",
+   "badge": "Q4 51.4s",
+   "lines": [
+    [
+     "19",
+     "POINTS"
+    ]
+   ],
+   "vo": "RJ put us ahead for good with fifty-one point four left in the fourth.",
+   "dlg": "RJ PUTS US AHEAD|FOR GOOD, 51.4 LEFT."
+  },
+  {
+   "kind": "fire",
+   "head": "IQ'S NIGHT",
+   "key": "p:4395724@TOR",
+   "name": "IQ",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "30",
+     "POINTS"
+    ],
+    [
+     "1 / 6",
+     "REB / AST"
+    ]
+   ],
+   "vo": "IQ: thirty points, one rebound, six assists.",
+   "dlg": "IQ: 30 POINTS,|1 REBOUNDS, 6 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:GS",
+     "name": "STEPH",
+     "sub": "7 REB / 7 AST",
+     "val": "19",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Steph, with nineteen points.",
+   "dlg": "THEIR BEST: STEPH,|19 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:TOR",
+   "rec": "11-16",
+   "ntxt": "NEXT:",
+   "nday": "ROCKETS",
+   "vo": "That puts us at eleven and sixteen. Next: the Rockets, Sunday.",
+   "dlg": "WE'RE 11-16.|NEXT: VS ROCKETS SUN."
+  },
+  {
+   "kind": "fire",
+   "head": "SIX'S TAKE",
+   "key": "m:six_hype",
+   "name": "SIX",
+   "badge": "FROM THE 6",
+   "lines": [
+    [
+     "+3",
+     "MARGIN"
+    ]
+   ],
+   "vo": "Win the close ones and everything changes. Remember this one. Turning point of the season? Comment below. That's the take from the six.",
+   "dlg": "WIN THE CLOSE ONES AND EVERYTHING CHANGES. REMEMBER THIS ONE."
+  }
+ ],
+ "event": "401910139",
+ "take": "close_w",
+ "hashtags": "#NBA #Raptors #WeTheNorth #Basketball",
+ "facts": [
+  {
+   "game": "401910139",
+   "score": "115-112"
+  },
+  {
+   "game": "401910139",
+   "player": "4395724",
+   "stat": "PTS",
+   "value": 30
+  },
+  {
+   "game": "401910139",
+   "player": "4395724",
+   "stat": "REB",
+   "value": 1
+  },
+  {
+   "game": "401910139",
+   "player": "4395724",
+   "stat": "AST",
+   "value": 6
+  },
+  {
+   "game": "401910139",
+   "player": "3975",
+   "stat": "PTS",
+   "value": 19
+  },
+  {
+   "game": "401910139",
+   "player": "3975",
+   "stat": "REB",
+   "value": 7
+  },
+  {
+   "game": "401910139",
+   "player": "3975",
+   "stat": "AST",
+   "value": 7
+  },
+  {
+   "game": "401910139",
+   "player": "4395625",
+   "stat": "PTS",
+   "value": 19
+  },
+  {
+   "claim": "ESPN final 401910139: Raptors 115, Warriors 112 (win by 3); our record after: 11-16; Warriors record after: 14-13; free throws attempted Raptors 35, Warriors 12; our turnovers 11; our threes made 10; next game: Houston Rockets Sun Dec 20 (home); streak: 1 straight wins (W1); decisive play: RJ Barrett makes 1-foot layup (Immanuel Quickley assists) (Q4 51.4s); Game Night episode #4; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat +3 MARGIN",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910139"
+  }
+ ]
+}

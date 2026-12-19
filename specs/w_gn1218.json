@@ -1,0 +1,160 @@
+{
+ "team": "warriors",
+ "name": "gn1218",
+ "pace": "wolves",
+ "record": "14-13",
+ "caption": "L 112-115 at RAPTORS 🎮🏀 Final: we lost to the Raptors by 3. We were right there.\n\n• Steph: 19 points, 7 rebounds, 7 assists\n• Their best: IQ, 30 points\n• Free throws: Raptors 35, us 12\n• We're 14-13. Next: at the Bucks, Sunday\n\nOur take: 35 to 12 at the line. I'm just saying.\n\nRefs or us? 👇\n\nGame Night #4",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "L BY 3",
+   "rows": [
+    {
+     "logo": "l:GSW",
+     "name": "WARRIORS",
+     "sub": "14-13",
+     "val": "112",
+     "w": 0
+    },
+    {
+     "logo": "l:TOR",
+     "name": "RAPTORS",
+     "sub": "11-16",
+     "val": "115",
+     "w": 1
+    }
+   ],
+   "vo": "Final: we lost to the Raptors by three. We were right there. They shot thirty-five free throws. We shot twelve.",
+   "dlg": "L 112-115 AT RAPTORS.|THEY SHOT 35 FTS. WE SHOT 12."
+  },
+  {
+   "kind": "fire",
+   "head": "THE LAST SHOT",
+   "key": "p:4709138@GSW",
+   "name": "PODZ",
+   "badge": "Q4 2.4s",
+   "lines": [
+    [
+     "14",
+     "POINTS"
+    ]
+   ],
+   "vo": "Down three, two point four left. Podz for the game. No good.",
+   "dlg": "DOWN 3, 2.4 LEFT.|PODZ: NO GOOD."
+  },
+  {
+   "kind": "fire",
+   "head": "STEPH'S NIGHT",
+   "key": "p:3975@GSW",
+   "name": "STEPH",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "19",
+     "POINTS"
+    ],
+    [
+     "7 / 7",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Steph: nineteen points, seven rebounds, seven assists.",
+   "dlg": "STEPH: 19 POINTS,|7 REBOUNDS, 7 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:TOR",
+     "name": "IQ",
+     "sub": "1 REB / 6 AST",
+     "val": "30",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: IQ, with thirty points.",
+   "dlg": "THEIR BEST: IQ,|30 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:GSW",
+   "rec": "14-13",
+   "ntxt": "NEXT:",
+   "nday": "BUCKS",
+   "vo": "That puts us at fourteen and thirteen, three straight losses. Next: the Bucks, Sunday.",
+   "dlg": "WE'RE 14-13. 3 STRAIGHT LOSSES.|NEXT: AT BUCKS SUN."
+  },
+  {
+   "kind": "fire",
+   "head": "OUR TAKE",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "THE TAKE",
+   "lines": [
+    [
+     "35-12",
+     "FT ATT"
+    ]
+   ],
+   "vo": "thirty-five to twelve at the line. I'm just saying. Refs or us? Comment below.",
+   "dlg": "35 TO 12 AT THE LINE. I'M JUST SAYING.|REFS OR US?"
+  }
+ ],
+ "event": "401910139",
+ "take": "ft",
+ "hashtags": "#NBA #Warriors #DubNation #Basketball",
+ "facts": [
+  {
+   "game": "401910139",
+   "score": "115-112"
+  },
+  {
+   "game": "401910139",
+   "player": "3975",
+   "stat": "PTS",
+   "value": 19
+  },
+  {
+   "game": "401910139",
+   "player": "3975",
+   "stat": "REB",
+   "value": 7
+  },
+  {
+   "game": "401910139",
+   "player": "3975",
+   "stat": "AST",
+   "value": 7
+  },
+  {
+   "game": "401910139",
+   "player": "4395724",
+   "stat": "PTS",
+   "value": 30
+  },
+  {
+   "game": "401910139",
+   "player": "4395724",
+   "stat": "REB",
+   "value": 1
+  },
+  {
+   "game": "401910139",
+   "player": "4395724",
+   "stat": "AST",
+   "value": 6
+  },
+  {
+   "game": "401910139",
+   "player": "4709138",
+   "stat": "PTS",
+   "value": 14
+  },
+  {
+   "claim": "ESPN final 401910139: Warriors 112, Raptors 115 (loss by 3); our record after: 14-13; Raptors record after: 11-16; free throws attempted Warriors 12, Raptors 35; our turnovers 17; our threes made 13; next game: Milwaukee Bucks Sun Dec 20 (away); streak: 3 straight losses (L3); decisive play: RJ Barrett makes 1-foot layup (Immanuel Quickley assists) (Q4 51.4s); our last shot: Brandin Podziemski misses 23-foot three point pullup jump shot (Q4 2.4s), down 3; Game Night episode #4; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 35-12 FT ATT",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910139"
+  }
+ ]
+}
