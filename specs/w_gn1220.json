@@ -1,0 +1,154 @@
+{
+ "team": "warriors",
+ "name": "gn1220",
+ "pace": "wolves",
+ "record": "15-13",
+ "caption": "W 116-101 at BUCKS 🎮🏀 Final: we beat the Bucks by 15. Not close.\n\n• Steph: 31 points, 2 rebounds, 6 assists\n• Their best: Trent, 26 points\n• We're 15-13. Next: vs the Mavericks, Tuesday\n\nOur take: A win's a win. But the Bucks are 5-25. Let's not get carried away.\n\nStatement win or nothing win? 👇\n\nGame Night #4",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "W BY 15",
+   "rows": [
+    {
+     "logo": "l:GSW",
+     "name": "WARRIORS",
+     "sub": "15-13",
+     "val": "116",
+     "w": 1
+    },
+    {
+     "logo": "l:MIL",
+     "name": "BUCKS",
+     "sub": "5-25",
+     "val": "101",
+     "w": 0
+    }
+   ],
+   "vo": "Final: we beat the Bucks by fifteen. Not close.",
+   "dlg": "W 116-101 AT BUCKS.|THE BUCKS ARE 5-25."
+  },
+  {
+   "kind": "fire",
+   "head": "THE RUN",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "Q3",
+   "lines": [
+    [
+     "11-0",
+     "RUN"
+    ]
+   ],
+   "vo": "The difference: a eleven-oh run by us in the third quarter.",
+   "dlg": "THE DIFFERENCE: A 11-0|RUN BY US."
+  },
+  {
+   "kind": "fire",
+   "head": "STEPH'S NIGHT",
+   "key": "p:3975@GSW",
+   "name": "STEPH",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "31",
+     "POINTS"
+    ],
+    [
+     "2 / 6",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Steph: thirty-one points, two rebounds, six assists.",
+   "dlg": "STEPH: 31 POINTS,|2 REBOUNDS, 6 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:MIL",
+     "name": "TRENT",
+     "sub": "1 REB / 0 AST",
+     "val": "26",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Trent, with twenty-six points.",
+   "dlg": "THEIR BEST: TRENT,|26 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:GSW",
+   "rec": "15-13",
+   "ntxt": "NEXT:",
+   "nday": "MAVERICKS",
+   "vo": "That puts us at fifteen and thirteen. Next: the Mavericks, Tuesday.",
+   "dlg": "WE'RE 15-13.|NEXT: VS MAVERICKS TUE."
+  },
+  {
+   "kind": "fire",
+   "head": "OUR TAKE",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "THE TAKE",
+   "lines": [
+    [
+     "5-25",
+     "BUCKS"
+    ]
+   ],
+   "vo": "A win's a win. But the Bucks are five and twenty-five. Let's not get carried away. Statement win or nothing win? Comment below.",
+   "dlg": "A WIN'S A WIN. BUT THE BUCKS ARE 5-25. LET'S NOT GET CARRIED AWAY."
+  }
+ ],
+ "event": "401910157",
+ "take": "bad_w",
+ "hashtags": "#NBA #Warriors #DubNation #Basketball",
+ "facts": [
+  {
+   "game": "401910157",
+   "score": "116-101"
+  },
+  {
+   "game": "401910157",
+   "player": "3975",
+   "stat": "PTS",
+   "value": 31
+  },
+  {
+   "game": "401910157",
+   "player": "3975",
+   "stat": "REB",
+   "value": 2
+  },
+  {
+   "game": "401910157",
+   "player": "3975",
+   "stat": "AST",
+   "value": 6
+  },
+  {
+   "game": "401910157",
+   "player": "4277843",
+   "stat": "PTS",
+   "value": 26
+  },
+  {
+   "game": "401910157",
+   "player": "4277843",
+   "stat": "REB",
+   "value": 1
+  },
+  {
+   "game": "401910157",
+   "player": "4277843",
+   "stat": "AST",
+   "value": 0
+  },
+  {
+   "claim": "ESPN final 401910157: Warriors 116, Bucks 101 (win by 15); our record after: 15-13; Bucks record after: 5-25; free throws attempted Warriors 27, Bucks 17; our turnovers 14; our threes made 13; next game: Dallas Mavericks Tue Dec 22 (home); streak: 1 straight wins (W1); biggest run: 11-0 (11, 0) by us in Q3 (Q3 7:57), from \"Yaxel Lendeborg makes running layup (Gary Payton II assists)\" to \"Gary Payton II makes 25-foot three point jumper (Stephen Curry assists)\"; Game Night episode #4; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 5-25 BUCKS",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910157"
+  }
+ ]
+}

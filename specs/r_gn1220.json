@@ -1,0 +1,139 @@
+{
+ "team": "raptors",
+ "name": "gn1220",
+ "pace": "wolves",
+ "record": "12-16",
+ "caption": "W 108-106 vs ROCKETS 🎮🏀 Final: we beat the Rockets by 2. Down to the wire.\n\n• CMB: 20 points, 8 rebounds, 6 assists\n• Their best: Sengun, 26 points\n• We're 12-16. Next: at the Wizards, Tuesday\n\nSIX’s take: We just beat the Rockets, and they're 21-8. Respect us.\n\nAre we for real? 👇\n\nGame Night #4",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "W BY 2",
+   "rows": [
+    {
+     "logo": "l:TOR",
+     "name": "RAPTORS",
+     "sub": "12-16",
+     "val": "108",
+     "w": 1
+    },
+    {
+     "logo": "l:HOU",
+     "name": "ROCKETS",
+     "sub": "21-8",
+     "val": "106",
+     "w": 0
+    }
+   ],
+   "vo": "Final: we beat the Rockets by two. Down to the wire.",
+   "dlg": "W 108-106 VS ROCKETS.|THE ROCKETS ARE 21-8."
+  },
+  {
+   "kind": "fire",
+   "head": "THE MOMENT",
+   "key": "p:5093267@TOR",
+   "name": "CMB",
+   "badge": "Q4 28.3s",
+   "lines": [
+    [
+     "20",
+     "POINTS"
+    ],
+    [
+     "8 / 6",
+     "REB / AST"
+    ]
+   ],
+   "vo": "CMB put us ahead for good with twenty-eight point three left in the fourth. CMB finished with twenty, eight rebounds and six assists.",
+   "dlg": "CMB PUTS US AHEAD|FOR GOOD, 28.3 LEFT."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:HOU",
+     "name": "SENGUN",
+     "sub": "10 REB / 7 AST",
+     "val": "26",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Sengun, with twenty-six points.",
+   "dlg": "THEIR BEST: SENGUN,|26 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:TOR",
+   "rec": "12-16",
+   "ntxt": "NEXT:",
+   "nday": "WIZARDS",
+   "vo": "That puts us at twelve and sixteen, two straight wins. Next: the Wizards, Tuesday.",
+   "dlg": "WE'RE 12-16. 2 STRAIGHT WINS.|NEXT: AT WIZARDS TUE."
+  },
+  {
+   "kind": "fire",
+   "head": "SIX'S TAKE",
+   "key": "m:six_hype",
+   "name": "SIX",
+   "badge": "FROM THE 6",
+   "lines": [
+    [
+     "21-8",
+     "ROCKETS"
+    ]
+   ],
+   "vo": "We just beat the Rockets, and they're twenty-one and eight. Respect us. Are we for real? Comment below. That's the take from the six.",
+   "dlg": "WE JUST BEAT THE ROCKETS, AND THEY'RE 21-8. RESPECT US."
+  }
+ ],
+ "event": "401910150",
+ "take": "good_w",
+ "hashtags": "#NBA #Raptors #WeTheNorth #Basketball",
+ "facts": [
+  {
+   "game": "401910150",
+   "score": "108-106"
+  },
+  {
+   "game": "401910150",
+   "player": "5093267",
+   "stat": "PTS",
+   "value": 20
+  },
+  {
+   "game": "401910150",
+   "player": "5093267",
+   "stat": "REB",
+   "value": 8
+  },
+  {
+   "game": "401910150",
+   "player": "5093267",
+   "stat": "AST",
+   "value": 6
+  },
+  {
+   "game": "401910150",
+   "player": "4871144",
+   "stat": "PTS",
+   "value": 26
+  },
+  {
+   "game": "401910150",
+   "player": "4871144",
+   "stat": "REB",
+   "value": 10
+  },
+  {
+   "game": "401910150",
+   "player": "4871144",
+   "stat": "AST",
+   "value": 7
+  },
+  {
+   "claim": "ESPN final 401910150: Raptors 108, Rockets 106 (win by 2); our record after: 12-16; Rockets record after: 21-8; free throws attempted Raptors 25, Rockets 19; our turnovers 13; our threes made 11; next game: Washington Wizards Tue Dec 22 (away); streak: 2 straight wins (W2); decisive play: Collin Murray-Boyles makes reverse layup (RJ Barrett assists) (Q4 28.3s); Game Night episode #4; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 21-8 ROCKETS",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910150"
+  }
+ ]
+}
