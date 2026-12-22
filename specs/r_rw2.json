@@ -1,0 +1,176 @@
+{
+ "team": "raptors",
+ "name": "rw2",
+ "pace": "wolves",
+ "caption": "RECORD WATCH #2 🎮🏀 Scottie Barnes: 28.1 PPG. Vince Carter's franchise record: 27.6.\n\n• This week: 29 at CHA, 15 vs SA, then a right knee hyperextension. Out vs GS and HOU\n• Out until Dec 28 at the earliest, no structural damage\n• Our best: Vince 27.6, DeMar 27.3, Kawhi 26.6\n• Scottie: 28.1 in 20 games\n\nSIX's take: He breaks it anyway. 28.1 holds all season.\n\nWhat's his final PPG? Drop your number. New episode every Monday. 👇",
+ "beats": [
+  {
+   "kind": "fire",
+   "head": "RECORD WATCH #2",
+   "key": "p:4433134@TOR",
+   "name": "SCOTTIE",
+   "badge": "WEEK 2",
+   "lines": [
+    [
+     "28.1",
+     "SCOTTIE"
+    ],
+    [
+     "27.6",
+     "OUR RECORD"
+    ]
+   ],
+   "vo": "So, Scotty passed Vince, then his knee gave out. Record Watch, week two: twenty-eight point one a night, Vince's record is twenty-seven point six.",
+   "dlg": "SCOTTIE PASSED VINCE.|THEN THE KNEE GAVE OUT."
+  },
+  {
+   "kind": "hot",
+   "head": "THIS WEEK",
+   "rows": [
+    {
+     "logo": "l:CHA",
+     "name": "AT CHA",
+     "sub": "DEC 14",
+     "val": "29",
+     "w": 1
+    },
+    {
+     "logo": "l:SA",
+     "name": "VS SA",
+     "sub": "DEC 16",
+     "val": "15",
+     "w": 1
+    },
+    {
+     "logo": "l:GS",
+     "name": "VS GS",
+     "sub": "DEC 18",
+     "val": "OUT",
+     "w": 0
+    },
+    {
+     "logo": "l:HOU",
+     "name": "VS HOU",
+     "sub": "DEC 20",
+     "val": "OUT",
+     "w": 0
+    }
+   ],
+   "vo": "This week: twenty-nine at the Hornets, fifteen against the Spurs, then he hurt his right knee. Out against the Warriors and the Rockets.",
+   "dlg": "THIS WEEK: 29, 15, THEN THE KNEE.|OUT VS GS AND HOU.",
+   "nobar": true
+  },
+  {
+   "kind": "hot",
+   "head": "THE CHASE",
+   "rows": [
+    {
+     "logo": "l:TOR",
+     "name": "SCOTTIE BARNES",
+     "sub": "2026-27",
+     "val": "28.1",
+     "w": 1
+    },
+    {
+     "logo": "l:TOR",
+     "name": "VINCE CARTER",
+     "sub": "2000-01",
+     "val": "27.6",
+     "w": 0
+    },
+    {
+     "logo": "l:TOR",
+     "name": "DEMAR DEROZAN",
+     "sub": "2016-17",
+     "val": "27.3",
+     "w": 0
+    },
+    {
+     "logo": "l:TOR",
+     "name": "KAWHI LEONARD",
+     "sub": "2018-19",
+     "val": "26.6",
+     "w": 0
+    }
+   ],
+   "vo": "Our best scoring seasons ever. Scottie is number one.",
+   "dlg": "OUR BEST SCORING SEASONS.|SCOTTIE: NO. 1.",
+   "nobar": true
+  },
+  {
+   "kind": "fire",
+   "head": "SIX'S TAKE",
+   "key": "m:six_hype",
+   "name": "SIX",
+   "badge": "FROM THE 6",
+   "lines": [
+    [
+     "28.1",
+     "HOLDS"
+    ]
+   ],
+   "vo": "So, no structural damage. My take: he breaks it anyway. Twenty-eight point one holds all season.",
+   "dlg": "NO STRUCTURAL DAMAGE.|HE BREAKS IT ANYWAY."
+  },
+  {
+   "kind": "next",
+   "head": "THE RECORD",
+   "logo": "l:TOR",
+   "rec": "28.1",
+   "ntxt": "BACK DEC 28",
+   "nday": "27.6",
+   "vo": "He's back December twenty-eighth at the earliest. What's his final number? Comment it below. That's the take from the 6.",
+   "dlg": "BACK DEC 28 AT THE EARLIEST.|HIS FINAL PPG? COMMENT IT."
+  }
+ ],
+ "facts": [
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "PTS",
+   "value": 28.1
+  },
+  {
+   "player": "4433134",
+   "season": "2026-27",
+   "stat": "GP",
+   "value": 20
+  },
+  {
+   "game": "401910104",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 29
+  },
+  {
+   "game": "401910123",
+   "player": "4433134",
+   "stat": "PTS",
+   "value": 15
+  },
+  {
+   "player": "6450",
+   "season": "2018-19",
+   "stat": "PTS",
+   "value": 26.6
+  },
+  {
+   "player": "3978",
+   "season": "2016-17",
+   "stat": "PTS",
+   "value": 27.3
+  },
+  {
+   "claim": "Toronto Raptors record: highest points per game in a season, 27.6, Vince Carter (2000-01); Record Watch episode 2 (#2, week 2); gap -0.5; Scottie ranks 1 of these 4 (No. 1-4); 60 games is roughly what's left of 82",
+   "source": "https://en.wikipedia.org/wiki/Vince_Carter"
+  },
+  {
+   "claim": "game dates DEC 14, DEC 16, DEC 18, DEC 20; row flags 0 / 1 are colours; OUT = did not play; SIX is our original pixel fan character; the 6 = Toronto (6)",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/28/schedule"
+  },
+  {
+   "claim": "Scottie Barnes right knee hyperextension in the Dec 16 loss to the Spurs, no structural damage; out until Dec 28 (vs Pelicans) at the earliest; missed Dec 18 vs GS and Dec 20 vs HOU",
+   "source": "https://www.espn.com/nba/player/_/id/4433134/scottie-barnes"
+  }
+ ]
+}
