@@ -1,0 +1,154 @@
+{
+ "team": "raptors",
+ "name": "gn1222",
+ "pace": "wolves",
+ "record": "12-17",
+ "caption": "L 102-109 at WIZARDS 🎮🏀 Final: the Wizards beat us by 7.\n\n• IQ: 40 points, 3 rebounds, 6 assists\n• Their best: Dybantsa, 23 points\n• We're 12-17. Next: at the Grizzlies, Wednesday\n\nSIX’s take: IQ drops 40 and we still lose? Somebody help the man.\n\nWho's IQ's sidekick? 👇\n\nGame Night #4",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "L BY 7",
+   "rows": [
+    {
+     "logo": "l:TOR",
+     "name": "RAPTORS",
+     "sub": "12-17",
+     "val": "102",
+     "w": 0
+    },
+    {
+     "logo": "l:WSH",
+     "name": "WIZARDS",
+     "sub": "11-19",
+     "val": "109",
+     "w": 1
+    }
+   ],
+   "vo": "Final: the Wizards beat us by seven. IQ had forty.",
+   "dlg": "L 102-109 AT WIZARDS.|IQ: 40 POINTS."
+  },
+  {
+   "kind": "fire",
+   "head": "THE RUN",
+   "key": "l:WSH",
+   "name": "WIZARDS",
+   "badge": "Q1",
+   "lines": [
+    [
+     "10-0",
+     "RUN"
+    ]
+   ],
+   "vo": "The difference: a ten-oh run by them in the first quarter.",
+   "dlg": "THE DIFFERENCE: A 10-0|RUN BY THEM."
+  },
+  {
+   "kind": "fire",
+   "head": "IQ'S NIGHT",
+   "key": "p:4395724@TOR",
+   "name": "IQ",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "40",
+     "POINTS"
+    ],
+    [
+     "3 / 6",
+     "REB / AST"
+    ]
+   ],
+   "vo": "IQ: forty points, three rebounds, six assists.",
+   "dlg": "IQ: 40 POINTS,|3 REBOUNDS, 6 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:WSH",
+     "name": "DYBANTSA",
+     "sub": "6 REB / 5 AST",
+     "val": "23",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Dybantsa, with twenty-three points.",
+   "dlg": "THEIR BEST: DYBANTSA,|23 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:TOR",
+   "rec": "12-17",
+   "ntxt": "NEXT:",
+   "nday": "GRIZZLIES",
+   "vo": "That puts us at twelve and seventeen. Next: the Grizzlies, Wednesday.",
+   "dlg": "WE'RE 12-17.|NEXT: AT GRIZZLIES WED."
+  },
+  {
+   "kind": "fire",
+   "head": "SIX'S TAKE",
+   "key": "m:six_mad",
+   "name": "SIX",
+   "badge": "FROM THE 6",
+   "lines": [
+    [
+     "40",
+     "IQ"
+    ]
+   ],
+   "vo": "IQ drops forty and we still lose? Somebody help the man. Who's IQ's sidekick? Comment below. That's the take from the six.",
+   "dlg": "IQ DROPS 40 AND WE STILL LOSE? SOMEBODY HELP THE MAN."
+  }
+ ],
+ "event": "401910169",
+ "take": "star_l",
+ "hashtags": "#NBA #Raptors #WeTheNorth #Basketball",
+ "facts": [
+  {
+   "game": "401910169",
+   "score": "109-102"
+  },
+  {
+   "game": "401910169",
+   "player": "4395724",
+   "stat": "PTS",
+   "value": 40
+  },
+  {
+   "game": "401910169",
+   "player": "4395724",
+   "stat": "REB",
+   "value": 3
+  },
+  {
+   "game": "401910169",
+   "player": "4395724",
+   "stat": "AST",
+   "value": 6
+  },
+  {
+   "game": "401910169",
+   "player": "5142718",
+   "stat": "PTS",
+   "value": 23
+  },
+  {
+   "game": "401910169",
+   "player": "5142718",
+   "stat": "REB",
+   "value": 6
+  },
+  {
+   "game": "401910169",
+   "player": "5142718",
+   "stat": "AST",
+   "value": 5
+  },
+  {
+   "claim": "ESPN final 401910169: Raptors 102, Wizards 109 (loss by 7); our record after: 12-17; Wizards record after: 11-19; free throws attempted Raptors 24, Wizards 24; our turnovers 10; our threes made 11; next game: Memphis Grizzlies Wed Dec 23 (away); streak: 1 straight losses (L1); biggest run: 10-0 (10, 0) by Wizards in Q1 (Q1 6:51), from \"Kyshawn George makes 1-foot layup (Anthony Davis assists)\" to \"AJ Dybantsa makes 13-foot turnaround jump shot\"; Game Night episode #4; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 40 IQ",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910169"
+  }
+ ]
+}

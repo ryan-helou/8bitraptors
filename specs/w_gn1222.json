@@ -1,0 +1,139 @@
+{
+ "team": "warriors",
+ "name": "gn1222",
+ "pace": "wolves",
+ "record": "15-14",
+ "caption": "L 118-128 vs MAVERICKS 🎮🏀 Final: the Mavericks beat us by 10.\n\n• Podz: 29 points, 4 rebounds, 11 assists\n• Their best: Flagg, 29 points\n• We're 15-14. Next: at the Clippers, Wednesday\n\nOur take: One bad night. Next game we go again.\n\nWhat needs to change? 👇\n\nGame Night #4",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "L BY 10",
+   "rows": [
+    {
+     "logo": "l:GSW",
+     "name": "WARRIORS",
+     "sub": "15-14",
+     "val": "118",
+     "w": 0
+    },
+    {
+     "logo": "l:DAL",
+     "name": "MAVERICKS",
+     "sub": "17-11",
+     "val": "128",
+     "w": 1
+    }
+   ],
+   "vo": "Final: the Mavericks beat us by ten.",
+   "dlg": "L 118-128 VS MAVERICKS.|WE'RE 15-14."
+  },
+  {
+   "kind": "fire",
+   "head": "PODZ'S NIGHT",
+   "key": "p:4709138@GSW",
+   "name": "PODZ",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "29",
+     "POINTS"
+    ],
+    [
+     "4 / 11",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Podz: twenty-nine points, four rebounds, eleven assists.",
+   "dlg": "PODZ: 29 POINTS,|4 REBOUNDS, 11 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:DAL",
+     "name": "FLAGG",
+     "sub": "8 REB / 7 AST",
+     "val": "29",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Flagg, with twenty-nine points.",
+   "dlg": "THEIR BEST: FLAGG,|29 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:GSW",
+   "rec": "15-14",
+   "ntxt": "NEXT:",
+   "nday": "CLIPPERS",
+   "vo": "That puts us at fifteen and fourteen. Next: the Clippers, Wednesday.",
+   "dlg": "WE'RE 15-14.|NEXT: AT CLIPPERS WED."
+  },
+  {
+   "kind": "fire",
+   "head": "OUR TAKE",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "THE TAKE",
+   "lines": [
+    [
+     "15-14",
+     "RECORD"
+    ]
+   ],
+   "vo": "One bad night. Next game we go again. What needs to change? Comment below.",
+   "dlg": "ONE BAD NIGHT. NEXT GAME WE GO AGAIN.|WHAT NEEDS TO CHANGE?"
+  }
+ ],
+ "event": "401910171",
+ "take": "l",
+ "hashtags": "#NBA #Warriors #DubNation #Basketball",
+ "facts": [
+  {
+   "game": "401910171",
+   "score": "128-118"
+  },
+  {
+   "game": "401910171",
+   "player": "4709138",
+   "stat": "PTS",
+   "value": 29
+  },
+  {
+   "game": "401910171",
+   "player": "4709138",
+   "stat": "REB",
+   "value": 4
+  },
+  {
+   "game": "401910171",
+   "player": "4709138",
+   "stat": "AST",
+   "value": 11
+  },
+  {
+   "game": "401910171",
+   "player": "5041939",
+   "stat": "PTS",
+   "value": 29
+  },
+  {
+   "game": "401910171",
+   "player": "5041939",
+   "stat": "REB",
+   "value": 8
+  },
+  {
+   "game": "401910171",
+   "player": "5041939",
+   "stat": "AST",
+   "value": 7
+  },
+  {
+   "claim": "ESPN final 401910171: Warriors 118, Mavericks 128 (loss by 10); our record after: 15-14; Mavericks record after: 17-11; free throws attempted Warriors 16, Mavericks 22; our turnovers 10; our threes made 15; next game: LA Clippers Wed Dec 23 (away); streak: 1 straight losses (L1); Game Night episode #4; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 15-14 RECORD",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910171"
+  }
+ ]
+}
