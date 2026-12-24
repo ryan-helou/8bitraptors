@@ -1,0 +1,154 @@
+{
+ "team": "raptors",
+ "name": "gn1223",
+ "pace": "wolves",
+ "record": "12-18",
+ "caption": "L 104-141 at GRIZZLIES 🎮🏀 Final: the Grizzlies beat us by 37. Ugly.\n\n• Bittle: 20 points, 2 rebounds, 1 assists\n• Their best: Coward, 24 points\n• We're 12-18. Next: at the Magic, Saturday\n\nSIX’s take: 17 turnovers. You can't hand a team 17 free chances.\n\nWhose fault is it? 👇\n\nGame Night #5",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "L BY 37",
+   "rows": [
+    {
+     "logo": "l:TOR",
+     "name": "RAPTORS",
+     "sub": "12-18",
+     "val": "104",
+     "w": 0
+    },
+    {
+     "logo": "l:MEM",
+     "name": "GRIZZLIES",
+     "sub": "21-11",
+     "val": "141",
+     "w": 1
+    }
+   ],
+   "vo": "Final: the Grizzlies beat us by thirty-seven. Ugly. seventeen turnovers.",
+   "dlg": "L 104-141 AT GRIZZLIES.|17 TURNOVERS."
+  },
+  {
+   "kind": "fire",
+   "head": "THE RUN",
+   "key": "l:MEM",
+   "name": "GRIZZLIES",
+   "badge": "Q4",
+   "lines": [
+    [
+     "10-0",
+     "RUN"
+    ]
+   ],
+   "vo": "The difference: a ten-oh run by them in the fourth.",
+   "dlg": "THE DIFFERENCE: A 10-0|RUN BY THEM."
+  },
+  {
+   "kind": "fire",
+   "head": "BITTLE'S NIGHT",
+   "key": "p:4432586@TOR",
+   "name": "BITTLE",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "20",
+     "POINTS"
+    ],
+    [
+     "2 / 1",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Bittle: twenty points, two rebounds, one assist.",
+   "dlg": "BITTLE: 20 POINTS,|2 REBOUNDS, 1 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:MEM",
+     "name": "COWARD",
+     "sub": "3 REB / 2 AST",
+     "val": "24",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Coward, with twenty-four points.",
+   "dlg": "THEIR BEST: COWARD,|24 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:TOR",
+   "rec": "12-18",
+   "ntxt": "NEXT:",
+   "nday": "MAGIC",
+   "vo": "That puts us at twelve and eighteen, two straight losses. Next: the Magic, Saturday.",
+   "dlg": "WE'RE 12-18. 2 STRAIGHT LOSSES.|NEXT: AT MAGIC SAT."
+  },
+  {
+   "kind": "fire",
+   "head": "SIX'S TAKE",
+   "key": "m:six_mad",
+   "name": "SIX",
+   "badge": "FROM THE 6",
+   "lines": [
+    [
+     "17",
+     "TURNOVERS"
+    ]
+   ],
+   "vo": "seventeen turnovers. You can't hand a team seventeen free chances. Whose fault is it? Comment below. That's the take from the six.",
+   "dlg": "17 TURNOVERS. YOU CAN'T HAND A TEAM 17 FREE CHANCES."
+  }
+ ],
+ "event": "401910180",
+ "take": "to",
+ "hashtags": "#NBA #Raptors #WeTheNorth #Basketball",
+ "facts": [
+  {
+   "game": "401910180",
+   "score": "141-104"
+  },
+  {
+   "game": "401910180",
+   "player": "4432586",
+   "stat": "PTS",
+   "value": 20
+  },
+  {
+   "game": "401910180",
+   "player": "4432586",
+   "stat": "REB",
+   "value": 2
+  },
+  {
+   "game": "401910180",
+   "player": "4432586",
+   "stat": "AST",
+   "value": 1
+  },
+  {
+   "game": "401910180",
+   "player": "4903027",
+   "stat": "PTS",
+   "value": 24
+  },
+  {
+   "game": "401910180",
+   "player": "4903027",
+   "stat": "REB",
+   "value": 3
+  },
+  {
+   "game": "401910180",
+   "player": "4903027",
+   "stat": "AST",
+   "value": 2
+  },
+  {
+   "claim": "ESPN final 401910180: Raptors 104, Grizzlies 141 (loss by 37); our record after: 12-18; Grizzlies record after: 21-11; free throws attempted Raptors 26, Grizzlies 30; our turnovers 17; our threes made 16; next game: Orlando Magic Sat Dec 26 (away); streak: 2 straight losses (L2); biggest run: 10-0 (10, 0) by Grizzlies in Q4 (Q4 8:34), from \"Scotty Pippen Jr. makes 25-foot three pointer (Jerami Grant assists)\" to \"Zach Edey makes 1-foot alley oop dunk (Scotty Pippen Jr. assists)\"; Game Night episode #5; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 17 TURNOVERS",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910180"
+  }
+ ]
+}

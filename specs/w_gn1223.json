@@ -1,0 +1,154 @@
+{
+ "team": "warriors",
+ "name": "gn1223",
+ "pace": "wolves",
+ "record": "15-15",
+ "caption": "L 109-114 at CLIPPERS 🎮🏀 Final: we lost to the Clippers by 5. We were right there.\n\n• Steph: 32 points, 10 rebounds, 3 assists\n• Their best: Gordon, 19 points\n• We're 15-15. Next: vs the Nuggets, Friday\n\nOur take: One possession. We need a closer, and I think we know who it is.\n\nWho's our closer? 👇\n\nGame Night #5",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "L BY 5",
+   "rows": [
+    {
+     "logo": "l:GSW",
+     "name": "WARRIORS",
+     "sub": "15-15",
+     "val": "109",
+     "w": 0
+    },
+    {
+     "logo": "l:LAC",
+     "name": "CLIPPERS",
+     "sub": "6-23",
+     "val": "114",
+     "w": 1
+    }
+   ],
+   "vo": "Final: we lost to the Clippers by five. We were right there.",
+   "dlg": "L 109-114 AT CLIPPERS.|WE'RE 15-15."
+  },
+  {
+   "kind": "fire",
+   "head": "SO CLOSE",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "Q4 27.2s",
+   "lines": [
+    [
+     "-2",
+     "27.2 LEFT"
+    ]
+   ],
+   "vo": "And we got within two with twenty-seven point two left. Couldn't finish it.",
+   "dlg": "WE GOT WITHIN 2,|27.2 LEFT. COULDN'T FINISH."
+  },
+  {
+   "kind": "fire",
+   "head": "STEPH'S NIGHT",
+   "key": "p:3975@GSW",
+   "name": "STEPH",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "32",
+     "POINTS"
+    ],
+    [
+     "10 / 3",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Steph: thirty-two points, ten rebounds, three assists.",
+   "dlg": "STEPH: 32 POINTS,|10 REBOUNDS, 3 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:LAC",
+     "name": "GORDON",
+     "sub": "4 REB / 5 AST",
+     "val": "19",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Gordon, with nineteen points.",
+   "dlg": "THEIR BEST: GORDON,|19 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:GSW",
+   "rec": "15-15",
+   "ntxt": "NEXT:",
+   "nday": "NUGGETS",
+   "vo": "That puts us at fifteen and fifteen, two straight losses. Next: the Nuggets, Friday.",
+   "dlg": "WE'RE 15-15. 2 STRAIGHT LOSSES.|NEXT: VS NUGGETS FRI."
+  },
+  {
+   "kind": "fire",
+   "head": "OUR TAKE",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "THE TAKE",
+   "lines": [
+    [
+     "-5",
+     "MARGIN"
+    ]
+   ],
+   "vo": "One possession. We need a closer, and I think we know who it is. Who's our closer? Comment below.",
+   "dlg": "ONE POSSESSION. WE NEED A CLOSER, AND I THINK WE KNOW WHO IT IS."
+  }
+ ],
+ "event": "401910186",
+ "take": "close_l",
+ "hashtags": "#NBA #Warriors #DubNation #Basketball",
+ "facts": [
+  {
+   "game": "401910186",
+   "score": "114-109"
+  },
+  {
+   "game": "401910186",
+   "player": "3975",
+   "stat": "PTS",
+   "value": 32
+  },
+  {
+   "game": "401910186",
+   "player": "3975",
+   "stat": "REB",
+   "value": 10
+  },
+  {
+   "game": "401910186",
+   "player": "3975",
+   "stat": "AST",
+   "value": 3
+  },
+  {
+   "game": "401910186",
+   "player": "3064290",
+   "stat": "PTS",
+   "value": 19
+  },
+  {
+   "game": "401910186",
+   "player": "3064290",
+   "stat": "REB",
+   "value": 4
+  },
+  {
+   "game": "401910186",
+   "player": "3064290",
+   "stat": "AST",
+   "value": 5
+  },
+  {
+   "claim": "ESPN final 401910186: Warriors 109, Clippers 114 (loss by 5); our record after: 15-15; Clippers record after: 6-23; free throws attempted Warriors 24, Clippers 21; our turnovers 13; our threes made 14; next game: Denver Nuggets Fri Dec 25 (home); streak: 2 straight losses (L2); closest late: Stephen Curry makes driving layup (Draymond Green assists) (Q4 27.2s), down 2; Game Night episode #5; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat -5 MARGIN",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910186"
+  }
+ ]
+}
