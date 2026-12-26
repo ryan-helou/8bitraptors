@@ -1,0 +1,154 @@
+{
+ "team": "warriors",
+ "name": "gn1225",
+ "pace": "wolves",
+ "record": "15-16",
+ "caption": "L 108-116 vs NUGGETS 🎮🏀 Final: the Nuggets beat us by 8.\n\n• Steph: 23 points, 3 rebounds, 2 assists\n• Their best: Murray, 27 points\n• We're 15-16. Next: vs the Timberwolves, Sunday\n\nOur take: 3 straight losses. Somebody do something.\n\nWhat's the fix? 👇\n\nGame Night #6",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "L BY 8",
+   "rows": [
+    {
+     "logo": "l:GSW",
+     "name": "WARRIORS",
+     "sub": "15-16",
+     "val": "108",
+     "w": 0
+    },
+    {
+     "logo": "l:DEN",
+     "name": "NUGGETS",
+     "sub": "17-12",
+     "val": "116",
+     "w": 1
+    }
+   ],
+   "vo": "Final: the Nuggets beat us by eight.",
+   "dlg": "L 108-116 VS NUGGETS.|3 STRAIGHT LOSSES."
+  },
+  {
+   "kind": "fire",
+   "head": "THE RUN",
+   "key": "l:DEN",
+   "name": "NUGGETS",
+   "badge": "Q3",
+   "lines": [
+    [
+     "12-0",
+     "RUN"
+    ]
+   ],
+   "vo": "The difference: a twelve-oh run by them in the third quarter.",
+   "dlg": "THE DIFFERENCE: A 12-0|RUN BY THEM."
+  },
+  {
+   "kind": "fire",
+   "head": "STEPH'S NIGHT",
+   "key": "p:3975@GSW",
+   "name": "STEPH",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "23",
+     "POINTS"
+    ],
+    [
+     "3 / 2",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Steph: twenty-three points, three rebounds, two assists.",
+   "dlg": "STEPH: 23 POINTS,|3 REBOUNDS, 2 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:DEN",
+     "name": "MURRAY",
+     "sub": "3 REB / 7 AST",
+     "val": "27",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Murray, with twenty-seven points.",
+   "dlg": "THEIR BEST: MURRAY,|27 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:GSW",
+   "rec": "15-16",
+   "ntxt": "NEXT:",
+   "nday": "TIMBERWOLVES",
+   "vo": "That puts us at fifteen and sixteen, three straight losses. Next: the Timberwolves, Sunday.",
+   "dlg": "WE'RE 15-16. 3 STRAIGHT LOSSES.|NEXT: VS TIMBERWOLVES SUN."
+  },
+  {
+   "kind": "fire",
+   "head": "OUR TAKE",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "THE TAKE",
+   "lines": [
+    [
+     "L3",
+     "STREAK"
+    ]
+   ],
+   "vo": "three straight losses. Somebody do something. What's the fix? Comment below.",
+   "dlg": "3 STRAIGHT LOSSES. SOMEBODY DO SOMETHING.|WHAT'S THE FIX?"
+  }
+ ],
+ "event": "401909101",
+ "take": "streak_l",
+ "hashtags": "#NBA #Warriors #DubNation #Basketball",
+ "facts": [
+  {
+   "game": "401909101",
+   "score": "116-108"
+  },
+  {
+   "game": "401909101",
+   "player": "3975",
+   "stat": "PTS",
+   "value": 23
+  },
+  {
+   "game": "401909101",
+   "player": "3975",
+   "stat": "REB",
+   "value": 3
+  },
+  {
+   "game": "401909101",
+   "player": "3975",
+   "stat": "AST",
+   "value": 2
+  },
+  {
+   "game": "401909101",
+   "player": "3936299",
+   "stat": "PTS",
+   "value": 27
+  },
+  {
+   "game": "401909101",
+   "player": "3936299",
+   "stat": "REB",
+   "value": 3
+  },
+  {
+   "game": "401909101",
+   "player": "3936299",
+   "stat": "AST",
+   "value": 7
+  },
+  {
+   "claim": "ESPN final 401909101: Warriors 108, Nuggets 116 (loss by 8); our record after: 15-16; Nuggets record after: 17-12; free throws attempted Warriors 24, Nuggets 24; our turnovers 18; our threes made 12; next game: Minnesota Timberwolves Sun Dec 27 (home); streak: 3 straight losses (L3); biggest run: 12-0 (12, 0) by Nuggets in Q3 (Q3 8:11), from \"Jamal Murray makes free throw 1 of 2\" to \"Cameron Johnson makes free throw 2 of 2\"; Game Night episode #6; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat L3 STREAK",
+   "source": "https://www.espn.com/nba/game/_/gameId/401909101"
+  }
+ ]
+}
