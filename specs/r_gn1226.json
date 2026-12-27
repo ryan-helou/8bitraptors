@@ -1,0 +1,139 @@
+{
+ "team": "raptors",
+ "name": "gn1226",
+ "pace": "wolves",
+ "record": "12-19",
+ "caption": "L 84-94 at MAGIC 🎮🏀 Final: the Magic beat us by 10.\n\n• RJ: 28 points, 9 rebounds, 5 assists\n• Their best: Bane, 29 points\n• We're 12-19. Next: vs the Pelicans, Monday\n\nSIX’s take: 3 straight losses. Somebody do something.\n\nWhat's the fix? 👇\n\nGame Night #6",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "L BY 10",
+   "rows": [
+    {
+     "logo": "l:TOR",
+     "name": "RAPTORS",
+     "sub": "12-19",
+     "val": "84",
+     "w": 0
+    },
+    {
+     "logo": "l:ORL",
+     "name": "MAGIC",
+     "sub": "16-14",
+     "val": "94",
+     "w": 1
+    }
+   ],
+   "vo": "Final: the Magic beat us by ten.",
+   "dlg": "L 84-94 AT MAGIC.|3 STRAIGHT LOSSES."
+  },
+  {
+   "kind": "fire",
+   "head": "RJ'S NIGHT",
+   "key": "p:4395625@TOR",
+   "name": "RJ",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "28",
+     "POINTS"
+    ],
+    [
+     "9 / 5",
+     "REB / AST"
+    ]
+   ],
+   "vo": "RJ: twenty-eight points, nine rebounds, five assists.",
+   "dlg": "RJ: 28 POINTS,|9 REBOUNDS, 5 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:ORL",
+     "name": "BANE",
+     "sub": "2 REB / 6 AST",
+     "val": "29",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Bane, with twenty-nine points.",
+   "dlg": "THEIR BEST: BANE,|29 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:TOR",
+   "rec": "12-19",
+   "ntxt": "NEXT:",
+   "nday": "PELICANS",
+   "vo": "That puts us at twelve and nineteen, three straight losses. Next: the Pelicans, Monday.",
+   "dlg": "WE'RE 12-19. 3 STRAIGHT LOSSES.|NEXT: VS PELICANS MON."
+  },
+  {
+   "kind": "fire",
+   "head": "SIX'S TAKE",
+   "key": "m:six_mad",
+   "name": "SIX",
+   "badge": "FROM THE 6",
+   "lines": [
+    [
+     "L3",
+     "STREAK"
+    ]
+   ],
+   "vo": "three straight losses. Somebody do something. What's the fix? Comment below. That's the take from the six.",
+   "dlg": "3 STRAIGHT LOSSES. SOMEBODY DO SOMETHING.|WHAT'S THE FIX?"
+  }
+ ],
+ "event": "401910191",
+ "take": "streak_l",
+ "hashtags": "#NBA #Raptors #WeTheNorth #Basketball",
+ "facts": [
+  {
+   "game": "401910191",
+   "score": "94-84"
+  },
+  {
+   "game": "401910191",
+   "player": "4395625",
+   "stat": "PTS",
+   "value": 28
+  },
+  {
+   "game": "401910191",
+   "player": "4395625",
+   "stat": "REB",
+   "value": 9
+  },
+  {
+   "game": "401910191",
+   "player": "4395625",
+   "stat": "AST",
+   "value": 5
+  },
+  {
+   "game": "401910191",
+   "player": "4066320",
+   "stat": "PTS",
+   "value": 29
+  },
+  {
+   "game": "401910191",
+   "player": "4066320",
+   "stat": "REB",
+   "value": 2
+  },
+  {
+   "game": "401910191",
+   "player": "4066320",
+   "stat": "AST",
+   "value": 6
+  },
+  {
+   "claim": "ESPN final 401910191: Raptors 84, Magic 94 (loss by 10); our record after: 12-19; Magic record after: 16-14; free throws attempted Raptors 17, Magic 20; our turnovers 16; our threes made 4; next game: New Orleans Pelicans Mon Dec 28 (home); streak: 3 straight losses (L3); Game Night episode #6; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat L3 STREAK",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910191"
+  }
+ ]
+}
