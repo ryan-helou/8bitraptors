@@ -1,0 +1,154 @@
+{
+ "team": "raptors",
+ "name": "gn1228",
+ "pace": "wolves",
+ "record": "13-19",
+ "caption": "W 108-95 vs PELICANS 🎮🏀 Final: we beat the Pelicans by 13. Not close.\n\n• RJ: 27 points, 4 rebounds, 5 assists\n• Their best: Bey, 16 points\n• We're 13-19. Next: vs the Wizards, Wednesday\n\nSIX’s take: Nobody's talking about us. Keep it that way.\n\nHow high can we go? 👇\n\nGame Night #6",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "W BY 13",
+   "rows": [
+    {
+     "logo": "l:TOR",
+     "name": "RAPTORS",
+     "sub": "13-19",
+     "val": "108",
+     "w": 1
+    },
+    {
+     "logo": "l:NO",
+     "name": "PELICANS",
+     "sub": "8-26",
+     "val": "95",
+     "w": 0
+    }
+   ],
+   "vo": "Final: we beat the Pelicans by thirteen. Not close.",
+   "dlg": "W 108-95 VS PELICANS.|WE'RE 13-19."
+  },
+  {
+   "kind": "fire",
+   "head": "THE RUN",
+   "key": "l:TOR",
+   "name": "US",
+   "badge": "Q3",
+   "lines": [
+    [
+     "12-0",
+     "RUN"
+    ]
+   ],
+   "vo": "The difference: a twelve-oh run by us in the third quarter.",
+   "dlg": "THE DIFFERENCE: A 12-0|RUN BY US."
+  },
+  {
+   "kind": "fire",
+   "head": "RJ'S NIGHT",
+   "key": "p:4395625@TOR",
+   "name": "RJ",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "27",
+     "POINTS"
+    ],
+    [
+     "4 / 5",
+     "REB / AST"
+    ]
+   ],
+   "vo": "RJ: twenty-seven points, four rebounds, five assists.",
+   "dlg": "RJ: 27 POINTS,|4 REBOUNDS, 5 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:NO",
+     "name": "BEY",
+     "sub": "3 REB / 2 AST",
+     "val": "16",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Bey, with sixteen points.",
+   "dlg": "THEIR BEST: BEY,|16 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:TOR",
+   "rec": "13-19",
+   "ntxt": "NEXT:",
+   "nday": "WIZARDS",
+   "vo": "That puts us at thirteen and nineteen. Next: the Wizards, Wednesday.",
+   "dlg": "WE'RE 13-19.|NEXT: VS WIZARDS WED."
+  },
+  {
+   "kind": "fire",
+   "head": "SIX'S TAKE",
+   "key": "m:six_hype",
+   "name": "SIX",
+   "badge": "FROM THE 6",
+   "lines": [
+    [
+     "13-19",
+     "RECORD"
+    ]
+   ],
+   "vo": "Nobody's talking about us. Keep it that way. How high can we go? Comment below. That's the take from the six.",
+   "dlg": "NOBODY'S TALKING ABOUT US. KEEP IT THAT WAY.|HOW HIGH CAN WE GO?"
+  }
+ ],
+ "event": "401910207",
+ "take": "w",
+ "hashtags": "#NBA #Raptors #WeTheNorth #Basketball",
+ "facts": [
+  {
+   "game": "401910207",
+   "score": "108-95"
+  },
+  {
+   "game": "401910207",
+   "player": "4395625",
+   "stat": "PTS",
+   "value": 27
+  },
+  {
+   "game": "401910207",
+   "player": "4395625",
+   "stat": "REB",
+   "value": 4
+  },
+  {
+   "game": "401910207",
+   "player": "4395625",
+   "stat": "AST",
+   "value": 5
+  },
+  {
+   "game": "401910207",
+   "player": "4397136",
+   "stat": "PTS",
+   "value": 16
+  },
+  {
+   "game": "401910207",
+   "player": "4397136",
+   "stat": "REB",
+   "value": 3
+  },
+  {
+   "game": "401910207",
+   "player": "4397136",
+   "stat": "AST",
+   "value": 2
+  },
+  {
+   "claim": "ESPN final 401910207: Raptors 108, Pelicans 95 (win by 13); our record after: 13-19; Pelicans record after: 8-26; free throws attempted Raptors 25, Pelicans 21; our turnovers 16; our threes made 10; next game: Washington Wizards Wed Dec 30 (home); streak: 1 straight wins (W1); biggest run: 12-0 (12, 0) by us in Q3 (Q3 10:01), from \"Collin Murray-Boyles makes free throw 1 of 2\" to \"RJ Barrett makes running layup\"; Game Night episode #6; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 13-19 RECORD",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910207"
+  }
+ ]
+}

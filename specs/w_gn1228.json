@@ -1,0 +1,160 @@
+{
+ "team": "warriors",
+ "name": "gn1228",
+ "pace": "wolves",
+ "record": "16-17",
+ "caption": "L 107-110 at SUNS 🎮🏀 Final: we lost to the Suns by 3. We were right there.\n\n• Williams: 34 points, 5 rebounds, 5 assists\n• Their best: Booker, 32 points\n• We're 16-17. Next: vs the Rockets, Wednesday\n\nOur take: 17 turnovers. You can't hand a team 17 free chances.\n\nWhose fault is it? 👇\n\nGame Night #7",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "L BY 3",
+   "rows": [
+    {
+     "logo": "l:GSW",
+     "name": "WARRIORS",
+     "sub": "16-17",
+     "val": "107",
+     "w": 0
+    },
+    {
+     "logo": "l:PHX",
+     "name": "SUNS",
+     "sub": "16-16",
+     "val": "110",
+     "w": 1
+    }
+   ],
+   "vo": "Final: we lost to the Suns by three. We were right there. seventeen turnovers.",
+   "dlg": "L 107-110 AT SUNS.|17 TURNOVERS."
+  },
+  {
+   "kind": "fire",
+   "head": "THE LAST SHOT",
+   "key": "p:5175737@GSW",
+   "name": "YAXEL",
+   "badge": "Q4 2.9s",
+   "lines": [
+    [
+     "16",
+     "POINTS"
+    ]
+   ],
+   "vo": "Down three, two point nine left. Yaxel for the game. No good.",
+   "dlg": "DOWN 3, 2.9 LEFT.|YAXEL: NO GOOD."
+  },
+  {
+   "kind": "fire",
+   "head": "WILLIAMS'S NIGHT",
+   "key": "p:4397040@GSW",
+   "name": "WILLIAMS",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "34",
+     "POINTS"
+    ],
+    [
+     "5 / 5",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Williams: thirty-four points, five rebounds, five assists.",
+   "dlg": "WILLIAMS: 34 POINTS,|5 REBOUNDS, 5 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:PHX",
+     "name": "BOOKER",
+     "sub": "1 REB / 4 AST",
+     "val": "32",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Booker, with thirty-two points.",
+   "dlg": "THEIR BEST: BOOKER,|32 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:GSW",
+   "rec": "16-17",
+   "ntxt": "NEXT:",
+   "nday": "ROCKETS",
+   "vo": "That puts us at sixteen and seventeen. Next: the Rockets, Wednesday.",
+   "dlg": "WE'RE 16-17.|NEXT: VS ROCKETS WED."
+  },
+  {
+   "kind": "fire",
+   "head": "OUR TAKE",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "THE TAKE",
+   "lines": [
+    [
+     "17",
+     "TURNOVERS"
+    ]
+   ],
+   "vo": "seventeen turnovers. You can't hand a team seventeen free chances. Whose fault is it? Comment below.",
+   "dlg": "17 TURNOVERS. YOU CAN'T HAND A TEAM 17 FREE CHANCES."
+  }
+ ],
+ "event": "401910209",
+ "take": "to",
+ "hashtags": "#NBA #Warriors #DubNation #Basketball",
+ "facts": [
+  {
+   "game": "401910209",
+   "score": "110-107"
+  },
+  {
+   "game": "401910209",
+   "player": "4397040",
+   "stat": "PTS",
+   "value": 34
+  },
+  {
+   "game": "401910209",
+   "player": "4397040",
+   "stat": "REB",
+   "value": 5
+  },
+  {
+   "game": "401910209",
+   "player": "4397040",
+   "stat": "AST",
+   "value": 5
+  },
+  {
+   "game": "401910209",
+   "player": "3136193",
+   "stat": "PTS",
+   "value": 32
+  },
+  {
+   "game": "401910209",
+   "player": "3136193",
+   "stat": "REB",
+   "value": 1
+  },
+  {
+   "game": "401910209",
+   "player": "3136193",
+   "stat": "AST",
+   "value": 4
+  },
+  {
+   "game": "401910209",
+   "player": "5175737",
+   "stat": "PTS",
+   "value": 16
+  },
+  {
+   "claim": "ESPN final 401910209: Warriors 107, Suns 110 (loss by 3); our record after: 16-17; Suns record after: 16-16; free throws attempted Warriors 24, Suns 18; our turnovers 17; our threes made 10; next game: Houston Rockets Wed Dec 30 (home); streak: 1 straight losses (L1); our last shot: Yaxel Lendeborg misses 23-foot turnaround jump shot (Q4 2.9s), down 3; Game Night episode #7; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 17 TURNOVERS",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910209"
+  }
+ ]
+}
