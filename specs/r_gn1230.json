@@ -1,0 +1,154 @@
+{
+ "team": "raptors",
+ "name": "gn1230",
+ "pace": "wolves",
+ "record": "14-19",
+ "caption": "W 113-100 vs WIZARDS 🎮🏀 Final: we beat the Wizards by 13. Not close.\n\n• RJ: 35 points, 5 rebounds, 6 assists\n• Their best: Sarr, 24 points\n• We're 14-19. Next: vs the Clippers, Friday\n\nSIX’s take: RJ with 35. Put some respect on his name.\n\nIs RJ top 10 in the league right now? 👇\n\nGame Night #6",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "W BY 13",
+   "rows": [
+    {
+     "logo": "l:TOR",
+     "name": "RAPTORS",
+     "sub": "14-19",
+     "val": "113",
+     "w": 1
+    },
+    {
+     "logo": "l:WSH",
+     "name": "WIZARDS",
+     "sub": "12-22",
+     "val": "100",
+     "w": 0
+    }
+   ],
+   "vo": "Final: we beat the Wizards by thirteen. Not close. RJ had thirty-five.",
+   "dlg": "W 113-100 VS WIZARDS.|RJ: 35 POINTS."
+  },
+  {
+   "kind": "fire",
+   "head": "THE RUN",
+   "key": "l:TOR",
+   "name": "US",
+   "badge": "Q1",
+   "lines": [
+    [
+     "10-0",
+     "RUN"
+    ]
+   ],
+   "vo": "The difference: a ten-oh run by us in the first quarter.",
+   "dlg": "THE DIFFERENCE: A 10-0|RUN BY US."
+  },
+  {
+   "kind": "fire",
+   "head": "RJ'S NIGHT",
+   "key": "p:4395625@TOR",
+   "name": "RJ",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "35",
+     "POINTS"
+    ],
+    [
+     "5 / 6",
+     "REB / AST"
+    ]
+   ],
+   "vo": "RJ: thirty-five points, five rebounds, six assists.",
+   "dlg": "RJ: 35 POINTS,|5 REBOUNDS, 6 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:WSH",
+     "name": "SARR",
+     "sub": "4 REB / 1 AST",
+     "val": "24",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Sarr, with twenty-four points.",
+   "dlg": "THEIR BEST: SARR,|24 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:TOR",
+   "rec": "14-19",
+   "ntxt": "NEXT:",
+   "nday": "CLIPPERS",
+   "vo": "That puts us at fourteen and nineteen, two straight wins. Next: the Clippers, Friday.",
+   "dlg": "WE'RE 14-19. 2 STRAIGHT WINS.|NEXT: VS CLIPPERS FRI."
+  },
+  {
+   "kind": "fire",
+   "head": "SIX'S TAKE",
+   "key": "m:six_hype",
+   "name": "SIX",
+   "badge": "FROM THE 6",
+   "lines": [
+    [
+     "35",
+     "RJ"
+    ]
+   ],
+   "vo": "RJ with thirty-five. Put some respect on his name. Is RJ top ten in the league right now? Comment below. That's the take from the six.",
+   "dlg": "RJ WITH 35. PUT SOME RESPECT ON HIS NAME."
+  }
+ ],
+ "event": "401910221",
+ "take": "star_w",
+ "hashtags": "#NBA #Raptors #WeTheNorth #Basketball",
+ "facts": [
+  {
+   "game": "401910221",
+   "score": "113-100"
+  },
+  {
+   "game": "401910221",
+   "player": "4395625",
+   "stat": "PTS",
+   "value": 35
+  },
+  {
+   "game": "401910221",
+   "player": "4395625",
+   "stat": "REB",
+   "value": 5
+  },
+  {
+   "game": "401910221",
+   "player": "4395625",
+   "stat": "AST",
+   "value": 6
+  },
+  {
+   "game": "401910221",
+   "player": "5160992",
+   "stat": "PTS",
+   "value": 24
+  },
+  {
+   "game": "401910221",
+   "player": "5160992",
+   "stat": "REB",
+   "value": 4
+  },
+  {
+   "game": "401910221",
+   "player": "5160992",
+   "stat": "AST",
+   "value": 1
+  },
+  {
+   "claim": "ESPN final 401910221: Raptors 113, Wizards 100 (win by 13); our record after: 14-19; Wizards record after: 12-22; free throws attempted Raptors 29, Wizards 31; our turnovers 11; our threes made 8; next game: LA Clippers Fri Jan 1 (home); streak: 2 straight wins (W2); biggest run: 10-0 (10, 0) by us in Q1 (Q1 4:10), from \"Jaden Bradley makes layup (Collin Murray-Boyles assists)\" to \"Jamison Battle makes 24-foot three point jumper (Jaden Bradley assists)\"; Game Night episode #6; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 35 RJ",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910221"
+  }
+ ]
+}

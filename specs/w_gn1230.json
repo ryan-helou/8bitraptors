@@ -1,0 +1,139 @@
+{
+ "team": "warriors",
+ "name": "gn1230",
+ "pace": "wolves",
+ "record": "17-17",
+ "caption": "W 106-105 vs ROCKETS 🎮🏀 Final: we beat the Rockets by 1. Down to the wire.\n\n• Podz: 26 points, 4 rebounds, 2 assists\n• Their best: Smith, 28 points\n• We're 17-17. Next: vs the Nets, Saturday\n\nOur take: We just beat the Rockets, and they're 22-11. Respect us.\n\nAre we for real? 👇\n\nGame Night #8",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "W BY 1",
+   "rows": [
+    {
+     "logo": "l:GSW",
+     "name": "WARRIORS",
+     "sub": "17-17",
+     "val": "106",
+     "w": 1
+    },
+    {
+     "logo": "l:HOU",
+     "name": "ROCKETS",
+     "sub": "22-11",
+     "val": "105",
+     "w": 0
+    }
+   ],
+   "vo": "Final: we beat the Rockets by one. Down to the wire.",
+   "dlg": "W 106-105 VS ROCKETS.|THE ROCKETS ARE 22-11."
+  },
+  {
+   "kind": "fire",
+   "head": "PODZ'S NIGHT",
+   "key": "p:4709138@GSW",
+   "name": "PODZ",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "26",
+     "POINTS"
+    ],
+    [
+     "4 / 2",
+     "REB / AST"
+    ]
+   ],
+   "vo": "Podz: twenty-six points, four rebounds, two assists.",
+   "dlg": "PODZ: 26 POINTS,|4 REBOUNDS, 2 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:HOU",
+     "name": "SMITH",
+     "sub": "2 REB / 3 AST",
+     "val": "28",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Smith, with twenty-eight points.",
+   "dlg": "THEIR BEST: SMITH,|28 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:GSW",
+   "rec": "17-17",
+   "ntxt": "NEXT:",
+   "nday": "NETS",
+   "vo": "That puts us at seventeen and seventeen. Next: the Nets, Saturday.",
+   "dlg": "WE'RE 17-17.|NEXT: VS NETS SAT."
+  },
+  {
+   "kind": "fire",
+   "head": "OUR TAKE",
+   "key": "l:GSW",
+   "name": "US",
+   "badge": "THE TAKE",
+   "lines": [
+    [
+     "22-11",
+     "ROCKETS"
+    ]
+   ],
+   "vo": "We just beat the Rockets, and they're twenty-two and eleven. Respect us. Are we for real? Comment below.",
+   "dlg": "WE JUST BEAT THE ROCKETS, AND THEY'RE 22-11. RESPECT US."
+  }
+ ],
+ "event": "401910225",
+ "take": "good_w",
+ "hashtags": "#NBA #Warriors #DubNation #Basketball",
+ "facts": [
+  {
+   "game": "401910225",
+   "score": "106-105"
+  },
+  {
+   "game": "401910225",
+   "player": "4709138",
+   "stat": "PTS",
+   "value": 26
+  },
+  {
+   "game": "401910225",
+   "player": "4709138",
+   "stat": "REB",
+   "value": 4
+  },
+  {
+   "game": "401910225",
+   "player": "4709138",
+   "stat": "AST",
+   "value": 2
+  },
+  {
+   "game": "401910225",
+   "player": "4432639",
+   "stat": "PTS",
+   "value": 28
+  },
+  {
+   "game": "401910225",
+   "player": "4432639",
+   "stat": "REB",
+   "value": 2
+  },
+  {
+   "game": "401910225",
+   "player": "4432639",
+   "stat": "AST",
+   "value": 3
+  },
+  {
+   "claim": "ESPN final 401910225: Warriors 106, Rockets 105 (win by 1); our record after: 17-17; Rockets record after: 22-11; free throws attempted Warriors 24, Rockets 27; our turnovers 16; our threes made 12; next game: Brooklyn Nets Sat Jan 2 (home); streak: 1 straight wins (W1); Game Night episode #8; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat 22-11 ROCKETS",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910225"
+  }
+ ]
+}
