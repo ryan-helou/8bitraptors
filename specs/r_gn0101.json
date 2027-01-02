@@ -1,0 +1,154 @@
+{
+ "team": "raptors",
+ "name": "gn0101",
+ "pace": "wolves",
+ "record": "15-19",
+ "caption": "W 130-95 vs CLIPPERS 🎮🏀 Final: we beat the Clippers by 35. Not close.\n\n• CMB: 28 points, 5 rebounds, 2 assists\n• Their best: Wagler, 27 points\n• We're 15-19. Next: vs the Lakers, Sunday\n\nSIX’s take: 3 straight. Don't wake me up.\n\nHow long does this run go? 👇\n\nGame Night #6",
+ "beats": [
+  {
+   "kind": "hot",
+   "head": "W BY 35",
+   "rows": [
+    {
+     "logo": "l:TOR",
+     "name": "RAPTORS",
+     "sub": "15-19",
+     "val": "130",
+     "w": 1
+    },
+    {
+     "logo": "l:LAC",
+     "name": "CLIPPERS",
+     "sub": "6-28",
+     "val": "95",
+     "w": 0
+    }
+   ],
+   "vo": "Final: we beat the Clippers by thirty-five. Not close.",
+   "dlg": "W 130-95 VS CLIPPERS.|3 STRAIGHT WINS."
+  },
+  {
+   "kind": "fire",
+   "head": "THE RUN",
+   "key": "l:TOR",
+   "name": "US",
+   "badge": "Q4",
+   "lines": [
+    [
+     "17-0",
+     "RUN"
+    ]
+   ],
+   "vo": "The difference: a seventeen-oh run by us in the fourth.",
+   "dlg": "THE DIFFERENCE: A 17-0|RUN BY US."
+  },
+  {
+   "kind": "fire",
+   "head": "CMB'S NIGHT",
+   "key": "p:5093267@TOR",
+   "name": "CMB",
+   "badge": "OUR BEST",
+   "lines": [
+    [
+     "28",
+     "POINTS"
+    ],
+    [
+     "5 / 2",
+     "REB / AST"
+    ]
+   ],
+   "vo": "CMB: twenty-eight points, five rebounds, two assists.",
+   "dlg": "CMB: 28 POINTS,|5 REBOUNDS, 2 ASSISTS."
+  },
+  {
+   "kind": "hot",
+   "head": "THEIR BEST",
+   "rows": [
+    {
+     "logo": "l:LAC",
+     "name": "WAGLER",
+     "sub": "4 REB / 2 AST",
+     "val": "27",
+     "w": 0
+    }
+   ],
+   "vo": "Their best: Wagler, with twenty-seven points.",
+   "dlg": "THEIR BEST: WAGLER,|27 POINTS."
+  },
+  {
+   "kind": "next",
+   "head": "WHERE WE ARE",
+   "logo": "l:TOR",
+   "rec": "15-19",
+   "ntxt": "NEXT:",
+   "nday": "LAKERS",
+   "vo": "That puts us at fifteen and nineteen, three straight wins. Next: the Lakers, Sunday.",
+   "dlg": "WE'RE 15-19. 3 STRAIGHT WINS.|NEXT: VS LAKERS SUN."
+  },
+  {
+   "kind": "fire",
+   "head": "SIX'S TAKE",
+   "key": "m:six_hype",
+   "name": "SIX",
+   "badge": "FROM THE 6",
+   "lines": [
+    [
+     "W3",
+     "STREAK"
+    ]
+   ],
+   "vo": "three straight. Don't wake me up. How long does this run go? Comment below. That's the take from the six.",
+   "dlg": "3 STRAIGHT. DON'T WAKE ME UP.|HOW LONG DOES THIS RUN GO?"
+  }
+ ],
+ "event": "401910237",
+ "take": "streak_w",
+ "hashtags": "#NBA #Raptors #WeTheNorth #Basketball",
+ "facts": [
+  {
+   "game": "401910237",
+   "score": "130-95"
+  },
+  {
+   "game": "401910237",
+   "player": "5093267",
+   "stat": "PTS",
+   "value": 28
+  },
+  {
+   "game": "401910237",
+   "player": "5093267",
+   "stat": "REB",
+   "value": 5
+  },
+  {
+   "game": "401910237",
+   "player": "5093267",
+   "stat": "AST",
+   "value": 2
+  },
+  {
+   "game": "401910237",
+   "player": "5254165",
+   "stat": "PTS",
+   "value": 27
+  },
+  {
+   "game": "401910237",
+   "player": "5254165",
+   "stat": "REB",
+   "value": 4
+  },
+  {
+   "game": "401910237",
+   "player": "5254165",
+   "stat": "AST",
+   "value": 2
+  },
+  {
+   "claim": "ESPN final 401910237: Raptors 130, Clippers 95 (win by 35); our record after: 15-19; Clippers record after: 6-28; free throws attempted Raptors 27, Clippers 23; our turnovers 8; our threes made 17; next game: Los Angeles Lakers Sun Jan 3 (home); streak: 3 straight wins (W3); biggest run: 17-0 (17, 0) by us in Q4 (Q4 7:03), from \"RJ Barrett makes free throw 1 of 2\" to \"Malachi Smith makes 18-foot pullup jump shot (Alijah Martin assists)\"; Game Night episode #6; SIX is our original pixel fan character; the 6 = Toronto (6); row flags 0 / 1 are colours; take stat W3 STREAK",
+   "source": "https://www.espn.com/nba/game/_/gameId/401910237"
+  }
+ ]
+}
